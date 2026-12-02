@@ -1,0 +1,39 @@
+Note: No display specified. Defaulting to display: 2E7C20DB-17DF-4009-A683-6DA86FBB3B4F (screenID: 1, name: LCD)
+Recording started
+Recording completed. Writing to disk.
+
+Wrote video to: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/Quality-iPad/onboarding-raw.mov
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/QA/audit_launch.swift:22:28: warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+20 | 
+21 | if CommandLine.arguments.dropFirst(4).contains("--frame") {
+22 |     let frame = try frames.copyCGImage(at: CMTime(seconds: expectedTime, preferredTimescale: 600), actualTime: nil)
+   |                            `- warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+23 |     try saveFrame(frame)
+24 |     exit(0)
+
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/QA/audit_launch.swift:43:21: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+41 | 
+42 | let start = max(0, expectedTime - 0.8)
+43 | let end = min(movie.duration.seconds, expectedTime + 5.2)
+   |                     `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+44 | guard start < end else { exit(1) }
+45 | for seconds in stride(from: start, to: end, by: 0.055) {
+
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/QA/audit_launch.swift:22:28: warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+20 | 
+21 | if CommandLine.arguments.dropFirst(4).contains("--frame") {
+22 |     let frame = try frames.copyCGImage(at: CMTime(seconds: expectedTime, preferredTimescale: 600), actualTime: nil)
+   |                            `- warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+23 |     try saveFrame(frame)
+24 |     exit(0)
+
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/QA/audit_launch.swift:43:21: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+41 | 
+42 | let start = max(0, expectedTime - 0.8)
+43 | let end = min(movie.duration.seconds, expectedTime + 5.2)
+   |                     `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+44 | guard start < end else { exit(1) }
+45 | for seconds in stride(from: start, to: end, by: 0.055) {
+
+avconvert completed with error:0.
+

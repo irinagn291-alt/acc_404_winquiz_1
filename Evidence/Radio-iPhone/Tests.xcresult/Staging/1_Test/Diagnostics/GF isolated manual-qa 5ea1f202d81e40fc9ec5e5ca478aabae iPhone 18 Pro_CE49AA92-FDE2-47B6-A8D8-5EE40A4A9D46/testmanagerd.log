@@ -1,0 +1,23 @@
+03:07:31.854 xcodebuild[67559:49529002] Sim GF isolated manual-qa 5ea1f202d81e40fc9ec5e5ca478aabae iPhone 18 Pro: Unregistering for sim device notification with token 3
+03:07:31.854 xcodebuild[67559:49529002] Calling -[SimDevice getenv:error:] for TESTMANAGERD_SIM_SOCK
+03:07:31.855 xcodebuild[67559:49529002] Sim GF isolated manual-qa 5ea1f202d81e40fc9ec5e5ca478aabae iPhone 18 Pro has testmanagerd socket at /private/var/tmp/com.apple.launchd.Rwn5s871PS/com.apple.testmanagerd.unix-domain.socket
+03:07:31.855 xcodebuild[67559:49529002] Validating test connection socket path (/private/var/tmp/com.apple.launchd.Rwn5s871PS/com.apple.testmanagerd.unix-domain.socket)
+03:07:31.855 xcodebuild[67559:49529002] Constructing transport for test connection socket
+03:07:31.855 xcodebuild[67559:49529002] Connected socket 29 to testmanagerd for Sim GF isolated manual-qa 5ea1f202d81e40fc9ec5e5ca478aabae iPhone 18 Pro
+03:07:31.856 xcodebuild[67559:49529002] Initiating control session with IDE capabilities: <XCTCapabilities: 0x7a04e2a850>: {
+    "report crashes capability" = 3;
+}
+03:07:32.561 xcodebuild[67559:49529004] Got reply to control session initiation request (result:error): <XCTCapabilities: 0x7a04e2a840>: {
+    "authorize test session capability" = 1;
+    "automation mode" = 1;
+    "initiate daemon control session capability" = 4;
+    "initiate test runner session capability" = 2;
+    "record UI interaction capability" = 2;
+    "recording events as source code" = 1;
+    "request log archive capability" = 1;
+    "structured results configuration" = 1;
+    "supports delayed attachment transfers" = 1;
+}: (null)
+03:07:32.561 xcodebuild[67559:49529054] Requesting crash report collection for process names: debugserver, runningboardd, testmanagerd, DiaVerde, xctest, assertiond, DTServiceHub, VerdeMente, FrontBoard, SpringBoard, backboardd, ProvaCampo-Runner
+03:07:38.507 xcodebuild[67559:49528731] Requesting authorization for pid 67905
+03:07:38.507 xcodebuild[67559:49528731] Got reply to authorization request for pid 67905 (result:error): 1: (null)

@@ -1,0 +1,65 @@
+{
+  "expected": "WinQuiz 1",
+  "bundles": {
+    "VerdeMente.app": {
+      "default": "WinQuiz 1",
+      "localized": {
+        "ar-SA": "WinQuiz 1",
+        "da-DK": "WinQuiz 1",
+        "de-DE": "WinQuiz 1",
+        "de": "WinQuiz 1",
+        "en-AU": "WinQuiz 1",
+        "en-CA": "WinQuiz 1",
+        "en-GB": "WinQuiz 1",
+        "en-US": "WinQuiz 1",
+        "en": "WinQuiz 1",
+        "es": "WinQuiz 1",
+        "fi-FI": "WinQuiz 1",
+        "fr-CA": "WinQuiz 1",
+        "fr-FR": "WinQuiz 1",
+        "fr": "WinQuiz 1",
+        "it-IT": "WinQuiz 1",
+        "it": "WinQuiz 1",
+        "ja-JP": "WinQuiz 1",
+        "ko-KR": "WinQuiz 1",
+        "nb-NO": "WinQuiz 1",
+        "nl-NL": "WinQuiz 1",
+        "pt-BR": "WinQuiz 1",
+        "sv-SE": "WinQuiz 1",
+        "zh-Hant": "WinQuiz 1"
+      },
+      "identifier": "com.futebolquizbr.app"
+    },
+    "DiaVerde.appex": {
+      "default": "WinQuiz 1",
+      "localized": {
+        "ar-SA": "WinQuiz 1",
+        "da-DK": "WinQuiz 1",
+        "de-DE": "WinQuiz 1",
+        "de": "WinQuiz 1",
+        "en-AU": "WinQuiz 1",
+        "en-CA": "WinQuiz 1",
+        "en-GB": "WinQuiz 1",
+        "en-US": "WinQuiz 1",
+        "en": "WinQuiz 1",
+        "es": "WinQuiz 1",
+        "fi-FI": "WinQuiz 1",
+        "fr-CA": "WinQuiz 1",
+        "fr-FR": "WinQuiz 1",
+        "fr": "WinQuiz 1",
+        "it-IT": "WinQuiz 1",
+        "it": "WinQuiz 1",
+        "ja-JP": "WinQuiz 1",
+        "ko-KR": "WinQuiz 1",
+        "nb-NO": "WinQuiz 1",
+        "nl-NL": "WinQuiz 1",
+        "pt-BR": "WinQuiz 1",
+        "sv-SE": "WinQuiz 1",
+        "zh-Hant": "WinQuiz 1"
+      },
+      "identifier": "com.futebolquizbr.app.dia"
+    }
+  },
+  "launchStoryboard": "WinQuiz 1",
+  "watchApp": false
+}

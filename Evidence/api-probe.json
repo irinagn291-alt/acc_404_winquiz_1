@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://opentdb.com/api.php?amount=50&category=21&type=multiple&encode=base64",
+  "httpStatus": 200,
+  "responseCode": 0,
+  "received": 50,
+  "noKey": true
+}

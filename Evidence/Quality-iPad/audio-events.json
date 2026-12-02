@@ -1,0 +1,963 @@
+[{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280345733,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50286212,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:06:42.332629+0300",
+  "machTimestamp" : 44965711016234,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE opening",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39459,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280361469,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50289854,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:06:57.364664+0300",
+  "machTimestamp" : 44966071785079,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE opening",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39829,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280365009,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50289854,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:06:59.408325+0300",
+  "machTimestamp" : 44966120832957,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39829,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280370023,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:08.364598+0300",
+  "machTimestamp" : 44966335783500,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280370031,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:10.607775+0300",
+  "machTimestamp" : 44966389619747,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280373511,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:12.991751+0300",
+  "machTimestamp" : 44966446835168,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280375713,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:15.224764+0300",
+  "machTimestamp" : 44966500427484,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280375721,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:17.441642+0300",
+  "machTimestamp" : 44966553632559,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280377697,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:19.641673+0300",
+  "machTimestamp" : 44966606433286,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280377705,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:21.841464+0300",
+  "machTimestamp" : 44966659228287,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280379249,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:24.058226+0300",
+  "machTimestamp" : 44966712430580,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280379257,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50290714,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:26.258109+0300",
+  "machTimestamp" : 44966765227761,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 39980,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 0,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:36.727212+0300",
+  "machTimestamp" : 44967016486222,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE handoff",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246870020,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280383532,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:37.841502+0300",
+  "machTimestamp" : 44967043229185,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280387156,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:40.042006+0300",
+  "machTimestamp" : 44967096041301,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280387164,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:42.374886+0300",
+  "machTimestamp" : 44967152030418,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280389492,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:44.591160+0300",
+  "machTimestamp" : 44967205220984,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280389500,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:46.808408+0300",
+  "machTimestamp" : 44967258434942,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280413988,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:49.008710+0300",
+  "machTimestamp" : 44967311242197,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE correct",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280413996,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:51.208369+0300",
+  "machTimestamp" : 44967364033995,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280415604,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:53.424791+0300",
+  "machTimestamp" : 44967417228136,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280415612,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:55.641968+0300",
+  "machTimestamp" : 44967470440386,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280417076,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50292506,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:07:57.858717+0300",
+  "machTimestamp" : 44967523642364,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE incorrect",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40424,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280456594,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50294830,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:08:23.381308+0300",
+  "machTimestamp" : 44968136184529,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE opening",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40662,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280470397,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50296869,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:08:36.448249+0300",
+  "machTimestamp" : 44968449791128,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE opening",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40825,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+},{
+  "timezoneName" : "",
+  "messageType" : "Default",
+  "eventType" : "logEvent",
+  "source" : null,
+  "launchPersonaName" : "",
+  "formatString" : "WINQUIZ_AUDIO_CUE %{public}s",
+  "userID" : 501,
+  "activityIdentifier" : 280480331,
+  "subsystem" : "com.futebolquizbr.app",
+  "category" : "RadioCue",
+  "personaType" : -1,
+  "threadID" : 50297439,
+  "launchPersonaType" : -1,
+  "senderImageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89",
+  "launchPersonaID" : 4294967295,
+  "backtrace" : {
+    "frames" : [
+      {
+        "imageOffset" : 271632,
+        "imageUUID" : "7B1ECD13-7B38-36C7-A60F-DE131AC71B89"
+      }
+    ]
+  },
+  "bootUUID" : "58CCEB96-7299-4680-AB18-7135DB7EDCBA",
+  "processImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente",
+  "senderImagePath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/BD7869A7-34FE-4290-BE9B-C47D009B0016\/data\/Containers\/Bundle\/Application\/DCB56415-7B08-49B0-9752-11AE0DE788E8\/VerdeMente.app\/VerdeMente.debug.dylib",
+  "personaID" : 4294967295,
+  "timestamp" : "2026-12-02 06:08:46.364932+0300",
+  "machTimestamp" : 44968687791509,
+  "personaName" : "",
+  "eventMessage" : "WINQUIZ_AUDIO_CUE opening",
+  "processImageUUID" : "715CDAA5-9CD5-3BA5-A929-383EFAE6F315",
+  "traceID" : 7315944246935556,
+  "processID" : 40888,
+  "senderProgramCounter" : 271632,
+  "parentActivityIdentifier" : 0
+}]

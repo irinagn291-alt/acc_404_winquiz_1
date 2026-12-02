@@ -1,0 +1,291 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project output/concepts15nov/14_betnacional/04_futebol_quiz_br/FutebolQuizBR.xcodeproj -scheme VerdeMente -configuration CampoDebug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData -resultBundlePath output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/BuildSecond.xcresult -jobs 2 ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.2
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/BuildSecond.xcresult
+
+2026-11-15 12:36:24.559 xcodebuild[57272:6272405] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x74e481df40 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+Build Preparation
+Build task concurrency set to 2 via user default IDEBuildOperationMaxNumberOfConcurrentCompileTasks
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'VerdeMente' in project 'FutebolQuizBR'
+        ➜ Explicit dependency on target 'DiaVerde' in project 'FutebolQuizBR'
+    Target 'DiaVerde' in project 'FutebolQuizBR' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: b0be999269df201730e0a10fceb79615
+Build description path: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/XCBuildData/b0be999269df201730e0a10fceb79615.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/FutebolQuizBR.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+Ld /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/__preview.dylib normal (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.6-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -install_name @rpath/DiaVerde.debug.dylib -Xlinker -dead_strip -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde_dependency_info.dat -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/__preview.dylib
+
+ProcessInfoPlistFile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/WidgetInfo.plist (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/WidgetInfo.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Info.plist
+
+CpResource /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Perguntas.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Perguntas.json (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Perguntas.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex
+
+CpResource /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Palavras.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Palavras.json (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Palavras.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex
+
+SwiftDriver DiaVerde normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DiaVerde -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.SwiftFileList -DDEBUG -DFOOTBALL_WIDGET -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.6-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-71X9AUG13OHWG3S7AN3M83QEB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ActivityKit-AWWMFP22L3ZEQ14ZM1DN4IBZS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-B4I7ZB65GPFAP3ZYR07FAB6Z2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-6M9FSHPBYUL6KROCW9LFUXO21.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ptrauth-7O0ZPR83RDWV2V8WOG5P98NUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-CY4YQI62NS9MDIMJZGAZ4ECM7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-8TKKBPERTTGYCZ3H2PGOCWVSS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-WEXMA7E8G0NSYINJSQAADDHH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-8OMT4EF5WNDC4BD2EEK0N78X7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-B1HXL4U4ODYIIUPU4E5009PLP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-ASUAMXAVSGLYWNMW8GD7N56P6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-6VT3E9UH2ZZP89TEPW8SHIM1G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-E2UP2KRA5O39X9C393OKP6MO0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-AON1ZPZS8TDQ3XCJSHJKVV8XY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-DXF92G6VMKXZSEYZ9B48XNDFD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-3DPM86L0W8RO0V3P71YNNNPDL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/string_h-1K5PXLDJSHRGB1NWPTTC5D7DL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-6Y9FUXECBRHOMD7JLGRS815R0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-9MSGLV16KEGDS52O1WDBO0WKU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/sys_types-6URCELX13LDSRYKS7XGKTOVGF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-BQUDW9474V1WASHQPQ53PEVKQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-538FHPVP2Z53KE0YVSGWB4ZF8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/simd-B2VQK6DZHEJSXVGTHHFTYI930.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-5Z6SZZ218D37XA1F7UJMLI7LJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Darwin-40L4K83N569VXH03V0RL14YF2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/MachO-12M40UDH9O8EFH3BE1ZR8QNYN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-5RYK12JIV0WEEM934BT4NKYTU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/os_object-7GGH6KYHONM5Z90XT22U5Z95Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-3AVNN0XKHJ0E7TED5EQ5HEAF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Dispatch-BEENHNBFF0TDXPQ3RG4FXEGTW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Spatial-3XSMWIPFPRY1FJJP2S2KYEQLI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-DKL8G5JO0NT8Z4GM7JK170KHB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/dnssd-CSSRIB89I0ENNLZM5N8SGHCYZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-X2QY8PIJNH6D5QK4BRUF2FN6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-4PA5ZRAKGR2W7KUUDLN7BWFAU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Security-C2KM8I3K6ISXGHU7M23KWRFA2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-6UVWK9ZMTHJ8OCKN9Q5561DFM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/ImageIO-87OA9AUVEF4YUHEBBQWDXBQGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-AV2AHQXMJ46GOGZICV41VJN7B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/XPC-CQ9DHKJ2O5VTSDP60EYNYSAP4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreText-8TGLBDLETTUZAX69Y6HVSGYW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Foundation-4TPM91L0CQL29OI4YKAC41JIW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/os-AP8VNKFX0MO6NCNNW9W3G8L2P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/IOSurface-EA0VZ7K2XK86R3KQEYOFKSM3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/AppIntentsTypeSupport-EA69RHQ5PBP4Q3UT1360UQRR4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/AppIntents-DZXP1KD0RTKX1Z6WP6PQ2P8H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Network-AACP7NC9YXZQG2CUD9IE8QZ8D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/WidgetKit-DVN7TI5EESX0XDKL4JPLB49UX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-8EH0OYB21YPSIS7G0BV6302M1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-3ZA44QWPHIORA4MQHW0R0FG0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/FileProvider-BZ2Q92KJCQ9D83JBKHTOL5G9L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/OSLog-3O8L1EAGGFGSDJBJIPM2IYN8A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-68E8B3O8UUVO39RDZM6A5ZA6N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/RelevanceKit-AZ1RLGE930V82504RG7MQ08CA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-2WW0LGMJBON4B6RGGXRXRJ84U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreData-704R9HT8NJCPH6PMWKT8Q5E8I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Accessibility-261I3ICSC0ZFUBB195UEMG1R6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreSpotlight-33JZ31VCDT9QTB8RQWIDSH9VD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-DXBPV261BPJZIAI12H9YO3PEL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Metal-3Y1ONIXWVU6I1W4NJQ6AYQ64V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Symbols-4UMNYWL3FTTLUOGIS88TSNEWD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/DataDetection-4E1ZYP6CGT8CU8ZAISBQQCPSA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-BW0PMN59LTQH74U57S17NGNH2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-BXU8X5SW14JQEGC1SCGVTCZLJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-1NAS8XE8SZHMRUVSC5HJYUNJ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/Intents-4EKS9XNN1QVXV6F6Z14GXDA97.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-4JIO1U2RRJ6OL6DS4NSBQSGW8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreImage-AFPOV9FM0AE1LXRA29DGJHMIY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-ATX1VA9H8730C70LH5A9V5GVN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-3ACZEHRNQ3532SKDSMGVJGLEO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-3213PDAEZ7NTLHTSYZ59Y1VJK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/UIKit-83HVGDROMT2JPBTR2CWW1IWR1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-6FTITF7TZ8DFX4MTFGODHZ3OQ.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ DiaVerde (in target 'DiaVerde' from project 'FutebolQuizBR')
+
+SwiftCompile normal arm64 (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    
+
+SwiftCompile normal arm64 Compiling\ Rima.swift /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Rima.swift (in target 'DiaVerde' from project 'FutebolQuizBR')
+
+SwiftCompile normal arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Rima.swift (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-SwiftPerFileCompile Rima.swift
+
+SwiftCompile normal arm64 Compiling\ Ecos.swift /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Ecos.swift (in target 'DiaVerde' from project 'FutebolQuizBR')
+
+SwiftCompile normal arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Ecos.swift (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-SwiftPerFileCompile Ecos.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for DiaVerde (in target 'DiaVerde' from project 'FutebolQuizBR')
+
+SwiftDriver\ Compilation\ Requirements DiaVerde normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DiaVerde -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.SwiftFileList -DDEBUG -DFOOTBALL_WIDGET -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.6-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DiaVerde-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Rima.swift (in target 'DiaVerde' from project 'FutebolQuizBR')
+
+SwiftMergeGeneratedHeaders /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources/DiaVerde-Swift.h /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-Swift.h (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-swiftHeaderTool -arch arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde-Swift.h -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/DerivedSources/DiaVerde-Swift.h
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftmodule (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftmodule /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftdoc (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftdoc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.abi.json (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftsourceinfo (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build/Objects-normal/arm64/DiaVerde.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/DiaVerde.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver VerdeMente normal arm64 com.apple.xcode.tools.swift.compiler (in target 'VerdeMente' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name VerdeMente -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.6-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/VerdeMente-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/VerdeMente-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/VerdeMente-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/VerdeMente-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Products/CampoDebug-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/Objects-normal/arm64/VerdeMente-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br -experimental-emit-module-separately -disable-cmo
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Giro.swift:56:49: error: Consecutive statements on a line must be separated by ';' (in target 'VerdeMente' from project 'FutebolQuizBR')
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Sources/Giro.swift:69:21: error: Consecutive statements on a line must be separated by ';' (in target 'VerdeMente' from project 'FutebolQuizBR')
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Build/DerivedData/SDKExplicitPrecompiledModules
+
+
+Result bundle written to path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/BuildSecond.xcresult
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftDriver VerdeMente normal arm64 com.apple.xcode.tools.swift.compiler (in target 'VerdeMente' from project 'FutebolQuizBR')
+	Building project FutebolQuizBR with scheme VerdeMente and configuration CampoDebug
+(2 failures)

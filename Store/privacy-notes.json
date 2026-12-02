@@ -1,0 +1,29 @@
+{
+  "tracking": false,
+  "advertising": false,
+  "purchases": false,
+  "developerBackend": false,
+  "onDevice": [
+    "quiz answers",
+    "round history",
+    "daily streak",
+    "season bests",
+    "cached optional questions"
+  ],
+  "appGroup": "only this app and its widget extension",
+  "optionalAppleGameCenter": [
+    "Apple player identity",
+    "question IDs and duel scores",
+    "season score submission",
+    "friends leaderboard"
+  ],
+  "optionalOpenTriviaDB": {
+    "requestData": "IP address visible to API server, standard HTTPS request",
+    "authentication": "none",
+    "noProgressUploaded": true
+  },
+  "permissions": [
+    "local notification alert and sound, optional after explanation"
+  ],
+  "storeSubmission": "Review Apple Game Center processing and the current API provider privacy policy when completing App Store Connect labels; no blanket Data Not Collected claim for the optional online modes."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "staged catalog before device acceptance",
+  "tierOne": [
+    "en-US",
+    "en-GB",
+    "en-CA",
+    "fr-CA",
+    "en-AU",
+    "de-DE",
+    "fr-FR",
+    "it-IT",
+    "nl-NL",
+    "ja-JP",
+    "ko-KR",
+    "sv-SE",
+    "da-DK",
+    "nb-NO",
+    "fi-FI"
+  ],
+  "additional": [
+    "ar-SA",
+    "zh-Hant",
+    "pt-BR",
+    "es"
+  ],
+  "catalogKeys": 174,
+  "tourCount": 12,
+  "questionCount": 240,
+  "packCount": 2,
+  "englishFallbackFields": 0,
+  "canonicalAnswersHash": "95fa48f56df66be54bdb080aa871a64ac29c2ed7853012afa61259bd13c1fc71",
+  "identicalIconFiles": [
+    "Contents.json",
+    "Emblema.png"
+  ]
+}

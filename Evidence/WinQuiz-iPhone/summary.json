@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "54BE2813-E8E0-4F37-94B8-475D71143D7A",
+        "deviceName" : "GF isolated manual-qa 048f94a3a0ac44ae9a013e7a5d0e94da iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 3,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "VerdeMente · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796162703.481,
+  "passedTests" : 3,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796162533.448,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to get matching snapshot: No matches found for Elements matching predicate '\"result-score\" IN identifiers' from input {(\n    StaticText, label: 'The early years',\n    StaticText, identifier: 'result', label: 'Round complete',\n    StaticText, identifier: 'result', label: '400',\n    StaticText, identifier: 'result', label: '4 / 10 · Correct',\n    StaticText, label: 'Hand the device to Player 2.',\n    StaticText, label: 'WINQUIZ 1',\n    StaticText, label: 'Know the game.',\n    StaticText, label: 'Brazilian football. A world of stories.',\n    StaticText, label: '0',\n    StaticText, label: '400',\n    StaticText, label: 'Day streak',\n    StaticText, label: 'Best round',\n    StaticText, label: 'Question of the day',\n    StaticText, label: 'Which club is closely linked to Zico?',\n    StaticText, label: 'Choose your field',\n    StaticText, label: '10 questions · 20 seconds each',\n    StaticText, label: 'Four-week knowledge cup',\n    StaticText, label: '0',\n    StaticText, label: '/ 5 600 points',\n    StaticText, label: 'Your best score in each category counts for this 28-day season (UTC).',\n    StaticText, label: 'Derby big quiz',\n    StaticText, label: 'Rio & Brazil classics',\n    StaticText, label: 'Every first Saturday · available offline anytime',\n    StaticText, label: 'Editorial quiz calendar. Not a match schedule.',\n    StaticText, label: 'Resume saved round',\n    StaticText, label: 'Tours',\n    StaticText, label: '12 tours · 240 questions',\n    StaticText, label: 'Quiz notebook',\n    StaticText, label: 'Accuracy, badges and sources',\n    StaticText, label: 'Answer today’s question',\n    StaticText, label: 'Clubs',\n    StaticText, label: 'National team'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Other from legacy attributes vs StaticText from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 48;\n    \"XC_kAXXCAttributeElementBaseType\" = UILabel;\n    \"XC_kAXXCAttributeElementType\" = UILabel;\n    \"XC_kAXXCAttributeTraits\" = 8590000128;\n}\nSee test report attachments for more detail.",
+      "targetName" : "ProvaCampo",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "qVerde/test06DuelResumesAfterRelaunch()",
+      "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/test06DuelResumesAfterRelaunch",
+      "testName" : "test06DuelResumesAfterRelaunch()"
+    }
+  ],
+  "title" : "Test - VerdeMente",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 4
+}

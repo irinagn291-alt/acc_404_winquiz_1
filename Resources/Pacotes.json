@@ -1,0 +1,82 @@
+[
+  {
+    "id": "paulista",
+    "name": {
+      "en": "São Paulo classics",
+      "pt-BR": "Clássicos paulistas",
+      "es": "Clásicos de São Paulo",
+      "de": "Derbys aus São Paulo",
+      "fr": "Classiques de São Paulo",
+      "it": "Derby di São Paulo",
+      "ar-SA": "كلاسيكيات ساو باولو",
+      "zh-Hant": "聖保羅經典對決",
+      "en-GB": "São Paulo classics",
+      "en-US": "São Paulo classics",
+      "en-CA": "São Paulo classics",
+      "en-AU": "São Paulo classics",
+      "de-DE": "Derbys aus São Paulo",
+      "fr-FR": "Classiques de São Paulo",
+      "it-IT": "Derby di São Paulo",
+      "nl-NL": "De klassiekers van São Paulo",
+      "ja-JP": "サンパウロの名勝負",
+      "ko-KR": "상파울루의 명승부",
+      "sv-SE": "Klassiker från São Paulo",
+      "da-DK": "São Paulos klassikere",
+      "nb-NO": "Klassikere fra São Paulo",
+      "fi-FI": "São Paulon klassikot",
+      "fr-CA": "Classiques de São Paulo"
+    },
+    "ids": [
+      "derbies03",
+      "derbies08",
+      "derbies09",
+      "derbies10",
+      "clubs01",
+      "clubs02",
+      "clubs06",
+      "clubs07",
+      "clubs11",
+      "clubs12"
+    ]
+  },
+  {
+    "id": "rio-brasil",
+    "name": {
+      "en": "Rio & Brazil classics",
+      "pt-BR": "Rio e Seleção",
+      "es": "Río y Brasil",
+      "de": "Rio und Brasilien",
+      "fr": "Rio et Brésil",
+      "it": "Rio e Brasile",
+      "ar-SA": "كلاسيكيات ريو والبرازيل",
+      "zh-Hant": "里約與巴西經典對決",
+      "en-GB": "Rio & Brazil classics",
+      "en-US": "Rio & Brazil classics",
+      "en-CA": "Rio & Brazil classics",
+      "en-AU": "Rio & Brazil classics",
+      "de-DE": "Rio und Brasilien",
+      "fr-FR": "Rio et Brésil",
+      "it-IT": "Rio e Brasile",
+      "nl-NL": "Rio & Braziliaanse klassiekers",
+      "ja-JP": "リオとブラジルの名勝負",
+      "ko-KR": "리우와 브라질의 명승부",
+      "sv-SE": "Klassiker från Rio och Brasilien",
+      "da-DK": "Klassikere fra Rio og Brasilien",
+      "nb-NO": "Klassikere fra Rio og Brasil",
+      "fi-FI": "Rion ja Brasilian klassikot",
+      "fr-CA": "Rio et Brésil"
+    },
+    "ids": [
+      "derbies01",
+      "derbies04",
+      "derbies12",
+      "clubs08",
+      "legends03",
+      "legends04",
+      "legends05",
+      "national03",
+      "national04",
+      "national10"
+    ]
+  }
+]

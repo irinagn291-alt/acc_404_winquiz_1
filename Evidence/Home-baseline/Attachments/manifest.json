@@ -1,0 +1,17 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "E79803F3-4199-4ED5-A536-FF80065D6FE9",
+        "deviceName" : "GF isolated manual-qa 6621c45c173b4ef1a6a5646f32e1c2e9 iPhone 18 Pro",
+        "exportedFileName" : "716689B4-BCD4-4EE8-875C-1892E8938F8B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "home-en-US-live_0_FE716C01-4B52-48FB-88C9-8D6DA58E1B05.png",
+        "timestamp" : 1796179954.664
+      }
+    ],
+    "testIdentifier" : "qVerde/testHomeUSWithDailyResult()",
+    "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/testHomeUSWithDailyResult"
+  }
+]

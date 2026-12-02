@@ -1,0 +1,60 @@
+home|Spielen|Jouer|Gioca|Spelen|プレイ|플레이|Spela|Spil|Spill|Pelaa
+duels|Duelle|Duels|Duelli|Duels|対戦|대결|Dueller|Dueller|Dueller|Kaksintaistelut
+ranking|Bestenliste|Classement|Classifica|Ranglijst|ランキング|순위표|Topplista|Rangliste|Toppliste|Tulostaulukko
+settings|Einstellungen|Paramètres|Impostazioni|Instellingen|設定|설정|Inställningar|Indstillinger|Innstillinger|Asetukset
+language|Sprache|Langue|Lingua|Taal|言語|언어|Språk|Sprog|Språk|Kieli
+systemLanguage|Gerätesprache verwenden|Utiliser la langue de l’appareil|Usa la lingua del dispositivo|Apparaattaal gebruiken|デバイスの言語を使う|기기 언어 사용|Använd enhetens språk|Brug enhedens sprog|Bruk enhetens språk|Käytä laitteen kieltä
+headline|Kennst du das Spiel?|Connaissez-vous le jeu ?|Quanto conosci il gioco?|Hoe goed ken je het spel?|ブラジルサッカーをどれだけ知っていますか？|브라질 축구를 얼마나 아시나요?|Hur bra kan du spelet?|Hvor godt kender du spillet?|Hvor godt kjenner du spillet?|Kuinka hyvin tunnet pelin?
+subhead|Brasilianischer Fußball und seine Geschichten.|Le football brésilien et ses histoires.|Il calcio brasiliano e le sue storie.|Braziliaans voetbal en zijn verhalen.|ブラジルサッカーの歴史をクイズで振り返ろう。|퀴즈로 만나는 브라질 축구의 역사.|Brasiliansk fotboll och dess historia.|Brasiliansk fodbold og dens historie.|Brasiliansk fotball og historiene bak.|Brasilialaisen jalkapallon tarinat.
+daily|Frage des Tages|Question du jour|Domanda del giorno|Vraag van de dag|今日の問題|오늘의 문제|Dagens fråga|Dagens spørgsmål|Dagens spørsmål|Päivän kysymys
+start|Runde starten|Commencer la manche|Inizia il turno|Ronde starten|ラウンドを始める|라운드 시작|Starta rundan|Start runden|Start runden|Aloita kierros
+continue|Weiter|Continuer|Continua|Doorgaan|続ける|계속|Fortsätt|Fortsæt|Fortsett|Jatka
+resume|Gespeicherte Runde fortsetzen|Reprendre la manche|Riprendi il turno salvato|Opgeslagen ronde hervatten|保存したラウンドを再開|저장한 라운드 계속하기|Fortsätt den sparade rundan|Fortsæt den gemte runde|Fortsett den lagrede runden|Jatka tallennettua kierrosta
+leave|Speichern und verlassen|Enregistrer et quitter|Salva ed esci|Opslaan en afsluiten|保存して終了|저장하고 나가기|Spara och avsluta|Gem og afslut|Lagre og avslutt|Tallenna ja poistu
+next|Nächste Frage|Question suivante|Domanda successiva|Volgende vraag|次の問題|다음 문제|Nästa fråga|Næste spørgsmål|Neste spørsmål|Seuraava kysymys
+finish|Ergebnisse ansehen|Voir les résultats|Vedi i risultati|Bekijk de resultaten|結果を見る|결과 보기|Visa resultat|Se resultatet|Se resultatet|Katso tulokset
+done|Fertig|Terminé|Fine|Klaar|完了|완료|Klar|Færdig|Ferdig|Valmis
+points|Punkte|points|punti|punten|点|점|poäng|point|poeng|pistettä
+question|Frage|Question|Domanda|Vraag|問題|문제|Fråga|Spørgsmål|Spørsmål|Kysymys
+tours|Runden|Parcours|Percorsi|Rondes|ラウンド|라운드|Rundor|Runder|Runder|Kierrokset
+notebook|Quiznotizbuch|Carnet du quiz|Taccuino del quiz|Quiznotitieboek|クイズノート|퀴즈 노트|Quizanteckningar|Quiznoter|Quiznotater|Tietovisan muistikirja
+factIndex|Fragenregister|Index des questions|Indice delle domande|Vragenregister|問題索引|문제 색인|Frågeregister|Spørgsmålsregister|Spørsmålsregister|Kysymyshakemisto
+searchID|Fragen-ID suchen|Rechercher par identifiant|Cerca per ID della domanda|Zoek op vraag-ID|問題IDで検索|문제 ID로 검색|Sök på frågans ID|Søg efter spørgsmåls-ID|Søk etter spørsmåls-ID|Hae kysymystunnuksella
+verifiedOn|Geprüft am|Vérifié le|Verificato il|Gecontroleerd op|確認日|확인 날짜|Kontrollerad den|Kontrolleret den|Kontrollert den|Tarkistettu
+localDuel|Duell auf einem Gerät|Duel sur un seul appareil|Duello sullo stesso dispositivo|Duel op één apparaat|1台で対戦|한 기기로 대결|Duell på samma enhet|Duel på samme enhed|Duell på samme enhet|Kaksintaistelu samalla laitteella
+player1|Spieler 1|Joueur 1|Giocatore 1|Speler 1|プレイヤー1|플레이어 1|Spelare 1|Spiller 1|Spiller 1|Pelaaja 1
+player2|Spieler 2|Joueur 2|Giocatore 2|Speler 2|プレイヤー2|플레이어 2|Spelare 2|Spiller 2|Spiller 2|Pelaaja 2
+passDevice|Gib das Gerät an Spieler 2 weiter.|Passez l’appareil au joueur 2.|Passa il dispositivo al giocatore 2.|Geef het apparaat aan speler 2.|デバイスをプレイヤー2に渡してください。|플레이어 2에게 기기를 넘겨주세요.|Ge enheten till spelare 2.|Giv enheden til spiller 2.|Gi enheten til spiller 2.|Anna laite pelaajalle 2.
+handoff|An Spieler 2 weitergeben|Passer au joueur 2|Passa al giocatore 2|Geef door aan speler 2|プレイヤー2に渡す|플레이어 2에게 넘기기|Ge enheten till spelare 2|Giv enheden til spiller 2|Gi enheten til spiller 2|Siirry pelaajan 2 vuoroon
+duelResult|Duellergebnis|Résultat du duel|Risultato del duello|Dueluitslag|対戦結果|대결 결과|Duellresultat|Duelresultat|Duellresultat|Kaksintaistelun tulos
+winner|Sieger|Gagnant|Vincitore|Winnaar|勝者|승자|Vinnare|Vinder|Vinner|Voittaja
+draw|Unentschieden|Match nul|Pareggio|Gelijkspel|引き分け|무승부|Oavgjort|Uafgjort|Uavgjort|Tasapeli
+timedPlay|Mit Zeitlimit spielen|Jouer avec chronomètre|Gioca a tempo|Spelen met timer|制限時間あり|시간 제한 켜기|Spela med tidtagning|Spil med tidsgrænse|Spill med tidsgrense|Pelaa aikarajalla
+calmPlay|Ohne Zeitlimit spielen|Jouer à votre rythme|Gioca senza fretta|Speel op je eigen tempo|時間制限なし|시간 제한 없이 플레이|Spela i din egen takt|Spil i dit eget tempo|Spill i ditt eget tempo|Pelaa omaan tahtiin
+radioDesk|Sendekabine|Cabine de diffusion|Cabina di trasmissione|Radiocabine|放送ブース|중계석|Sändningsbås|Radioboks|Sendebod|Selostuskoppi
+radioTitle|Derby-Radio|Radio Derby|Radio Derby|Derbyradio|ダービーラジオ|더비 라디오|Derbyradio|Derbyradio|Derbyradio|Derbyradio
+radioAdmission|Eintrittskarte|Billet de la manche|Biglietto del turno|Toegangsbewijs|入場券|입장권|Inträdesbiljett|Adgangsbillet|Inngangsbillett|Pääsylippu
+radioPlayInfo|Je zehn gleich schwere Fragen. Spielt abwechselnd auf demselben Gerät.|Dix questions de difficulté équivalente par personne, à tour de rôle sur le même appareil.|Dieci domande di pari difficoltà a testa, a turno sullo stesso dispositivo.|Elk tien vragen van gelijke moeilijkheid. Speel om beurten op één apparaat.|1人10問。同じ難易度の問題を、1台のデバイスで交代して解きます。|한 기기로 번갈아 풉니다. 각자 같은 난이도의 문제 10개를 받습니다.|Tio lika svåra frågor var. Turas om på samma enhet.|Ti spørgsmål af samme sværhedsgrad til hver. Skift tur på samme enhed.|Ti like vanskelige spørsmål hver. Bytt på å bruke samme enhet.|Kummallekin kymmenen yhtä vaikeaa kysymystä. Vuorotelkaa samalla laitteella.
+radioQuestionTicket|Fragekarte|Billet de la question|Biglietto della domanda|Vraagkaart|問題チケット|문제 티켓|Frågebiljett|Spørgsmålsbillet|Spørsmålsbillett|Kysymyslippu
+radioHandoff|Seitenwechsel|Changement de camp|Cambio di campo|Kantwissel|交代の時間|교대 시간|Sidbyte|Sideskift|Sidebytte|Vuoronvaihto
+radioClosedMic|Erster Durchgang beendet|Premier tour terminé|Primo turno concluso|Eerste beurt afgelopen|最初のターン終了|첫 번째 차례 종료|Första turen slut|Første tur slut|Første tur er over|Ensimmäinen vuoro päättyi
+radioNextMic|Als Nächstes am Mikrofon|Au micro suivant|Al microfono il prossimo|Volgende aan de microfoon|次のマイクへ|다음 마이크|Nästa vid mikrofonen|Næste ved mikrofonen|Neste ved mikrofonen|Seuraava mikrofonissa
+radioFinal|Schlusspfiff|Coup de sifflet final|Fischio finale|Eindsignaal|試合終了の笛|종료 휘슬|Slutsignal|Slutfløjt|Sluttsignal|Loppuvihellys
+radioSeconds|Verbleibende Sekunden|Secondes restantes|Secondi rimanenti|Seconden resterend|残り時間|남은 시간|Sekunder kvar|Sekunder tilbage|Sekunder igjen|Aikaa jäljellä
+radioQuestionDial|Frageskala|Cadran des questions|Scala delle domande|Vragenschaal|問題ダイヤル|문제 다이얼|Frågeskala|Spørgsmålsskala|Spørsmålsskala|Kysymysasteikko
+radioPaper|Sportredaktion|Rubrique sportive|Pagina sportiva|Sportredactie|スポーツ欄|스포츠면|Sportredaktionen|Sportsredaktionen|Sportsredaksjonen|Urheilutoimitus
+introTicket|Dein Ticket fürs Derby|Votre billet pour le derby|Il tuo biglietto per il derby|Je ticket voor de derby|ダービーのチケット|더비 입장권|Din biljett till derbyt|Din billet til derbyet|Billetten din til derbyet|Lippusi derbyyn
+introTicketBody|Nimm Platz für ein Quiz zur brasilianischen Fußballgeschichte.|Prenez place pour un quiz sur l’histoire du football brésilien.|Prendi posto per il quiz sulla storia del calcio brasiliano.|Neem plaats voor een quiz over de geschiedenis van het Braziliaanse voetbal.|席について、ブラジルサッカーの歴史クイズに挑戦しましょう。|자리에 앉아 브라질 축구 역사 퀴즈를 시작해 보세요.|Slå dig ner för ett quiz om brasiliansk fotbollshistoria.|Tag plads til en quiz om brasiliansk fodboldhistorie.|Sett deg godt til rette for en quiz om brasiliansk fotballhistorie.|Istu alas ja haasta itsesi brasilialaisen jalkapallon historiassa.
+introSides|Zwei Farben, zwei Spielzüge|Deux couleurs, deux tours|Due colori, due turni|Twee kleuren, twee beurten|ふたつの色、ふたりのターン|두 색, 두 사람의 차례|Två färger, två turer|To farver, to ture|To farger, to turer|Kaksi väriä, kaksi vuoroa
+introSidesBody|Gib nach deinem Zug das Gerät weiter. Die Fragen sind gleich schwer.|Passez l’appareil après votre tour. Les questions ont la même difficulté.|Passa il dispositivo dopo il tuo turno. Le domande hanno la stessa difficoltà.|Geef het apparaat na je beurt door. De vragen zijn even moeilijk.|自分のターンが終わったらデバイスを相手へ。同じ難易度の問題が出ます。|자신의 차례가 끝나면 상대에게 기기를 넘기세요. 문제의 난이도는 같습니다.|Ge vidare enheten när din tur är slut. Frågorna är lika svåra.|Giv enheden videre efter din tur. Spørgsmålene er lige svære.|Gi enheten videre etter din tur. Spørsmålene er like vanskelige.|Anna laite eteenpäin vuorosi jälkeen. Kysymykset ovat yhtä vaikeita.
+introQuestion|Erste Frage auf Sendung|Première question à l’antenne|La prima domanda va in onda|De eerste vraag gaat de ether in|最初の問題、オンエア|첫 문제가 방송됩니다|Första frågan i etern|Første spørgsmål i æteren|Første spørsmål på lufta|Ensimmäinen kysymys eetterissä
+introQuestionBody|Beginnt mit einem Duell zu den frühen Jahren. Spielt in eurem Tempo.|Lancez un duel sur les premières années et jouez à votre rythme.|Inizia un duello sui primi anni e gioca al tuo ritmo.|Begin een duel over de beginjaren en speel op je eigen tempo.|「黎明期」の対戦を始めて、自分のペースで答えましょう。|‘초창기’ 대결을 시작해 자신의 속도로 풀어 보세요.|Starta en duell om de tidiga åren och spela i din egen takt.|Start en duel om de tidlige år, og spil i dit eget tempo.|Start en duell om de tidlige årene og spill i ditt eget tempo.|Aloita kaksintaistelu alkuvuosista ja pelaa omaan tahtiin.
+introSkip|Überspringen|Passer|Salta|Overslaan|スキップ|건너뛰기|Hoppa över|Spring over|Hopp over|Ohita
+introBack|Zurück|Retour|Indietro|Terug|戻る|뒤로|Tillbaka|Tilbage|Tilbake|Takaisin
+introStart|Erste Frage spielen|Jouer la première question|Gioca la prima domanda|Speel de eerste vraag|最初の問題を始める|첫 문제 풀기|Spela första frågan|Spil første spørgsmål|Spill det første spørsmålet|Aloita ensimmäisestä kysymyksestä
+review|Alle Antworten nachlesen|Revoir chaque réponse|Rivedi tutte le risposte|Bekijk alle antwoorden|すべての回答を確認|모든 답변 검토|Granska varje svar|Se alle svar|Se alle svar|Tarkista kaikki vastaukset
+correctAnswer|Richtige Antwort|Bonne réponse|Risposta corretta|Juist antwoord|正解|정답|Rätt svar|Korrekt svar|Riktig svar|Oikea vastaus
+yourAnswer|Deine Antwort|Votre réponse|La tua risposta|Jouw antwoord|あなたの回答|내 답변|Ditt svar|Dit svar|Ditt svar|Vastauksesi
+unanswered|Keine Antwort|Sans réponse|Nessuna risposta|Geen antwoord|未回答|미응답|Inget svar|Intet svar|Ikke besvart|Ei vastausta
+rematch|Falsche Antworten wiederholen|Rejouer les questions manquées|Riprova le domande sbagliate|Herhaal gemiste vragen|間違えた問題に再挑戦|틀린 문제 다시 풀기|Försök igen på missade frågor|Prøv de forkerte spørgsmål igen|Prøv de ubesvarte eller feilbesvarte spørsmålene|Yritä väärin menneitä kysymyksiä uudelleen
+tour1|Die frühen Jahre|Les premières années|I primi anni|De beginjaren|黎明期|초창기|De tidiga åren|De tidlige år|De tidlige årene|Alkuvuodet

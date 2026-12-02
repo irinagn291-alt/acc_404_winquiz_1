@@ -1,0 +1,11 @@
+de-DE|Wer erhielt bei der FIFA-Klub-WM {year} den {award}?|Goldenen Ball|Silbernen Ball|Bronzenen Ball|Wo fand die Copa América {year} statt?|Wer gewann die Copa América {year}?
+fr-FR|Qui a remporté le {award} à la Coupe du monde des clubs de la FIFA en {year} ?|Ballon d’or|Ballon d’argent|Ballon de bronze|Où s’est jouée la Copa América {year} ?|Quelle équipe a remporté la Copa América {year} ?
+it-IT|Chi ha vinto il {award} alla Coppa del mondo per club FIFA del {year}?|Pallone d’oro|Pallone d’argento|Pallone di bronzo|Dove si è disputata la Copa América del {year}?|Quale nazionale ha vinto la Copa América del {year}?
+nl-NL|Wie won de {award} op het WK voor clubs van {year}?|Gouden Bal|Zilveren Bal|Bronzen Bal|Waar werd de Copa América in {year} gespeeld?|Welk team won de Copa América in {year}?
+ja-JP|{year}年のFIFAクラブワールドカップで{award}を受賞した選手は誰ですか？|ゴールデンボール|シルバーボール|ブロンズボール|{year}年のコパ・アメリカはどこで開催されましたか？|{year}年のコパ・アメリカで優勝した国はどこですか？
+ko-KR|{year}년 FIFA 클럽 월드컵에서 {award}을 받은 선수는 누구인가요?|골든볼|실버볼|브론즈볼|{year}년 코파 아메리카가 열린 곳은 어디인가요?|{year}년 코파 아메리카에서 우승한 팀은 어디인가요?
+sv-SE|Vem vann {award} vid FIFA:s klubblags-VM {year}?|Guldbollen|Silverbollen|Bronsbollen|Var spelades Copa América {year}?|Vilket lag vann Copa América {year}?
+da-DK|Hvem vandt {award} ved FIFA’s klub-VM i {year}?|den gyldne bold|sølvbolden|bronzebolden|Hvor blev Copa América spillet i {year}?|Hvilket hold vandt Copa América i {year}?
+nb-NO|Hvem fikk {award} i FIFAs klubb-VM i {year}?|gullballen|sølvballen|bronseballen|Hvor ble Copa América spilt i {year}?|Hvilket lag vant Copa América i {year}?
+fi-FI|Kuka sai palkinnon nimeltä {award} FIFA:n seurajoukkueiden MM-kisoissa vuonna {year}?|Kultainen pallo|Hopeinen pallo|Pronssinen pallo|Missä vuoden {year} Copa América pelattiin?|Mikä joukkue voitti Copa Américan vuonna {year}?
+es|¿Quién ganó el {award} en el Mundial de Clubes de la FIFA de {year}?|Balón de Oro|Balón de Plata|Balón de Bronce|¿Dónde se disputó la Copa América de {year}?|¿Qué selección ganó la Copa América de {year}?

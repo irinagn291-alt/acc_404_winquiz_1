@@ -1,0 +1,37 @@
+nl-NL|text:wq-10-02|Welke prijs kreeg Sissi op het WK van 1999 voor vrouwen?
+nl-NL|text:wq-10-06|Wie won zowel de Gouden Bal als de Gouden Schoen op het WK van 2007 voor vrouwen?
+sv-SE|text:national10|På vilken arena spelades matchen mellan Brasilien och Uruguay i slutomgången av herr-VM 1950?
+ja-JP|explanation:national01|ブラジルは開催国のスウェーデンを5–2で破り、初優勝を飾りました。
+ja-JP|explanation:national02|ブラジルは横浜でドイツと対戦し、2–0で勝利しました。
+ja-JP|explanation:national07|ロナウドは決勝の後半に2得点を挙げ、ブラジルは2–0で勝利しました。
+ja-JP|explanation:national09|ブラジルはメキシコシティでイタリアを4–1で破りました。
+ja-JP|explanation:wq-02-11|ブラジルは準決勝に5–2で勝利し、ペレは後半だけで3点を挙げました。
+ja-JP|explanation:wq-02-13|アマリルドとジトが得点し、その後ヴァヴァが3–1としました。
+ja-JP|explanation:wq-03-11|ブラジルに0–1で敗れた試合で、イングランドのゴールを守ったのはバンクスです。
+ja-JP|explanation:wq-04-08|延長戦を終えても同点のまま、ブラジルがPK戦を3–2で制しました。
+ja-JP|explanation:wq-04-09|ロマーリオのアシストからベベトが後半にゴールを決め、1–0としました。
+ja-JP|explanation:wq-04-10|オランダが2–2に追いついた後、ブランコがフリーキックを直接決めました。
+ja-JP|explanation:wq-04-11|ロマーリオがヘディングで決め、ブラジルはスウェーデンを1–0で破りました。
+ja-JP|explanation:wq-05-11|ロナウジーニョのフリーキックで準々決勝のスコアは2–1になりました。
+ja-JP|explanation:wq-05-12|リバウドが後半に先制し、ロナウドが追加点を挙げて2–0としました。
+ja-JP|explanation:wq-05-13|ブラジルが5–2で勝利した試合で、エジミウソンはチームの3点目を決めました。
+ja-JP|explanation:wq-09-14|交代出場のアドリアーノ・ガビルが決勝点を挙げ、チームは1–0で勝利しました。
+ja-JP|explanation:wq-10-01|エラーニが唯一のゴールを決め、ブラジルは日本に1–0で勝ちました。
+ja-JP|explanation:wq-10-04|上海の虹口足球場で行われた決勝で、ドイツが2–0で勝利しました。
+ja-JP|text:wq-10-14|1999年FIFA女子ワールドカップで、ブラジルが7–1で破った相手はどこですか？
+ja-JP|explanation:wq-11-15|ナウチコが第1戦を1–0で制しましたが、クルゼイロはホームの第2戦に2–0で勝ち、逆転しました。
+ja-JP|explanation:wq-11-16|第2戦ではマルセリーニョがフリーキックを決め、コリンチャンスが2–1としました。
+ja-JP|explanation:wq-12-12|ミネイロンでディエゴ・タルデリがダトロのクロスを頭で合わせ、アトレチコ・ミネイロが2試合合計3–0で勝利しました。
+ja-JP|explanation:wq-12-15|サンパウロは第1戦に1–0で勝利し、モルンビーでの第2戦はフラメンゴと1–1で引き分けました。
+ko-KR|explanation:national01|브라질은 개최국 스웨덴을 5–2로 꺾고 첫 우승을 차지했습니다.
+ko-KR|explanation:national09|브라질은 멕시코시티에서 이탈리아를 4–1로 꺾었습니다.
+ko-KR|explanation:wq-02-13|아마리우두와 지투가 먼저 골을 넣었고, 바바가 추가 골로 3–1을 만들었습니다.
+ko-KR|explanation:wq-04-09|후반에 호마리우의 도움을 받은 베베투가 골을 넣어 1–0을 만들었습니다.
+ko-KR|explanation:wq-04-10|네덜란드가 2–2 동점을 만든 뒤 브랑쿠가 프리킥으로 골을 넣었습니다.
+ko-KR|explanation:wq-04-11|호마리우의 헤더 골로 브라질은 스웨덴을 1–0으로 이겼습니다.
+ko-KR|explanation:wq-05-11|호나우지뉴가 프리킥 골을 넣어 8강전 점수를 2–1로 만들었습니다.
+ko-KR|explanation:wq-05-12|히바우두가 후반에 첫 골을 넣었고, 호나우두가 추가 골로 2–0을 만들었습니다.
+ko-KR|text:wq-10-14|1999년 FIFA 여자 월드컵에서 브라질이 7–1로 이긴 상대는 어디인가요?
+ko-KR|explanation:wq-11-15|나우치쿠가 1차전에서 1–0으로 이겼지만, 크루제이루가 홈 2차전에서 2–0으로 이겨 뒤집었습니다.
+ko-KR|explanation:wq-11-16|마르셀리뉴가 2차전에서 프리킥 골을 넣어 코린치앙스가 2–1로 앞섰습니다.
+ko-KR|explanation:wq-12-15|상파울루는 1차전을 1–0으로 이겼고, 모룸비에서 열린 2차전에서 플라멩구와 1–1로 비겼습니다.

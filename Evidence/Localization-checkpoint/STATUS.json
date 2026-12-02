@@ -1,0 +1,21 @@
+{
+  "ready_drafts": [
+    "de-DE",
+    "fi-FI",
+    "fr-FR",
+    "ja-JP",
+    "ko-KR",
+    "nl-NL",
+    "sv-SE"
+  ],
+  "in_progress_cached_segments": {
+    "da-DK": 240
+  },
+  "merged_into_app_resources": true,
+  "remaining": "Independent native-speaker review and a separate visual capture of the transient system launch storyboard.",
+  "merge_mode": "Existing drafts, manually authored translations and editorial corrections. No model or external translator used in this audit.",
+  "device_acceptance": {
+    "iPhone": 12,
+    "iPad": 6
+  }
+}

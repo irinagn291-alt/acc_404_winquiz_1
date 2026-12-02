@@ -1,0 +1,68 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "1670D186-6190-44BC-9928-74B0106A5F13.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-duel-result_0_996E669A-E986-4EA6-BDC6-66D85605D0CC.png",
+        "timestamp" : 1796163561.963
+      }
+    ],
+    "testIdentifier" : "qVerde/test06DuelResumesAfterRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/test06DuelResumesAfterRelaunch"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "B7AA9900-AF3E-427A-B2AC-BAA6D6211F7F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-pt-BR_0_5DB221C6-4D0C-4E81-BEA0-1CFD24F0D8DA.png",
+        "timestamp" : 1796163641.135
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "6810A553-5674-48E7-A730-3E317F976E39.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-zh-Hant_0_369C32EB-04C1-4675-98B1-A52641812B7F.png",
+        "timestamp" : 1796163626.084
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "851010D3-04FA-4D85-921D-71D3695A3776.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-ar-SA_0_2BA34E68-4ED8-4EFB-A2F1-28A81647815A.png",
+        "timestamp" : 1796163610.558
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "E0D71756-007B-4DCD-9E1A-EFF0010282EB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-en-US_0_B5C4FB70-9B0C-4283-A621-759328CD057E.png",
+        "timestamp" : 1796163595.523
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F08F58FD-B9DF-4D92-B4E5-DE34ECBAEB26",
+        "deviceName" : "GF isolated manual-qa 4e225fee54cd4592a2e06bcb06b9e746 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "790BD1E1-71EE-4793-8777-8F7E84D68962.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-en-GB_0_EE93FB99-1886-48CA-9946-203239E3ADA2.png",
+        "timestamp" : 1796163580.683
+      }
+    ],
+    "testIdentifier" : "qVerde/test07QuestionIDInFiveLocales()",
+    "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/test07QuestionIDInFiveLocales"
+  }
+]

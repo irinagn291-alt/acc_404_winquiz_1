@@ -1,0 +1,52 @@
+de-DE|wq-01-01|Wer wurde bei der Copa América 1919 hinter Brasilien Zweiter?|Brasilien gewann die Meisterschaft im eigenen Land. Uruguay belegte den zweiten Platz.
+de-DE|wq-01-02|Wer wurde bei der Copa América 1922 hinter Brasilien Zweiter?|Brasilien richtete das Turnier aus und gewann. Paraguay wurde Zweiter.
+de-DE|wq-01-03|Wo fand die Copa América 1949 statt?|Brasilien richtete das Turnier aus und besiegte Paraguay im Entscheidungsspiel um den Titel.
+de-DE|wq-01-04|Welche Mannschaft gewann die Copa América 1937?|Argentinien gewann den Titel im eigenen Land. Brasilien wurde Zweiter.
+de-DE|wq-01-05|Wo fand die Copa América 1945 statt?|Chile richtete das Turnier aus. Argentinien holte den Titel, Brasilien wurde Zweiter.
+de-DE|wq-01-06|Wo fand die Copa América 1946 statt?|Argentinien richtete das Turnier aus und gewann. Brasilien wurde Zweiter.
+de-DE|wq-01-07|Welche Mannschaft gewann die Copa América 1953?|Paraguay gewann das Turnier in Peru. Brasilien wurde Zweiter.
+de-DE|wq-01-08|Gegen wen spielte Brasilien in seiner einzigen Partie bei der Männer-WM 1934?|Brasilien spielte gegen Spanien und verlor 1–3.
+de-DE|wq-01-09|Wie endete das Spiel gegen Polen bei der Männer-WM 1938, wenn Brasilien zuerst steht?|Das offizielle Ergebnis des Spiels Brasilien – Polen lautet 6–5.
+de-DE|wq-01-10|Wer erzielte bei der Männer-WM 1938 drei Tore gegen Polen?|Leônidas traf einmal in der regulären Spielzeit und zweimal in der Verlängerung.
+de-DE|wq-01-11|Wer erzielte bei der Männer-WM 1934 Brasiliens einziges Tor gegen Spanien?|Leônidas traf in der zweiten Halbzeit. Brasilien verlor 1–3.
+de-DE|wq-01-12|Wo spielte Brasilien bei der ersten Männer-WM 1930?|Uruguay richtete die erste Weltmeisterschaft aus und gewann sie.
+de-DE|wq-01-13|Wer landete in der Finalrunde der Männer-WM 1950 vor Brasilien?|Uruguay besiegte Brasilien im letzten Spiel der Finalrunde und holte den Titel.
+de-DE|wq-01-14|Welche Mannschaft aus der Finalrunde der Männer-WM 1950 kam von der Iberischen Halbinsel?|Spanien spielte in der Finalrunde mit Brasilien, Schweden und Uruguay.
+de-DE|wq-01-15|Wie viele Tore erzielte Polen bei der Männer-WM 1938 gegen Brasilien?|Wilimowski traf viermal und Scherfke einmal.
+de-DE|wq-01-16|Wer trainierte Brasilien bei der Männer-WM 1934?|Luiz Augusto Vinhaes betreute Brasilien in seinem einzigen Spiel gegen Spanien.
+ja-JP|wq-01-01|1919年のコパ・アメリカで、ブラジルに次ぐ2位になった国はどこですか？|開催国のブラジルが優勝し、ウルグアイが2位に入りました。
+ja-JP|wq-01-02|1922年のコパ・アメリカで、ブラジルに次ぐ2位になった国はどこですか？|開催国のブラジルが優勝し、パラグアイが2位に入りました。
+ja-JP|wq-01-03|1949年のコパ・アメリカはどこで開催されましたか？|開催国のブラジルは、優勝決定戦でパラグアイを破りました。
+ja-JP|wq-01-04|1937年のコパ・アメリカで優勝した国はどこですか？|開催国のアルゼンチンが優勝し、ブラジルが2位に入りました。
+ja-JP|wq-01-05|1945年のコパ・アメリカはどこで開催されましたか？|チリで開催され、アルゼンチンが優勝し、ブラジルが2位でした。
+ja-JP|wq-01-06|1946年のコパ・アメリカはどこで開催されましたか？|開催国のアルゼンチンが優勝し、ブラジルが2位に入りました。
+ja-JP|wq-01-07|1953年のコパ・アメリカで優勝した国はどこですか？|ペルー開催のこの大会では、パラグアイが優勝し、ブラジルが2位に入りました。
+ja-JP|wq-01-08|1934年男子ワールドカップで、ブラジルが唯一の試合で対戦した相手はどこですか？|ブラジルはスペインと対戦し、1–3で敗れました。
+ja-JP|wq-01-09|1938年男子ワールドカップのポーランド戦で、ブラジルを先にするとスコアはいくつでしたか？|公式記録でブラジル対ポーランドのスコアは6–5です。
+ja-JP|wq-01-10|1938年男子ワールドカップのポーランド戦で、3得点を挙げた選手は誰ですか？|レオニダスは規定時間内に1点、延長戦で2点を挙げました。
+ja-JP|wq-01-11|1934年男子ワールドカップのスペイン戦で、ブラジル唯一の得点を挙げた選手は誰ですか？|レオニダスが後半に得点しましたが、ブラジルは1–3で敗れました。
+ja-JP|wq-01-12|1930年の第1回男子ワールドカップで、ブラジルはどの国で試合をしましたか？|第1回大会を開催したウルグアイが、初代王者になりました。
+ja-JP|wq-01-13|1950年男子ワールドカップの決勝リーグで、ブラジルを上回った国はどこですか？|ウルグアイは決勝リーグの最終戦でブラジルを破り、優勝しました。
+ja-JP|wq-01-14|1950年の決勝リーグに進んだチームのうち、イベリア半島の国はどこですか？|スペインはブラジル、スウェーデン、ウルグアイとともに決勝リーグに進みました。
+ja-JP|wq-01-15|1938年男子ワールドカップで、ポーランドはブラジルから何点を挙げましたか？|ヴィリモフスキが4点、シェルフケが1点を挙げました。
+ja-JP|wq-01-16|1934年男子ワールドカップでブラジル代表を率いた監督は誰ですか？|ルイス・アウグスト・ヴィニャエスは、ブラジルがこの大会で臨んだ唯一の試合であるスペイン戦で指揮を執りました。
+ja-JP|wq-10-10|2019年女子ワールドカップで、マルタが大会通算17点目を決めた相手はどこですか？|マルタはイタリアとのグループ戦でPKを決め、ブラジルは1–0で勝利しました。
+ja-JP|wq-12-13|2015年コパ・ド・ブラジル決勝のPK戦で、相手のキックを止めた後に自身も決めたパルメイラスのGKは誰ですか？|プラスがグスタヴォ・エンリキのキックを止め、自らも成功させました。パルメイラスはPK戦を4–3で制しました。
+ko-KR|wq-01-01|1919년 코파 아메리카에서 브라질에 이어 준우승한 팀은 어디인가요?|개최국 브라질이 우승했고, 우루과이가 준우승했습니다.
+ko-KR|wq-01-02|1922년 코파 아메리카에서 브라질에 이어 준우승한 팀은 어디인가요?|개최국 브라질이 우승했고, 파라과이가 준우승했습니다.
+ko-KR|wq-01-03|1949년 코파 아메리카가 열린 곳은 어디인가요?|개최국 브라질은 우승 결정전에서 파라과이를 꺾었습니다.
+ko-KR|wq-01-04|1937년 코파 아메리카에서 우승한 팀은 어디인가요?|개최국 아르헨티나가 우승했고, 브라질이 준우승했습니다.
+ko-KR|wq-01-05|1945년 코파 아메리카가 열린 곳은 어디인가요?|칠레에서 열린 대회에서 아르헨티나가 우승했고, 브라질이 준우승했습니다.
+ko-KR|wq-01-06|1946년 코파 아메리카가 열린 곳은 어디인가요?|개최국 아르헨티나가 우승했고, 브라질이 준우승했습니다.
+ko-KR|wq-01-07|1953년 코파 아메리카에서 우승한 팀은 어디인가요?|페루에서 열린 대회에서 파라과이가 우승했고, 브라질이 준우승했습니다.
+ko-KR|wq-01-08|1934년 남자 월드컵에서 브라질이 치른 유일한 경기의 상대는 어디인가요?|브라질은 스페인에 1–3으로 졌습니다.
+ko-KR|wq-01-09|1938년 남자 월드컵 폴란드전의 점수는 얼마였나요? 브라질 점수를 앞에 적습니다.|공식 경기 기록의 브라질–폴란드 점수는 6–5입니다.
+ko-KR|wq-01-10|1938년 남자 월드컵 폴란드전에서 세 골을 넣은 선수는 누구인가요?|레오니다스는 정규 시간에 한 골, 연장전에 두 골을 넣었습니다.
+ko-KR|wq-01-11|1934년 남자 월드컵 스페인전에서 브라질의 유일한 골을 넣은 선수는 누구인가요?|레오니다스가 후반에 골을 넣었지만 브라질은 1–3으로 졌습니다.
+ko-KR|wq-01-12|1930년 첫 남자 월드컵에서 브라질은 어느 나라에서 경기를 치렀나요?|첫 대회 개최국이었던 우루과이가 우승했습니다.
+ko-KR|wq-01-13|1950년 남자 월드컵 최종 라운드에서 브라질을 앞선 팀은 어디인가요?|우루과이가 최종 라운드 마지막 경기에서 브라질을 꺾고 우승했습니다.
+ko-KR|wq-01-14|1950년 남자 월드컵 최종 라운드에서 이베리아반도에 속한 나라는 어디인가요?|스페인은 브라질, 스웨덴, 우루과이와 함께 최종 라운드에 진출했습니다.
+ko-KR|wq-01-15|1938년 남자 월드컵에서 폴란드는 브라질을 상대로 몇 골을 넣었나요?|빌리모프스키가 네 골, 셰르프케가 한 골을 넣었습니다.
+ko-KR|wq-01-16|1934년 남자 월드컵에서 브라질 대표팀을 이끈 감독은 누구인가요?|루이스 아우구스투 비냐이스는 브라질의 이 대회 유일한 경기인 스페인전에서 팀을 이끌었습니다.
+ko-KR|wq-10-10|2019년 여자 월드컵에서 마르타가 대회 통산 17번째 골을 넣은 상대는 어느 팀이었나요?|마르타는 이탈리아와의 조별 리그 경기에서 페널티킥을 성공시켰고, 브라질은 1–0으로 이겼습니다.
+ko-KR|wq-12-13|2015년 코파 두 브라질 결승 승부차기에서 상대의 킥을 막고 자신의 킥도 성공시킨 파우메이라스 골키퍼는 누구였나요?|프라스는 구스타부 엔히키의 킥을 막은 뒤 자신의 킥을 넣었습니다. 파우메이라스는 승부차기에서 4–3으로 이겼습니다.

@@ -1,0 +1,674 @@
+// !$*UTF8*$!
+{
+	classes = {
+	};
+	objectVersion = "56";
+	archiveVersion = "1";
+	objects = {
+		7EF25A1CEEA74820A56AB4B4 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Dia.entitlements";
+				MARKETING_VERSION = "1.4.4";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app.dia";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG FOOTBALL_WIDGET";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SDKROOT = "iphoneos";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				FQ_PUSH_ENV = "development";
+				SWIFT_VERSION = "5.0";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				SKIP_INSTALL = "YES";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				INFOPLIST_FILE = "WidgetInfo.plist";
+			};
+			name = "CampoDebug";
+		};
+		7BEB3CFB85F14AADA4991F81 = {
+			path = "Dia.entitlements";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		4BCD09E9252340AAA4A4847B = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("AF03D27E532145D39A6F6F8E", "D156AC68CD034C01AADC75FB");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		F8323E3C50AC45CC8594AF7D = {
+			isa = "PBXBuildFile";
+			fileRef = "A16A65FC2D8D4F95B601D035";
+		};
+		FF0AFD03AB79497F92E0B120 = {
+			productType = "com.apple.product-type.app-extension";
+			productReference = "5D0B308E01874C9499670B48";
+			buildConfigurationList = "1D0C2D292C154CA2B23886E1";
+			productName = "DiaVerde";
+			isa = "PBXNativeTarget";
+			buildPhases = ("4BCD09E9252340AAA4A4847B", "AF029318F5EB4B3B97362829", "F16E01018E274E95A4E09383");
+			dependencies = ();
+			name = "DiaVerde";
+			buildRules = ();
+		};
+		43662F3708394708AD3A05B7 = {
+			isa = "PBXBuildFile";
+			fileRef = "B44618320FA641E8879852ED";
+		};
+		3C2AA532AA524622BE5D3E2D = {
+			isa = "PBXBuildFile";
+			fileRef = "C37A32B3517F4AE8981FB96F";
+		};
+		F667F0302BCB4B41AF9706D1 = {
+			isa = "PBXBuildFile";
+			fileRef = "B44618320FA641E8879852ED";
+		};
+		7BB8E656292546B4B3545D0C = {
+			isa = "PBXBuildFile";
+			fileRef = "A6F2BEF7E21C449F8768E7A8";
+		};
+		6B60816F31FC490990FD87AD = {
+			path = "VerdeMente.app";
+			isa = "PBXFileReference";
+			includeInIndex = "0";
+			explicitFileType = "wrapper.application";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		053EFDEEC2D8425FB6304B35 = {
+			isa = "PBXGroup";
+			sourceTree = "<group>";
+			children = ("86FB412F4D1646D897ABA735", "34184593B8BB43C4A3EE728C");
+		};
+		1FA9C8B4DD7B40E680490A64 = {
+			path = "Sources/Trama.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		CB374095B64544C6B8EFA48C = {
+			path = "Resources/PrivacyInfo.xcprivacy";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		48BFE61557D542098A08750C = {
+			isa = "XCConfigurationList";
+			defaultConfigurationIsVisible = "0";
+			defaultConfigurationName = "CampoRelease";
+			buildConfigurations = ("6F8B2148A24049919B55737D", "0F2F10E46C2449718DF74E83");
+		};
+		1D0C2D292C154CA2B23886E1 = {
+			isa = "XCConfigurationList";
+			defaultConfigurationIsVisible = "0";
+			defaultConfigurationName = "CampoRelease";
+			buildConfigurations = ("7EF25A1CEEA74820A56AB4B4", "3ECB26D78ACE44298150F1F0");
+		};
+		86FB412F4D1646D897ABA735 = {
+			isa = "PBXGroup";
+			sourceTree = "<group>";
+			children = ("BE70BC7440B844E2A8DDF912", "C37A32B3517F4AE8981FB96F", "1FA9C8B4DD7B40E680490A64", "A4F94E3683154E16BF785368", "2FE046EE1DA043C9BE190E44", "A16A65FC2D8D4F95B601D035", "9D967F0053E040BEAD058EBF", "B44618320FA641E8879852ED", "A6F2BEF7E21C449F8768E7A8", "CB374095B64544C6B8EFA48C", "12A264C24426470E964F298E", "A073F7D2D50A4E9198BE2B5C", "7C8B55A199274E5B921EC2FA", "8DBB96EF94C6411C821A9C9B", "4CC614436436465FBCE03F87", "7BEB3CFB85F14AADA4991F81", "76AE665547614823A2D7E791");
+		};
+		9FEEE6D345DF4BECB966933A = {
+			path = "ProvaCampo.xctest";
+			isa = "PBXFileReference";
+			includeInIndex = "0";
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		39548DF9AF6340DB93FF12AB = {
+			isa = "PBXBuildFile";
+			fileRef = "9D967F0053E040BEAD058EBF";
+		};
+		5D0B308E01874C9499670B48 = {
+			path = "DiaVerde.appex";
+			isa = "PBXFileReference";
+			includeInIndex = "0";
+			explicitFileType = "wrapper.app-extension";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		34184593B8BB43C4A3EE728C = {
+			isa = "PBXGroup";
+			name = "Products";
+			children = ("6B60816F31FC490990FD87AD", "5D0B308E01874C9499670B48", "9FEEE6D345DF4BECB966933A");
+			sourceTree = "<group>";
+		};
+		44C52305FFA1428B92CD730C = {
+			isa = "XCConfigurationList";
+			defaultConfigurationIsVisible = "0";
+			defaultConfigurationName = "CampoRelease";
+			buildConfigurations = ("D3A2346E38C74EA8BB5306CC", "66C0ECD4976B427494306770");
+		};
+		2FE046EE1DA043C9BE190E44 = {
+			path = "Sources/Nexo.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		2A00CE9840264065B0704F15 = {
+			productType = "com.apple.product-type.bundle.ui-testing";
+			productReference = "9FEEE6D345DF4BECB966933A";
+			buildConfigurationList = "73D36CCE6BA942F0BA2B44FB";
+			productName = "ProvaCampo";
+			isa = "PBXNativeTarget";
+			buildPhases = ("964C7B0577F14C49B0AF54B0", "4B38707FC0614DF9AE9C2054", "8664E26C643D48788A3B5F9C");
+			dependencies = ("87F97D45EC3A4EADAB488426");
+			name = "ProvaCampo";
+			buildRules = ();
+		};
+		964C7B0577F14C49B0AF54B0 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("6E38554D61864C4786EF6204", "39548DF9AF6340DB93FF12AB");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		D90266C18B414CA197F5EA37 = {
+			isa = "PBXBuildFile";
+			fileRef = "B44618320FA641E8879852ED";
+		};
+		15916615EF1D44338D48A42B = {
+			buildActionMask = "2147483647";
+			dstSubfolderSpec = "13";
+			isa = "PBXCopyFilesBuildPhase";
+			runOnlyForDeploymentPostprocessing = "0";
+			dstPath = "";
+			files = ("B0DB1CC38F18456ABD7ECDE9");
+			name = "Embed daily widgets";
+		};
+		AF03D27E532145D39A6F6F8E = {
+			isa = "PBXBuildFile";
+			fileRef = "C37A32B3517F4AE8981FB96F";
+		};
+		BB92DCAD99A54608B6F244C1 = {
+			isa = "PBXBuildFile";
+			fileRef = "A6F2BEF7E21C449F8768E7A8";
+		};
+		B0DB1CC38F18456ABD7ECDE9 = {
+			isa = "PBXBuildFile";
+			fileRef = "5D0B308E01874C9499670B48";
+			settings = {
+				ATTRIBUTES = ("RemoveHeadersOnCopy");
+			};
+		};
+		D156AC68CD034C01AADC75FB = {
+			isa = "PBXBuildFile";
+			fileRef = "A16A65FC2D8D4F95B601D035";
+		};
+		BE70BC7440B844E2A8DDF912 = {
+			isa = "PBXFileReference";
+			path = "Resources/LaunchScreen.storyboard";
+			lastKnownFileType = "file.storyboard";
+			sourceTree = "<group>";
+		};
+		A4964E418516432B8C6F2AC2 = {
+			isa = "PBXBuildFile";
+			fileRef = "BE70BC7440B844E2A8DDF912";
+		};
+		BEE08608727F42A890B2A09B = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("A4964E418516432B8C6F2AC2", "D90266C18B414CA197F5EA37", "BB92DCAD99A54608B6F244C1", "33DB4238F9754E7698BE5BFD", "50F5BAC17BB14AEFBB970C9A", "F43A1D48A46340D5B8A6C88A", "0D1034568E0A427D8FA759A9");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		C2A7A8D9622F496D9C5DBC43 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "87B83E69526D44A2B57EAF85";
+			remoteGlobalIDString = "FF0AFD03AB79497F92E0B120";
+			remoteInfo = "DiaVerde";
+			proxyType = "1";
+		};
+		8DBB96EF94C6411C821A9C9B = {
+			path = "WidgetInfo.plist";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		C37A32B3517F4AE8981FB96F = {
+			path = "Sources/Rima.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		33DB4238F9754E7698BE5BFD = {
+			isa = "PBXBuildFile";
+			fileRef = "CB374095B64544C6B8EFA48C";
+		};
+		20AC69A19379499A98FA3896 = {
+			isa = "PBXBuildFile";
+			fileRef = "12A264C24426470E964F298E";
+		};
+		A5CED18678714F10AD3D5D0A = {
+			isa = "PBXTargetDependency";
+			target = "FF0AFD03AB79497F92E0B120";
+			targetProxy = "C2A7A8D9622F496D9C5DBC43";
+		};
+		AAE8AB2670394E318EB92B08 = {
+			isa = "PBXBuildFile";
+			fileRef = "2FE046EE1DA043C9BE190E44";
+		};
+		A6F2BEF7E21C449F8768E7A8 = {
+			path = "Resources/Palavras.json";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json";
+			sourceTree = "<group>";
+		};
+		A4F94E3683154E16BF785368 = {
+			path = "Sources/GiroC42b09.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		828F0D07A0AB4917B47F3302 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "87B83E69526D44A2B57EAF85";
+			remoteGlobalIDString = "B3E94705647E4638B0EAC575";
+			remoteInfo = "VerdeMente";
+			proxyType = "1";
+		};
+		73D36CCE6BA942F0BA2B44FB = {
+			isa = "XCConfigurationList";
+			defaultConfigurationIsVisible = "0";
+			defaultConfigurationName = "CampoRelease";
+			buildConfigurations = ("79B6B86C78A94DC9A2F4DF99", "6FCCD30377EE449CBB49A2DC");
+		};
+		0F2F10E46C2449718DF74E83 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CLANG_WARN_DOCUMENTATION_COMMENTS = "YES";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_STRICT_OBJC_MSGSEND = "YES";
+				STRIP_INSTALLED_PRODUCT = "YES";
+				DEPLOYMENT_POSTPROCESSING = "YES";
+				SUPPORTS_MACCATALYST = "NO";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				OTHER_SWIFT_FLAGS = ("$(inherited)", "-debug-prefix-map", "$(SRCROOT)=.");
+				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				COPY_PHASE_STRIP = "YES";
+				FQ_PUSH_ENV = "production";
+			};
+			name = "CampoRelease";
+		};
+		AF029318F5EB4B3B97362829 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("F667F0302BCB4B41AF9706D1", "7BB8E656292546B4B3545D0C", "7487D5C8183D4A408EC47333", "20AC69A19379499A98FA3896", "95E8670C52074DC1BFD1CCE6");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		80FA9DC990E84566AC8166FD = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("3C2AA532AA524622BE5D3E2D", "B6B410FB9F57425A81B836C8", "9B62474A7C254E22B8C52741", "AAE8AB2670394E318EB92B08", "F8323E3C50AC45CC8594AF7D");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		A16A65FC2D8D4F95B601D035 = {
+			path = "Sources/Ecos.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		66C0ECD4976B427494306770 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				CODE_SIGN_ENTITLEMENTS = "Futebol.entitlements";
+				MARKETING_VERSION = "1.4.4";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEPLOYMENT_POSTPROCESSING = "YES";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				COPY_PHASE_STRIP = "YES";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				FQ_PUSH_ENV = "production";
+				STRIP_INSTALLED_PRODUCT = "YES";
+				OTHER_SWIFT_FLAGS = ("$(inherited)", "-debug-prefix-map", "$(SRCROOT)=.");
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				INFOPLIST_FILE = "AppInfo.plist";
+			};
+			name = "CampoRelease";
+		};
+		7C8B55A199274E5B921EC2FA = {
+			path = "AppInfo.plist";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		B6B410FB9F57425A81B836C8 = {
+			isa = "PBXBuildFile";
+			fileRef = "1FA9C8B4DD7B40E680490A64";
+		};
+		B44618320FA641E8879852ED = {
+			path = "Resources/Perguntas.json";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json";
+			sourceTree = "<group>";
+		};
+		7487D5C8183D4A408EC47333 = {
+			isa = "PBXBuildFile";
+			fileRef = "CB374095B64544C6B8EFA48C";
+		};
+		50F5BAC17BB14AEFBB970C9A = {
+			isa = "PBXBuildFile";
+			fileRef = "12A264C24426470E964F298E";
+		};
+		9D967F0053E040BEAD058EBF = {
+			path = "QA/Prova.swift";
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		E8E66E942AA947B38E2E64A5 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = "2147483647";
+			files = ();
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		B3E94705647E4638B0EAC575 = {
+			productType = "com.apple.product-type.application";
+			productReference = "6B60816F31FC490990FD87AD";
+			buildConfigurationList = "44C52305FFA1428B92CD730C";
+			productName = "VerdeMente";
+			isa = "PBXNativeTarget";
+			buildPhases = ("80FA9DC990E84566AC8166FD", "BEE08608727F42A890B2A09B", "E8E66E942AA947B38E2E64A5", "15916615EF1D44338D48A42B");
+			dependencies = ("A5CED18678714F10AD3D5D0A");
+			name = "VerdeMente";
+			buildRules = ();
+		};
+		6FCCD30377EE449CBB49A2DC = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				MARKETING_VERSION = "1.4.4";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app.prova";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "QA_TEST";
+				TEST_TARGET_NAME = "VerdeMente";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEPLOYMENT_POSTPROCESSING = "YES";
+				SDKROOT = "iphoneos";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				COPY_PHASE_STRIP = "YES";
+				FQ_PUSH_ENV = "production";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				STRIP_INSTALLED_PRODUCT = "YES";
+				OTHER_SWIFT_FLAGS = ("$(inherited)", "-debug-prefix-map", "$(SRCROOT)=.");
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				GENERATE_INFOPLIST_FILE = "YES";
+			};
+			name = "CampoRelease";
+		};
+		F08FBE8AFBB244CD9264CA49 = {
+			isa = "PBXBuildFile";
+			fileRef = "A6F2BEF7E21C449F8768E7A8";
+		};
+		F43A1D48A46340D5B8A6C88A = {
+			isa = "PBXBuildFile";
+			fileRef = "A073F7D2D50A4E9198BE2B5C";
+		};
+		87F97D45EC3A4EADAB488426 = {
+			isa = "PBXTargetDependency";
+			target = "B3E94705647E4638B0EAC575";
+			targetProxy = "828F0D07A0AB4917B47F3302";
+		};
+		79B6B86C78A94DC9A2F4DF99 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				MARKETING_VERSION = "1.4.4";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app.prova";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG QA_TEST";
+				TEST_TARGET_NAME = "VerdeMente";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SDKROOT = "iphoneos";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				SWIFT_VERSION = "5.0";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				FQ_PUSH_ENV = "development";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				GENERATE_INFOPLIST_FILE = "YES";
+			};
+			name = "CampoDebug";
+		};
+		12A264C24426470E964F298E = {
+			path = "Resources/InfoPlist.xcstrings";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json.xcstrings";
+			sourceTree = "<group>";
+		};
+		4CC614436436465FBCE03F87 = {
+			path = "Futebol.entitlements";
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		3ECB26D78ACE44298150F1F0 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Dia.entitlements";
+				MARKETING_VERSION = "1.4.4";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app.dia";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "FOOTBALL_WIDGET";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEPLOYMENT_POSTPROCESSING = "YES";
+				SDKROOT = "iphoneos";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				COPY_PHASE_STRIP = "YES";
+				SWIFT_VERSION = "5.0";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				SKIP_INSTALL = "YES";
+				FQ_PUSH_ENV = "production";
+				STRIP_INSTALLED_PRODUCT = "YES";
+				OTHER_SWIFT_FLAGS = ("$(inherited)", "-debug-prefix-map", "$(SRCROOT)=.");
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				INFOPLIST_FILE = "WidgetInfo.plist";
+			};
+			name = "CampoRelease";
+		};
+		4B38707FC0614DF9AE9C2054 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = "2147483647";
+			files = ("43662F3708394708AD3A05B7", "F08FBE8AFBB244CD9264CA49", "41871CB69B4B431F8554E78E");
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		6F8B2148A24049919B55737D = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG ";
+				ENABLE_STRICT_OBJC_MSGSEND = "YES";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SUPPORTS_MACCATALYST = "NO";
+				CLANG_WARN_DOCUMENTATION_COMMENTS = "YES";
+				FQ_PUSH_ENV = "development";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+			};
+			name = "CampoDebug";
+		};
+		9B62474A7C254E22B8C52741 = {
+			isa = "PBXBuildFile";
+			fileRef = "A4F94E3683154E16BF785368";
+		};
+		8664E26C643D48788A3B5F9C = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = "2147483647";
+			files = ();
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		87B83E69526D44A2B57EAF85 = {
+			buildConfigurationList = "48BFE61557D542098A08750C";
+			targets = ("B3E94705647E4638B0EAC575", "FF0AFD03AB79497F92E0B120", "2A00CE9840264065B0704F15");
+			developmentRegion = "en-US";
+			knownRegions = ("en", "en-US", "en-GB", "en-CA", "fr-CA", "en-AU", "de-DE", "fr-FR", "it-IT", "nl-NL", "ja-JP", "ko-KR", "sv-SE", "da-DK", "nb-NO", "fi-FI", "ar-SA", "zh-Hant", "pt-BR", "es", "de", "fr", "it", "Base");
+			isa = "PBXProject";
+			compatibilityVersion = "Xcode 14.0";
+			productRefGroup = "34184593B8BB43C4A3EE728C";
+			projectDirPath = "";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastUpgradeCheck = "2720";
+				ORGANIZATIONNAME = "Campo Claro Atelier";
+				TargetAttributes = {
+					B3E94705647E4638B0EAC575 = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = "1";
+							};
+							com.apple.BackgroundModes = {
+								enabled = "1";
+							};
+							com.apple.Push = {
+								enabled = "1";
+							};
+							
+						};
+						CreatedOnToolsVersion = "27.2";
+					};
+					2A00CE9840264065B0704F15 = {
+						TestTargetID = "B3E94705647E4638B0EAC575";
+					};
+				};
+			};
+			hasScannedForEncodings = "0";
+			projectRoot = "";
+			mainGroup = "053EFDEEC2D8425FB6304B35";
+		};
+		A073F7D2D50A4E9198BE2B5C = {
+			path = "Resources/Assets.xcassets";
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			sourceTree = "<group>";
+		};
+		6E38554D61864C4786EF6204 = {
+			isa = "PBXBuildFile";
+			fileRef = "C37A32B3517F4AE8981FB96F";
+		};
+		F16E01018E274E95A4E09383 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = "2147483647";
+			files = ();
+			runOnlyForDeploymentPostprocessing = "0";
+		};
+		D3A2346E38C74EA8BB5306CC = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				CODE_SIGN_ENTITLEMENTS = "Futebol.entitlements";
+				MARKETING_VERSION = "1.4.4";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CLANG_ENABLE_MODULES = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.futebolquizbr.app";
+				CURRENT_PROJECT_VERSION = "144";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG ";
+				SUPPORTS_MACCATALYST = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = "Automatic";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				SDKROOT = "iphoneos";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				FQ_PUSH_ENV = "development";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.6";
+				SWIFT_VERSION = "5.0";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				INFOPLIST_FILE = "AppInfo.plist";
+			};
+			name = "CampoDebug";
+		};
+		76AE665547614823A2D7E791 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json";
+			path = "Resources/Pacotes.json";
+			sourceTree = "<group>";
+		};
+		0D1034568E0A427D8FA759A9 = {
+			isa = "PBXBuildFile";
+			fileRef = "76AE665547614823A2D7E791";
+		};
+		95E8670C52074DC1BFD1CCE6 = {
+			isa = "PBXBuildFile";
+			fileRef = "76AE665547614823A2D7E791";
+		};
+		41871CB69B4B431F8554E78E = {
+			isa = "PBXBuildFile";
+			fileRef = "76AE665547614823A2D7E791";
+		};
+	};
+	rootObject = "87B83E69526D44A2B57EAF85";
+}

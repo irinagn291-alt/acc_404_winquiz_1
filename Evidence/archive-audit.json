@@ -1,0 +1,36 @@
+{
+  "VerdeMente.app": {
+    "id": "org.ludoverde.futebolmente.q731",
+    "version": "1.4.4",
+    "minimumOS": "17.6",
+    "machineTraces": [],
+    "binary": "Mach-O 64-bit executable arm64",
+    "localizations": [
+      "de.lproj",
+      "en.lproj",
+      "es.lproj",
+      "fr.lproj",
+      "it.lproj",
+      "pt-BR.lproj"
+    ],
+    "privacyManifest": true,
+    "eventPacks": 2
+  },
+  "DiaVerde.appex": {
+    "id": "org.ludoverde.futebolmente.q731.dia",
+    "version": "1.4.4",
+    "minimumOS": "17.6",
+    "machineTraces": [],
+    "binary": "Mach-O 64-bit executable arm64",
+    "localizations": [
+      "de.lproj",
+      "en.lproj",
+      "es.lproj",
+      "fr.lproj",
+      "it.lproj",
+      "pt-BR.lproj"
+    ],
+    "privacyManifest": true,
+    "eventPacks": 2
+  }
+}

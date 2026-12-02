@@ -1,0 +1,15 @@
+{
+ "systemLanguage":"Use Device Language",
+ "scorecards":"Scorecards",
+ "shareScorecard":"Share my scorecard",
+ "pasteScorecard":"Paste a scorecard",
+ "addScorecard":"Add scorecard",
+ "you":"You",
+ "invalidScorecard":"Invalid scorecard",
+ "earlierScorecards":"Earlier cards · unverified",
+ "scorecardHow":"Play a 10-question round to share your answers.",
+ "scorecardVerified":"Score recalculated from 10 answers.",
+ "challengeCode":"Challenge code",
+ "playChallenge":"Play this challenge",
+ "shareChallenge":"Share challenge"
+}

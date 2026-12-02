@@ -1,0 +1,2982 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/FutebolQuizBR.xcodeproj -scheme VerdeMente -configuration CampoDebug -destination id=E79803F3-4199-4ED5-A536-FF80065D6FE9 -parallel-testing-enabled NO -maximum-concurrent-test-simulator-destinations 1 -derivedDataPath /private/tmp/winquiz-build -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/Quality-iPhone/Tests.xcresult -jobs 2 ARCHS=arm64 CODE_SIGNING_ALLOWED=NO test
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/Quality-iPhone/Tests.xcresult
+
+Build Preparation
+Build task concurrency set to 2 via user default IDEBuildOperationMaxNumberOfConcurrentCompileTasks
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'ProvaCampo' in project 'FutebolQuizBR'
+        ➜ Explicit dependency on target 'VerdeMente' in project 'FutebolQuizBR'
+    Target 'VerdeMente' in project 'FutebolQuizBR'
+        ➜ Explicit dependency on target 'DiaVerde' in project 'FutebolQuizBR'
+    Target 'DiaVerde' in project 'FutebolQuizBR' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/DiaVerde.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 2a1201dc28a81b8b902a9640cae189de
+Build description path: /tmp/winquiz-build/Build/Intermediates.noindex/XCBuildData/2a1201dc28a81b8b902a9640cae189de.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /tmp/winquiz-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/FutebolQuizBR.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /tmp/winquiz-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+ProcessInfoPlistFile /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/WidgetInfo.plist (in target 'DiaVerde' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/WidgetInfo.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/DiaVerde.appex/Info.plist
+
+ProcessInfoPlistFile /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/AppInfo.plist (in target 'VerdeMente' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/AppInfo.plist -producttype com.apple.product-type.application -genpkginfo /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/assetcatalog_generated_info.plist -scanforprivacyfile /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/PlugIns/DiaVerde.appex -o /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/Info.plist
+
+CopySwiftLibs /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app (in target 'VerdeMente' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/VerdeMente.debug.dylib --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/Frameworks --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/PlugIns --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/SystemExtensions --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/VerdeMente.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/VerdeMente.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ProcessInfoPlistFile /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/Info.plist /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/ProvaCampo.build/empty-ProvaCampo.plist (in target 'ProvaCampo' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-infoPlistUtility /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/ProvaCampo.build/empty-ProvaCampo.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/ProvaCampo.build/ProductTypeInfoPlistAdditions.plist -o /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/Info.plist
+
+CopySwiftLibs /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest (in target 'ProvaCampo' from project 'FutebolQuizBR')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/ProvaCampo --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/Frameworks --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/PlugIns --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/SystemExtensions --scan-folder /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/winquiz-build/Build/Products/CampoDebug-iphonesimulator/ProvaCampo-Runner.app/PlugIns/ProvaCampo.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/winquiz-build/Build/Intermediates.noindex/FutebolQuizBR.build/CampoDebug-iphonesimulator/ProvaCampo.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+PruneExplicitPrecompiledModules /tmp/winquiz-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/winquiz-build/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/winquiz-build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+2026-12-02 05:52:39.204450+0300 ProvaCampo-Runner[35018:50238314] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-02 05:52:43.414.
+Test Suite 'ProvaCampo.xctest' started at 2026-12-02 05:52:43.414.
+Test Suite 'qVerde' started at 2026-12-02 05:52:43.414.
+Test Case '-[ProvaCampo.qVerde test00OnboardingCarousel]' started.
+    t =     0.01s Start Test at 2026-12-02 05:52:43.423
+    t =     0.02s Set Up
+WINQUIZ_FIRST_LAUNCH 1796179963.438815
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+2026-12-02 05:52:43.496 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:52:43.497 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[35018]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107e98310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x104fdc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.74s         Setting up automation session
+    t =     2.70s         Wait for com.futebolquizbr.app to idle
+    t =     4.27s Waiting 8.0s for "intro-page-1" StaticText to exist
+    t =     5.31s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-page-1" StaticText`
+    t =     5.31s         Checking existence of `"intro-page-1" StaticText`
+    t =     5.42s Find the "intro-brand" Any
+    t =     5.43s Waiting 5.0s for "intro-skip" Button to exist
+    t =     6.47s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-skip" Button`
+    t =     6.47s         Checking existence of `"intro-skip" Button`
+    t =     6.53s Checking existence of `"intro-skip" Button`
+    t =     6.59s Find the "intro-skip" Button
+    t =     6.66s Tap "intro-skip" Button
+    t =     6.66s     Wait for com.futebolquizbr.app to idle
+    t =     6.66s     Find the "intro-skip" Button
+    t =     6.72s     Check for interrupting elements affecting "intro-skip" Button
+    t =     6.77s     Synthesize event
+    t =     7.06s     Wait for com.futebolquizbr.app to idle
+    t =     7.06s Find the "home-brand" StaticText
+    t =     7.12s Find the Target Application 'com.futebolquizbr.app'
+    t =     7.21s Added attachment named 'onboarding-00-after-skip'
+    t =     7.21s Checking existence of `"Know the game." StaticText`
+    t =     7.25s Terminate com.futebolquizbr.app:35065
+    t =     8.30s Open com.futebolquizbr.app
+    t =     8.30s     Launch com.futebolquizbr.app
+2026-12-02 05:52:51.713 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:52:51.713 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     8.51s         Setting up automation session
+    t =    10.66s         Wait for com.futebolquizbr.app to idle
+    t =    12.35s Checking existence of `"intro-page-1" StaticText`
+    t =    12.47s Checking existence of `"tours" Button`
+    t =    12.53s Terminate com.futebolquizbr.app:35115
+    t =    13.59s Open com.futebolquizbr.app
+    t =    13.59s     Launch com.futebolquizbr.app
+2026-12-02 05:52:57.001 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:52:57.001 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    13.80s         Setting up automation session
+    t =    15.91s         Wait for com.futebolquizbr.app to idle
+    t =    17.53s Waiting 5.0s for "intro-page-1" StaticText to exist
+    t =    18.57s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-page-1" StaticText`
+    t =    18.57s         Checking existence of `"intro-page-1" StaticText`
+    t =    18.71s Find the Target Application 'com.futebolquizbr.app'
+    t =    18.84s Added attachment named 'onboarding-01-ticket'
+WINQUIZ_MORPH_START 1796179982.252666
+    t =    18.84s Press Target Application 'com.futebolquizbr.app'[0.77, 0.34] for 0.2 seconds, then drag to Target Application 'com.futebolquizbr.app'[0.21, 0.34] with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+    t =    18.84s     Wait for com.futebolquizbr.app to idle
+    t =    18.84s     Find the Target Application 'com.futebolquizbr.app'
+    t =    18.89s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =    18.93s     Synthesize event
+    t =    18.94s         Find the Target Application 'com.futebolquizbr.app'
+    t =    18.98s         Find the Target Application 'com.futebolquizbr.app'
+    t =    19.02s         Find the Target Application 'com.futebolquizbr.app'
+    t =    19.07s         Find the Target Application 'com.futebolquizbr.app'
+    t =    19.11s         Find the Target Application 'com.futebolquizbr.app'
+    t =    20.66s     Wait for com.futebolquizbr.app to idle
+    t =    20.67s Waiting 5.0s for "intro-page-2" StaticText to exist
+    t =    21.71s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-page-2" StaticText`
+    t =    21.71s         Checking existence of `"intro-page-2" StaticText`
+    t =    21.76s Find the Target Application 'com.futebolquizbr.app'
+    t =    21.85s Added attachment named 'onboarding-02-sides'
+    t =    21.85s Find the Target Application 'com.futebolquizbr.app'
+    t =    21.88s Press Target Application 'com.futebolquizbr.app'[0.21, 0.34] for 0.2 seconds, then drag to Target Application 'com.futebolquizbr.app'[0.34, 0.34] with velocity of 250.00 pixels per second, and then hold for 0.5 seconds 
+    t =    21.88s     Wait for com.futebolquizbr.app to idle
+    t =    21.88s     Find the Target Application 'com.futebolquizbr.app'
+    t =    21.91s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =    21.94s     Synthesize event
+    t =    21.94s         Find the Target Application 'com.futebolquizbr.app'
+    t =    21.97s         Find the Target Application 'com.futebolquizbr.app'
+    t =    22.00s         Find the Target Application 'com.futebolquizbr.app'
+    t =    22.03s         Find the Target Application 'com.futebolquizbr.app'
+    t =    22.06s         Find the Target Application 'com.futebolquizbr.app'
+    t =    23.26s     Wait for com.futebolquizbr.app to idle
+    t =    23.26s Checking existence of `"intro-page-2" StaticText`
+WINQUIZ_REVERSE_START 1796179986.736638
+    t =    23.32s Press Target Application 'com.futebolquizbr.app'[0.21, 0.34] for 0.2 seconds, then drag to Target Application 'com.futebolquizbr.app'[0.77, 0.34] with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+    t =    23.32s     Wait for com.futebolquizbr.app to idle
+    t =    23.32s     Find the Target Application 'com.futebolquizbr.app'
+    t =    23.36s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =    23.39s     Synthesize event
+    t =    23.39s         Find the Target Application 'com.futebolquizbr.app'
+    t =    23.42s         Find the Target Application 'com.futebolquizbr.app'
+    t =    23.45s         Find the Target Application 'com.futebolquizbr.app'
+    t =    23.48s         Find the Target Application 'com.futebolquizbr.app'
+    t =    23.51s         Find the Target Application 'com.futebolquizbr.app'
+    t =    25.04s     Wait for com.futebolquizbr.app to idle
+WINQUIZ_REVERSE_END 1796179988.456794
+    t =    25.04s Waiting 5.0s for "intro-page-1" StaticText to exist
+    t =    26.07s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-page-1" StaticText`
+    t =    26.07s         Checking existence of `"intro-page-1" StaticText`
+    t =    26.13s Waiting 5.0s for "intro-next" Button to exist
+    t =    27.17s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-next" Button`
+    t =    27.17s         Checking existence of `"intro-next" Button`
+    t =    27.23s Checking existence of `"intro-next" Button`
+    t =    27.27s Find the "intro-next" Button
+    t =    27.32s Tap "intro-next" Button
+    t =    27.32s     Wait for com.futebolquizbr.app to idle
+    t =    27.32s     Find the "intro-next" Button
+    t =    27.36s     Check for interrupting elements affecting "intro-next" Button
+    t =    27.40s     Synthesize event
+    t =    27.69s     Wait for com.futebolquizbr.app to idle
+    t =    27.69s Checking existence of `"intro-page-2" StaticText`
+    t =    27.75s Press Target Application 'com.futebolquizbr.app'[0.77, 0.34] for 0.2 seconds, then drag to Target Application 'com.futebolquizbr.app'[0.21, 0.34] with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+    t =    27.75s     Wait for com.futebolquizbr.app to idle
+    t =    27.75s     Find the Target Application 'com.futebolquizbr.app'
+    t =    27.78s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =    27.81s     Synthesize event
+    t =    27.81s         Find the Target Application 'com.futebolquizbr.app'
+    t =    27.84s         Find the Target Application 'com.futebolquizbr.app'
+    t =    27.88s         Find the Target Application 'com.futebolquizbr.app'
+    t =    27.91s         Find the Target Application 'com.futebolquizbr.app'
+    t =    27.94s         Find the Target Application 'com.futebolquizbr.app'
+    t =    29.47s     Wait for com.futebolquizbr.app to idle
+    t =    29.47s Waiting 5.0s for "intro-page-3" StaticText to exist
+    t =    30.51s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-page-3" StaticText`
+    t =    30.51s         Checking existence of `"intro-page-3" StaticText`
+    t =    30.57s Find the Target Application 'com.futebolquizbr.app'
+    t =    30.67s Added attachment named 'onboarding-03-question'
+WINQUIZ_MORPH_END 1796179994.08323
+    t =    30.67s Waiting 5.0s for "intro-back" Button to exist
+    t =    31.70s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-back" Button`
+    t =    31.70s         Checking existence of `"intro-back" Button`
+    t =    31.75s Checking existence of `"intro-back" Button`
+    t =    31.79s Find the "intro-back" Button
+    t =    31.84s Tap "intro-back" Button
+    t =    31.84s     Wait for com.futebolquizbr.app to idle
+    t =    31.84s     Find the "intro-back" Button
+    t =    31.89s     Check for interrupting elements affecting "intro-back" Button
+    t =    31.92s     Synthesize event
+    t =    32.21s     Wait for com.futebolquizbr.app to idle
+    t =    32.22s Checking existence of `"intro-page-2" StaticText`
+    t =    32.28s Waiting 5.0s for "intro-next" Button to exist
+    t =    33.31s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-next" Button`
+    t =    33.31s         Checking existence of `"intro-next" Button`
+    t =    33.36s Checking existence of `"intro-next" Button`
+    t =    33.41s Find the "intro-next" Button
+    t =    33.46s Tap "intro-next" Button
+    t =    33.46s     Wait for com.futebolquizbr.app to idle
+    t =    33.46s     Find the "intro-next" Button
+    t =    33.50s     Check for interrupting elements affecting "intro-next" Button
+    t =    33.54s     Synthesize event
+    t =    33.83s     Wait for com.futebolquizbr.app to idle
+    t =    33.83s Waiting 5.0s for "intro-next" Button to exist
+    t =    34.87s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-next" Button`
+    t =    34.87s         Checking existence of `"intro-next" Button`
+    t =    34.92s Checking existence of `"intro-next" Button`
+    t =    34.96s Find the "intro-next" Button
+    t =    35.01s Tap "intro-next" Button
+    t =    35.01s     Wait for com.futebolquizbr.app to idle
+    t =    35.01s     Find the "intro-next" Button
+    t =    35.05s     Check for interrupting elements affecting "intro-next" Button
+    t =    35.08s     Synthesize event
+    t =    35.37s     Wait for com.futebolquizbr.app to idle
+    t =    36.47s Waiting 8.0s for "question-text" StaticText to exist
+    t =    37.49s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =    37.49s         Checking existence of `"question-text" StaticText`
+    t =    37.60s Find the Target Application 'com.futebolquizbr.app'
+    t =    37.70s Added attachment named 'onboarding-04-real-duel'
+    t =    37.70s Terminate com.futebolquizbr.app:35149
+    t =    38.75s Open com.futebolquizbr.app
+    t =    38.75s     Launch com.futebolquizbr.app
+2026-12-02 05:53:22.164 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:53:22.164 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    38.96s         Setting up automation session
+    t =    40.41s         Wait for com.futebolquizbr.app to idle
+    t =    41.86s Checking existence of `"intro-page-1" StaticText`
+    t =    41.99s Checking existence of `"resume" Button`
+    t =    42.03s Find the "home-brand" StaticText
+    t =    42.07s Terminate com.futebolquizbr.app:35284
+    t =    43.12s Tear Down
+Test Case '-[ProvaCampo.qVerde test00OnboardingCarousel]' passed (43.170 seconds).
+Test Case '-[ProvaCampo.qVerde test01RulesAndContent]' started.
+    t =     0.00s Start Test at 2026-12-02 05:53:26.594
+    t =     0.01s Set Up
+    t =     0.08s Tear Down
+Test Case '-[ProvaCampo.qVerde test01RulesAndContent]' passed (0.084 seconds).
+Test Case '-[ProvaCampo.qVerde test02FullProductFlow]' started.
+    t =     0.00s Start Test at 2026-12-02 05:53:26.678
+    t =     0.01s Set Up
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+2026-12-02 05:53:26.694 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:53:26.694 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.22s         Setting up automation session
+    t =     1.65s         Wait for com.futebolquizbr.app to idle
+    t =     3.11s Waiting 10.0s for "Know the game." StaticText to exist
+    t =     4.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =     4.15s         Checking existence of `"Know the game." StaticText`
+    t =     4.25s Find the Target Application 'com.futebolquizbr.app'
+    t =     4.34s Added attachment named '01-home-en'
+    t =     4.34s Waiting 5.0s for "cat-clubs" Button to exist
+    t =     5.38s     Checking `Expect predicate `existsNoRetry == 1` for object "cat-clubs" Button`
+    t =     5.38s         Checking existence of `"cat-clubs" Button`
+    t =     5.42s Checking existence of `"cat-clubs" Button`
+    t =     5.46s Find the "cat-clubs" Button
+    t =     5.51s Tap "cat-clubs" Button
+    t =     5.51s     Wait for com.futebolquizbr.app to idle
+    t =     5.51s     Find the "cat-clubs" Button
+    t =     5.55s     Check for interrupting elements affecting "cat-clubs" Button
+    t =     5.59s     Synthesize event
+    t =     5.88s     Wait for com.futebolquizbr.app to idle
+    t =     6.31s Waiting 10.0s for "question-text" StaticText to exist
+    t =     7.35s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =     7.35s         Checking existence of `"question-text" StaticText`
+    t =     7.41s Find the Target Application 'com.futebolquizbr.app'
+    t =     7.50s Added attachment named '02-round'
+    t =     7.50s Waiting 5.0s for "answer-0" Button to exist
+    t =     8.54s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =     8.54s         Checking existence of `"answer-0" Button`
+    t =     8.61s Checking existence of `"answer-0" Button`
+    t =     8.66s Find the "answer-0" Button
+    t =     8.72s Tap "answer-0" Button
+    t =     8.72s     Wait for com.futebolquizbr.app to idle
+    t =     8.72s     Find the "answer-0" Button
+    t =     8.81s     Check for interrupting elements affecting "answer-0" Button
+    t =     8.88s     Synthesize event
+    t =     9.19s     Wait for com.futebolquizbr.app to idle
+    t =     9.19s Find the Target Application 'com.futebolquizbr.app'
+    t =     9.30s Added attachment named '03-answer-review'
+    t =     9.30s Waiting 5.0s for "next" Button to exist
+    t =    10.33s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    10.33s         Checking existence of `"next" Button`
+    t =    10.41s Checking existence of `"next" Button`
+    t =    10.47s Find the "next" Button
+    t =    10.53s Tap "next" Button
+    t =    10.53s     Wait for com.futebolquizbr.app to idle
+    t =    10.53s     Find the "next" Button
+    t =    10.59s     Check for interrupting elements affecting "next" Button
+    t =    10.64s     Synthesize event
+    t =    10.93s     Wait for com.futebolquizbr.app to idle
+    t =    10.93s Waiting 5.0s for "round-leave" Button to exist
+    t =    11.96s     Checking `Expect predicate `existsNoRetry == 1` for object "round-leave" Button`
+    t =    11.96s         Checking existence of `"round-leave" Button`
+    t =    12.02s Checking existence of `"round-leave" Button`
+    t =    12.07s Find the "round-leave" Button
+    t =    12.14s Tap "round-leave" Button
+    t =    12.14s     Wait for com.futebolquizbr.app to idle
+    t =    12.14s     Find the "round-leave" Button
+    t =    12.20s     Check for interrupting elements affecting "round-leave" Button
+    t =    12.24s     Synthesize event
+    t =    12.54s     Wait for com.futebolquizbr.app to idle
+    t =    12.89s Terminate com.futebolquizbr.app:35301
+    t =    13.94s Open com.futebolquizbr.app
+    t =    13.94s     Launch com.futebolquizbr.app
+2026-12-02 05:53:40.620 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:53:40.620 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    14.15s         Setting up automation session
+    t =    15.78s         Wait for com.futebolquizbr.app to idle
+    t =    17.26s Waiting 5.0s for "resume" Button to exist
+    t =    18.29s     Checking `Expect predicate `existsNoRetry == 1` for object "resume" Button`
+    t =    18.29s         Checking existence of `"resume" Button`
+    t =    18.41s Checking existence of `"resume" Button`
+    t =    18.45s Find the "resume" Button
+    t =    18.49s Tap "resume" Button
+    t =    18.49s     Wait for com.futebolquizbr.app to idle
+    t =    18.50s     Find the "resume" Button
+    t =    18.54s     Check for interrupting elements affecting "resume" Button
+    t =    18.57s     Synthesize event
+    t =    18.87s     Wait for com.futebolquizbr.app to idle
+    t =    19.29s Checking existence of `"question-text" StaticText`
+    t =    19.36s Waiting 24.0s for "next" Button to exist
+    t =    20.39s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    20.39s         Checking existence of `"next" Button`
+    t =    20.47s         Capturing element debug description
+    t =    21.39s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    21.39s         Checking existence of `"next" Button`
+    t =    21.47s         Capturing element debug description
+    t =    22.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    22.39s         Checking existence of `"next" Button`
+    t =    22.46s         Capturing element debug description
+    t =    23.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    23.39s         Checking existence of `"next" Button`
+    t =    23.46s         Capturing element debug description
+    t =    24.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    24.38s         Checking existence of `"next" Button`
+    t =    24.45s         Capturing element debug description
+    t =    25.37s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    25.37s         Checking existence of `"next" Button`
+    t =    25.44s         Capturing element debug description
+    t =    26.37s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    26.37s         Checking existence of `"next" Button`
+    t =    26.45s         Capturing element debug description
+    t =    27.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    27.38s         Checking existence of `"next" Button`
+    t =    27.44s         Capturing element debug description
+    t =    28.37s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    28.37s         Checking existence of `"next" Button`
+    t =    28.44s         Capturing element debug description
+    t =    29.45s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    29.46s         Checking existence of `"next" Button`
+    t =    29.52s         Capturing element debug description
+    t =    30.43s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    30.44s         Checking existence of `"next" Button`
+    t =    30.49s         Capturing element debug description
+    t =    31.42s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    31.42s         Checking existence of `"next" Button`
+    t =    31.48s Find the Target Application 'com.futebolquizbr.app'
+    t =    31.58s Added attachment named '04-expired-timer'
+    t =    31.58s Waiting 5.0s for "next" Button to exist
+    t =    32.62s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    32.62s         Checking existence of `"next" Button`
+    t =    32.68s Checking existence of `"next" Button`
+    t =    32.74s Find the "next" Button
+    t =    32.81s Tap "next" Button
+    t =    32.81s     Wait for com.futebolquizbr.app to idle
+    t =    32.81s     Find the "next" Button
+    t =    32.87s     Check for interrupting elements affecting "next" Button
+    t =    32.92s     Synthesize event
+    t =    33.21s     Wait for com.futebolquizbr.app to idle
+    t =    33.22s Waiting 5.0s for "answer-0" Button to exist
+    t =    34.25s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    34.26s         Checking existence of `"answer-0" Button`
+    t =    34.32s Checking existence of `"answer-0" Button`
+    t =    34.37s Find the "answer-0" Button
+    t =    34.43s Tap "answer-0" Button
+    t =    34.43s     Wait for com.futebolquizbr.app to idle
+    t =    34.43s     Find the "answer-0" Button
+    t =    34.49s     Check for interrupting elements affecting "answer-0" Button
+    t =    34.53s     Synthesize event
+    t =    34.83s     Wait for com.futebolquizbr.app to idle
+    t =    34.83s Waiting 5.0s for "next" Button to exist
+    t =    35.85s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    35.85s         Checking existence of `"next" Button`
+    t =    35.92s Checking existence of `"next" Button`
+    t =    35.97s Find the "next" Button
+    t =    36.04s Tap "next" Button
+    t =    36.04s     Wait for com.futebolquizbr.app to idle
+    t =    36.05s     Find the "next" Button
+    t =    36.10s     Check for interrupting elements affecting "next" Button
+    t =    36.15s     Synthesize event
+    t =    36.44s     Wait for com.futebolquizbr.app to idle
+    t =    36.45s Waiting 5.0s for "answer-0" Button to exist
+    t =    37.48s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    37.48s         Checking existence of `"answer-0" Button`
+    t =    37.54s Checking existence of `"answer-0" Button`
+    t =    37.59s Find the "answer-0" Button
+    t =    37.65s Tap "answer-0" Button
+    t =    37.65s     Wait for com.futebolquizbr.app to idle
+    t =    37.65s     Find the "answer-0" Button
+    t =    37.70s     Check for interrupting elements affecting "answer-0" Button
+    t =    37.74s     Synthesize event
+    t =    38.04s     Wait for com.futebolquizbr.app to idle
+    t =    38.04s Waiting 5.0s for "next" Button to exist
+    t =    39.06s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    39.06s         Checking existence of `"next" Button`
+    t =    39.12s Checking existence of `"next" Button`
+    t =    39.18s Find the "next" Button
+    t =    39.24s Tap "next" Button
+    t =    39.24s     Wait for com.futebolquizbr.app to idle
+    t =    39.24s     Find the "next" Button
+    t =    39.30s     Check for interrupting elements affecting "next" Button
+    t =    39.35s     Synthesize event
+    t =    39.64s     Wait for com.futebolquizbr.app to idle
+    t =    39.64s Waiting 5.0s for "answer-0" Button to exist
+    t =    40.67s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    40.67s         Checking existence of `"answer-0" Button`
+    t =    40.73s Checking existence of `"answer-0" Button`
+    t =    40.78s Find the "answer-0" Button
+    t =    40.84s Tap "answer-0" Button
+    t =    40.84s     Wait for com.futebolquizbr.app to idle
+    t =    40.84s     Find the "answer-0" Button
+    t =    40.90s     Check for interrupting elements affecting "answer-0" Button
+    t =    40.94s     Synthesize event
+    t =    41.23s     Wait for com.futebolquizbr.app to idle
+    t =    41.23s Waiting 5.0s for "next" Button to exist
+    t =    42.26s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    42.26s         Checking existence of `"next" Button`
+    t =    42.32s Checking existence of `"next" Button`
+    t =    42.38s Find the "next" Button
+    t =    42.45s Tap "next" Button
+    t =    42.45s     Wait for com.futebolquizbr.app to idle
+    t =    42.45s     Find the "next" Button
+    t =    42.51s     Check for interrupting elements affecting "next" Button
+    t =    42.55s     Synthesize event
+    t =    42.85s     Wait for com.futebolquizbr.app to idle
+    t =    42.85s Waiting 5.0s for "answer-0" Button to exist
+    t =    43.88s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    43.88s         Checking existence of `"answer-0" Button`
+    t =    43.93s Checking existence of `"answer-0" Button`
+    t =    43.98s Find the "answer-0" Button
+    t =    44.05s Tap "answer-0" Button
+    t =    44.05s     Wait for com.futebolquizbr.app to idle
+    t =    44.05s     Find the "answer-0" Button
+    t =    44.11s     Check for interrupting elements affecting "answer-0" Button
+    t =    44.15s     Synthesize event
+    t =    44.44s     Wait for com.futebolquizbr.app to idle
+    t =    44.45s Waiting 5.0s for "next" Button to exist
+    t =    45.47s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    45.47s         Checking existence of `"next" Button`
+    t =    45.53s Checking existence of `"next" Button`
+    t =    45.59s Find the "next" Button
+    t =    45.65s Tap "next" Button
+    t =    45.65s     Wait for com.futebolquizbr.app to idle
+    t =    45.65s     Find the "next" Button
+    t =    45.71s     Check for interrupting elements affecting "next" Button
+    t =    45.75s     Synthesize event
+    t =    46.05s     Wait for com.futebolquizbr.app to idle
+    t =    46.05s Waiting 5.0s for "answer-0" Button to exist
+    t =    47.08s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    47.08s         Checking existence of `"answer-0" Button`
+    t =    47.14s Checking existence of `"answer-0" Button`
+    t =    47.19s Find the "answer-0" Button
+    t =    47.25s Tap "answer-0" Button
+    t =    47.25s     Wait for com.futebolquizbr.app to idle
+    t =    47.25s     Find the "answer-0" Button
+    t =    47.31s     Check for interrupting elements affecting "answer-0" Button
+    t =    47.35s     Synthesize event
+    t =    47.64s     Wait for com.futebolquizbr.app to idle
+    t =    47.65s Waiting 5.0s for "next" Button to exist
+    t =    48.67s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    48.67s         Checking existence of `"next" Button`
+    t =    48.73s Checking existence of `"next" Button`
+    t =    48.79s Find the "next" Button
+    t =    48.85s Tap "next" Button
+    t =    48.85s     Wait for com.futebolquizbr.app to idle
+    t =    48.86s     Find the "next" Button
+    t =    48.91s     Check for interrupting elements affecting "next" Button
+    t =    48.96s     Synthesize event
+    t =    49.25s     Wait for com.futebolquizbr.app to idle
+    t =    49.25s Waiting 5.0s for "answer-0" Button to exist
+    t =    50.26s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    50.26s         Checking existence of `"answer-0" Button`
+    t =    50.34s Checking existence of `"answer-0" Button`
+    t =    50.39s Find the "answer-0" Button
+    t =    50.45s Tap "answer-0" Button
+    t =    50.45s     Wait for com.futebolquizbr.app to idle
+    t =    50.45s     Find the "answer-0" Button
+    t =    50.50s     Check for interrupting elements affecting "answer-0" Button
+    t =    50.54s     Synthesize event
+    t =    50.84s     Wait for com.futebolquizbr.app to idle
+    t =    50.84s Waiting 5.0s for "next" Button to exist
+    t =    51.87s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    51.87s         Checking existence of `"next" Button`
+    t =    51.94s Checking existence of `"next" Button`
+    t =    51.99s Find the "next" Button
+    t =    52.05s Tap "next" Button
+    t =    52.05s     Wait for com.futebolquizbr.app to idle
+    t =    52.05s     Find the "next" Button
+    t =    52.11s     Check for interrupting elements affecting "next" Button
+    t =    52.15s     Synthesize event
+    t =    52.44s     Wait for com.futebolquizbr.app to idle
+    t =    52.44s Waiting 5.0s for "answer-0" Button to exist
+    t =    53.47s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    53.47s         Checking existence of `"answer-0" Button`
+    t =    53.52s Checking existence of `"answer-0" Button`
+    t =    53.58s Find the "answer-0" Button
+    t =    53.64s Tap "answer-0" Button
+    t =    53.64s     Wait for com.futebolquizbr.app to idle
+    t =    53.64s     Find the "answer-0" Button
+    t =    53.69s     Check for interrupting elements affecting "answer-0" Button
+    t =    53.74s     Synthesize event
+    t =    54.03s     Wait for com.futebolquizbr.app to idle
+    t =    54.03s Waiting 5.0s for "next" Button to exist
+    t =    55.06s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    55.06s         Checking existence of `"next" Button`
+    t =    55.12s Checking existence of `"next" Button`
+    t =    55.18s Find the "next" Button
+    t =    55.24s Tap "next" Button
+    t =    55.24s     Wait for com.futebolquizbr.app to idle
+    t =    55.24s     Find the "next" Button
+    t =    55.30s     Check for interrupting elements affecting "next" Button
+    t =    55.35s     Synthesize event
+    t =    55.64s     Wait for com.futebolquizbr.app to idle
+    t =    55.64s Waiting 5.0s for "answer-0" Button to exist
+    t =    56.67s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    56.67s         Checking existence of `"answer-0" Button`
+    t =    56.74s Checking existence of `"answer-0" Button`
+    t =    56.79s Find the "answer-0" Button
+    t =    56.85s Tap "answer-0" Button
+    t =    56.85s     Wait for com.futebolquizbr.app to idle
+    t =    56.85s     Find the "answer-0" Button
+    t =    56.90s     Check for interrupting elements affecting "answer-0" Button
+    t =    56.94s     Synthesize event
+    t =    57.24s     Wait for com.futebolquizbr.app to idle
+    t =    57.24s Waiting 5.0s for "next" Button to exist
+    t =    58.27s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    58.27s         Checking existence of `"next" Button`
+    t =    58.33s Checking existence of `"next" Button`
+    t =    58.38s Find the "next" Button
+    t =    58.45s Tap "next" Button
+    t =    58.45s     Wait for com.futebolquizbr.app to idle
+    t =    58.45s     Find the "next" Button
+    t =    58.50s     Check for interrupting elements affecting "next" Button
+    t =    58.55s     Synthesize event
+    t =    58.84s     Wait for com.futebolquizbr.app to idle
+    t =    58.84s Waiting 5.0s for "Round complete" StaticText to exist
+    t =    59.87s     Checking `Expect predicate `existsNoRetry == 1` for object "Round complete" StaticText`
+    t =    59.87s         Checking existence of `"Round complete" StaticText`
+    t =    59.97s Find the Target Application 'com.futebolquizbr.app'
+    t =    60.09s Added attachment named '05-results'
+    t =    60.09s Waiting 5.0s for "result-done" Button to exist
+    t =    61.11s     Checking `Expect predicate `existsNoRetry == 1` for object "result-done" Button`
+    t =    61.11s         Checking existence of `"result-done" Button`
+    t =    61.19s Checking existence of `"result-done" Button`
+    t =    61.26s Find the "result-done" Button
+    t =    61.35s Tap "result-done" Button
+    t =    61.35s     Wait for com.futebolquizbr.app to idle
+    t =    61.35s     Find the "result-done" Button
+    t =    61.42s     Check for interrupting elements affecting "result-done" Button
+    t =    61.49s     Synthesize event
+    t =    61.78s     Wait for com.futebolquizbr.app to idle
+    t =    62.11s Waiting 5.0s for "daily-start" Button to exist
+    t =    63.13s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-start" Button`
+    t =    63.13s         Checking existence of `"daily-start" Button`
+    t =    63.18s Checking existence of `"daily-start" Button`
+    t =    63.21s Find the "daily-start" Button
+    t =    63.26s Tap "daily-start" Button
+    t =    63.26s     Wait for com.futebolquizbr.app to idle
+    t =    63.26s     Find the "daily-start" Button
+    t =    63.30s     Check for interrupting elements affecting "daily-start" Button
+    t =    63.34s     Synthesize event
+    t =    63.63s     Wait for com.futebolquizbr.app to idle
+    t =    63.96s Waiting 5.0s for "answer-0" Button to exist
+    t =    64.98s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    64.98s         Checking existence of `"answer-0" Button`
+    t =    65.05s Checking existence of `"answer-0" Button`
+    t =    65.11s Find the "answer-0" Button
+    t =    65.17s Tap "answer-0" Button
+    t =    65.17s     Wait for com.futebolquizbr.app to idle
+    t =    65.17s     Find the "answer-0" Button
+    t =    65.22s     Check for interrupting elements affecting "answer-0" Button
+    t =    65.26s     Synthesize event
+    t =    65.56s     Wait for com.futebolquizbr.app to idle
+    t =    65.56s Waiting 5.0s for "next" Button to exist
+    t =    66.57s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    66.57s         Checking existence of `"next" Button`
+    t =    66.63s Checking existence of `"next" Button`
+    t =    66.69s Find the "next" Button
+    t =    66.75s Tap "next" Button
+    t =    66.75s     Wait for com.futebolquizbr.app to idle
+    t =    66.75s     Find the "next" Button
+    t =    66.80s     Check for interrupting elements affecting "next" Button
+    t =    66.85s     Synthesize event
+    t =    67.14s     Wait for com.futebolquizbr.app to idle
+    t =    67.14s Find the Target Application 'com.futebolquizbr.app'
+    t =    67.24s Added attachment named '06-daily-result'
+    t =    67.24s Waiting 5.0s for "result-done" Button to exist
+    t =    68.26s     Checking `Expect predicate `existsNoRetry == 1` for object "result-done" Button`
+    t =    68.26s         Checking existence of `"result-done" Button`
+    t =    68.32s Checking existence of `"result-done" Button`
+    t =    68.38s Find the "result-done" Button
+    t =    68.45s Tap "result-done" Button
+    t =    68.45s     Wait for com.futebolquizbr.app to idle
+    t =    68.45s     Find the "result-done" Button
+    t =    68.52s     Check for interrupting elements affecting "result-done" Button
+    t =    68.57s     Synthesize event
+    t =    68.86s     Wait for com.futebolquizbr.app to idle
+    t =    69.20s Waiting 5.0s for "event-start" Button to exist
+    t =    70.21s     Checking `Expect predicate `existsNoRetry == 1` for object "event-start" Button`
+    t =    70.21s         Checking existence of `"event-start" Button`
+    t =    70.27s Checking existence of `"event-start" Button`
+    t =    70.31s Find the "event-start" Button
+    t =    70.36s Find the "event-start" Button
+    t =    70.40s Find the "event-start" Button
+    t =    70.44s Find the Target Application 'com.futebolquizbr.app'
+    t =    70.47s Swipe up Target Application 'com.futebolquizbr.app'
+    t =    70.47s     Wait for com.futebolquizbr.app to idle
+    t =    70.47s     Find the Target Application 'com.futebolquizbr.app'
+    t =    70.50s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =    70.53s     Synthesize event
+    t =    70.96s     Wait for com.futebolquizbr.app to idle
+    t =    73.07s Find the "event-start" Button
+    t =    73.13s Tap "event-start" Button
+    t =    73.13s     Wait for com.futebolquizbr.app to idle
+    t =    73.13s     Find the "event-start" Button
+    t =    73.17s     Check for interrupting elements affecting "event-start" Button
+    t =    73.21s     Synthesize event
+    t =    73.49s     Wait for com.futebolquizbr.app to idle
+    t =    73.86s Find the Target Application 'com.futebolquizbr.app'
+    t =    73.96s Added attachment named '06b-classics-pack'
+    t =    73.96s Waiting 5.0s for "answer-0" Button to exist
+    t =    74.97s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    74.97s         Checking existence of `"answer-0" Button`
+    t =    75.05s Checking existence of `"answer-0" Button`
+    t =    75.10s Find the "answer-0" Button
+    t =    75.17s Tap "answer-0" Button
+    t =    75.17s     Wait for com.futebolquizbr.app to idle
+    t =    75.17s     Find the "answer-0" Button
+    t =    75.22s     Check for interrupting elements affecting "answer-0" Button
+    t =    75.27s     Synthesize event
+    t =    75.56s     Wait for com.futebolquizbr.app to idle
+    t =    75.56s Waiting 5.0s for "next" Button to exist
+    t =    76.57s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    76.57s         Checking existence of `"next" Button`
+    t =    76.65s Checking existence of `"next" Button`
+    t =    76.71s Find the "next" Button
+    t =    76.77s Tap "next" Button
+    t =    76.77s     Wait for com.futebolquizbr.app to idle
+    t =    76.77s     Find the "next" Button
+    t =    76.83s     Check for interrupting elements affecting "next" Button
+    t =    76.88s     Synthesize event
+    t =    77.17s     Wait for com.futebolquizbr.app to idle
+    t =    77.17s Waiting 5.0s for "answer-0" Button to exist
+    t =    78.18s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    78.19s         Checking existence of `"answer-0" Button`
+    t =    78.26s Checking existence of `"answer-0" Button`
+    t =    78.32s Find the "answer-0" Button
+    t =    78.38s Tap "answer-0" Button
+    t =    78.38s     Wait for com.futebolquizbr.app to idle
+    t =    78.38s     Find the "answer-0" Button
+    t =    78.43s     Check for interrupting elements affecting "answer-0" Button
+    t =    78.48s     Synthesize event
+    t =    78.77s     Wait for com.futebolquizbr.app to idle
+    t =    78.77s Waiting 5.0s for "next" Button to exist
+    t =    79.78s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    79.79s         Checking existence of `"next" Button`
+    t =    79.85s Checking existence of `"next" Button`
+    t =    79.90s Find the "next" Button
+    t =    79.97s Tap "next" Button
+    t =    79.97s     Wait for com.futebolquizbr.app to idle
+    t =    79.97s     Find the "next" Button
+    t =    80.02s     Check for interrupting elements affecting "next" Button
+    t =    80.07s     Synthesize event
+    t =    80.37s     Wait for com.futebolquizbr.app to idle
+    t =    80.37s Waiting 5.0s for "answer-0" Button to exist
+    t =    81.39s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    81.39s         Checking existence of `"answer-0" Button`
+    t =    81.47s Checking existence of `"answer-0" Button`
+    t =    81.52s Find the "answer-0" Button
+    t =    81.58s Tap "answer-0" Button
+    t =    81.58s     Wait for com.futebolquizbr.app to idle
+    t =    81.58s     Find the "answer-0" Button
+    t =    81.63s     Check for interrupting elements affecting "answer-0" Button
+    t =    81.67s     Synthesize event
+    t =    81.97s     Wait for com.futebolquizbr.app to idle
+    t =    81.97s Waiting 5.0s for "next" Button to exist
+    t =    82.98s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    82.99s         Checking existence of `"next" Button`
+    t =    83.07s Checking existence of `"next" Button`
+    t =    83.12s Find the "next" Button
+    t =    83.18s Tap "next" Button
+    t =    83.18s     Wait for com.futebolquizbr.app to idle
+    t =    83.18s     Find the "next" Button
+    t =    83.24s     Check for interrupting elements affecting "next" Button
+    t =    83.28s     Synthesize event
+    t =    83.57s     Wait for com.futebolquizbr.app to idle
+    t =    83.58s Waiting 5.0s for "answer-0" Button to exist
+    t =    84.60s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    84.60s         Checking existence of `"answer-0" Button`
+    t =    84.65s Checking existence of `"answer-0" Button`
+    t =    84.71s Find the "answer-0" Button
+    t =    84.76s Tap "answer-0" Button
+    t =    84.76s     Wait for com.futebolquizbr.app to idle
+    t =    84.76s     Find the "answer-0" Button
+    t =    84.82s     Check for interrupting elements affecting "answer-0" Button
+    t =    84.86s     Synthesize event
+    t =    85.15s     Wait for com.futebolquizbr.app to idle
+    t =    85.15s Waiting 5.0s for "next" Button to exist
+    t =    86.16s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    86.16s         Checking existence of `"next" Button`
+    t =    86.24s Checking existence of `"next" Button`
+    t =    86.30s Find the "next" Button
+    t =    86.36s Tap "next" Button
+    t =    86.36s     Wait for com.futebolquizbr.app to idle
+    t =    86.36s     Find the "next" Button
+    t =    86.42s     Check for interrupting elements affecting "next" Button
+    t =    86.46s     Synthesize event
+    t =    86.75s     Wait for com.futebolquizbr.app to idle
+    t =    86.76s Waiting 5.0s for "answer-0" Button to exist
+    t =    87.77s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    87.77s         Checking existence of `"answer-0" Button`
+    t =    87.85s Checking existence of `"answer-0" Button`
+    t =    87.90s Find the "answer-0" Button
+    t =    87.96s Tap "answer-0" Button
+    t =    87.96s     Wait for com.futebolquizbr.app to idle
+    t =    87.96s     Find the "answer-0" Button
+    t =    88.01s     Check for interrupting elements affecting "answer-0" Button
+    t =    88.06s     Synthesize event
+    t =    88.35s     Wait for com.futebolquizbr.app to idle
+    t =    88.35s Waiting 5.0s for "next" Button to exist
+    t =    89.37s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    89.37s         Checking existence of `"next" Button`
+    t =    89.45s Checking existence of `"next" Button`
+    t =    89.50s Find the "next" Button
+    t =    89.56s Tap "next" Button
+    t =    89.56s     Wait for com.futebolquizbr.app to idle
+    t =    89.56s     Find the "next" Button
+    t =    89.62s     Check for interrupting elements affecting "next" Button
+    t =    89.66s     Synthesize event
+    t =    89.95s     Wait for com.futebolquizbr.app to idle
+    t =    89.95s Waiting 5.0s for "answer-0" Button to exist
+    t =    90.98s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    90.98s         Checking existence of `"answer-0" Button`
+    t =    91.05s Checking existence of `"answer-0" Button`
+    t =    91.11s Find the "answer-0" Button
+    t =    91.17s Tap "answer-0" Button
+    t =    91.17s     Wait for com.futebolquizbr.app to idle
+    t =    91.17s     Find the "answer-0" Button
+    t =    91.22s     Check for interrupting elements affecting "answer-0" Button
+    t =    91.26s     Synthesize event
+    t =    91.55s     Wait for com.futebolquizbr.app to idle
+    t =    91.55s Waiting 5.0s for "next" Button to exist
+    t =    92.58s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    92.58s         Checking existence of `"next" Button`
+    t =    92.65s Checking existence of `"next" Button`
+    t =    92.71s Find the "next" Button
+    t =    92.77s Tap "next" Button
+    t =    92.77s     Wait for com.futebolquizbr.app to idle
+    t =    92.77s     Find the "next" Button
+    t =    92.83s     Check for interrupting elements affecting "next" Button
+    t =    92.87s     Synthesize event
+    t =    93.16s     Wait for com.futebolquizbr.app to idle
+    t =    93.17s Waiting 5.0s for "answer-0" Button to exist
+    t =    94.19s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    94.19s         Checking existence of `"answer-0" Button`
+    t =    94.27s Checking existence of `"answer-0" Button`
+    t =    94.32s Find the "answer-0" Button
+    t =    94.38s Tap "answer-0" Button
+    t =    94.38s     Wait for com.futebolquizbr.app to idle
+    t =    94.38s     Find the "answer-0" Button
+    t =    94.43s     Check for interrupting elements affecting "answer-0" Button
+    t =    94.48s     Synthesize event
+    t =    94.76s     Wait for com.futebolquizbr.app to idle
+    t =    94.77s Waiting 5.0s for "next" Button to exist
+    t =    95.79s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    95.79s         Checking existence of `"next" Button`
+    t =    95.87s Checking existence of `"next" Button`
+    t =    95.92s Find the "next" Button
+    t =    95.98s Tap "next" Button
+    t =    95.98s     Wait for com.futebolquizbr.app to idle
+    t =    95.99s     Find the "next" Button
+    t =    96.04s     Check for interrupting elements affecting "next" Button
+    t =    96.08s     Synthesize event
+    t =    96.38s     Wait for com.futebolquizbr.app to idle
+    t =    96.38s Waiting 5.0s for "answer-0" Button to exist
+    t =    97.40s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =    97.40s         Checking existence of `"answer-0" Button`
+    t =    97.48s Checking existence of `"answer-0" Button`
+    t =    97.53s Find the "answer-0" Button
+    t =    97.59s Tap "answer-0" Button
+    t =    97.59s     Wait for com.futebolquizbr.app to idle
+    t =    97.59s     Find the "answer-0" Button
+    t =    97.64s     Check for interrupting elements affecting "answer-0" Button
+    t =    97.69s     Synthesize event
+    t =    97.98s     Wait for com.futebolquizbr.app to idle
+    t =    97.98s Waiting 5.0s for "next" Button to exist
+    t =    98.98s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    98.99s         Checking existence of `"next" Button`
+    t =    99.06s Checking existence of `"next" Button`
+    t =    99.12s Find the "next" Button
+    t =    99.18s Tap "next" Button
+    t =    99.18s     Wait for com.futebolquizbr.app to idle
+    t =    99.18s     Find the "next" Button
+    t =    99.23s     Check for interrupting elements affecting "next" Button
+    t =    99.28s     Synthesize event
+    t =    99.57s     Wait for com.futebolquizbr.app to idle
+    t =    99.57s Waiting 5.0s for "answer-0" Button to exist
+    t =   100.59s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   100.59s         Checking existence of `"answer-0" Button`
+    t =   100.67s Checking existence of `"answer-0" Button`
+    t =   100.72s Find the "answer-0" Button
+    t =   100.78s Tap "answer-0" Button
+    t =   100.78s     Wait for com.futebolquizbr.app to idle
+    t =   100.78s     Find the "answer-0" Button
+    t =   100.83s     Check for interrupting elements affecting "answer-0" Button
+    t =   100.87s     Synthesize event
+    t =   101.16s     Wait for com.futebolquizbr.app to idle
+    t =   101.17s Waiting 5.0s for "next" Button to exist
+    t =   102.18s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   102.19s         Checking existence of `"next" Button`
+    t =   102.27s Checking existence of `"next" Button`
+    t =   102.32s Find the "next" Button
+    t =   102.38s Tap "next" Button
+    t =   102.38s     Wait for com.futebolquizbr.app to idle
+    t =   102.38s     Find the "next" Button
+    t =   102.44s     Check for interrupting elements affecting "next" Button
+    t =   102.48s     Synthesize event
+    t =   102.77s     Wait for com.futebolquizbr.app to idle
+    t =   102.78s Waiting 5.0s for "answer-0" Button to exist
+    t =   103.79s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   103.79s         Checking existence of `"answer-0" Button`
+    t =   103.87s Checking existence of `"answer-0" Button`
+    t =   103.92s Find the "answer-0" Button
+    t =   103.97s Tap "answer-0" Button
+    t =   103.97s     Wait for com.futebolquizbr.app to idle
+    t =   103.97s     Find the "answer-0" Button
+    t =   104.03s     Check for interrupting elements affecting "answer-0" Button
+    t =   104.07s     Synthesize event
+    t =   104.36s     Wait for com.futebolquizbr.app to idle
+    t =   104.36s Waiting 5.0s for "next" Button to exist
+    t =   105.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   105.38s         Checking existence of `"next" Button`
+    t =   105.46s Checking existence of `"next" Button`
+    t =   105.52s Find the "next" Button
+    t =   105.57s Tap "next" Button
+    t =   105.58s     Wait for com.futebolquizbr.app to idle
+    t =   105.58s     Find the "next" Button
+    t =   105.63s     Check for interrupting elements affecting "next" Button
+    t =   105.67s     Synthesize event
+    t =   105.97s     Wait for com.futebolquizbr.app to idle
+    t =   105.97s Checking existence of `"handoff" Button`
+    t =   106.06s Checking existence of `"duel-outcome" StaticText`
+    t =   106.15s Checking existence of `"Round complete" StaticText`
+    t =   106.23s Waiting 5.0s for "result-done" Button to exist
+    t =   107.24s     Checking `Expect predicate `existsNoRetry == 1` for object "result-done" Button`
+    t =   107.24s         Checking existence of `"result-done" Button`
+    t =   107.35s Checking existence of `"result-done" Button`
+    t =   107.44s Find the "result-done" Button
+    t =   107.53s Tap "result-done" Button
+    t =   107.53s     Wait for com.futebolquizbr.app to idle
+    t =   107.53s     Find the "result-done" Button
+    t =   107.62s     Check for interrupting elements affecting "result-done" Button
+    t =   107.69s     Synthesize event
+    t =   107.98s     Wait for com.futebolquizbr.app to idle
+    t =   108.31s Tap "Standings" Button
+    t =   108.31s     Wait for com.futebolquizbr.app to idle
+    t =   108.32s     Find the "Standings" Button
+    t =   108.38s     Check for interrupting elements affecting "chart.bar.xaxis" Button
+    t =   108.41s     Synthesize event
+    t =   108.70s     Wait for com.futebolquizbr.app to idle
+    t =   110.47s Find the Target Application 'com.futebolquizbr.app'
+    t =   110.58s Added attachment named '07-standings'
+    t =   110.58s Swipe up Target Application 'com.futebolquizbr.app'
+    t =   110.58s     Wait for com.futebolquizbr.app to idle
+    t =   110.59s     Find the Target Application 'com.futebolquizbr.app'
+    t =   110.61s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =   110.64s     Synthesize event
+    t =   111.06s     Wait for com.futebolquizbr.app to idle
+    t =   112.23s Checking existence of `"On this device" StaticText`
+    t =   112.27s Tap "Duels" Button
+    t =   112.27s     Wait for com.futebolquizbr.app to idle
+    t =   112.27s     Find the "Duels" Button
+    t =   112.31s     Check for interrupting elements affecting "person.2.fill" Button
+    t =   112.34s     Synthesize event
+    t =   112.63s     Wait for com.futebolquizbr.app to idle
+    t =   114.42s Find the Target Application 'com.futebolquizbr.app'
+    t =   114.51s Added attachment named '08-duels'
+    t =   114.51s Waiting 5.0s for "local-start" Button to exist
+    t =   115.53s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =   115.53s         Checking existence of `"local-start" Button`
+    t =   115.57s Checking existence of `"local-start" Button`
+    t =   115.59s Find the "local-start" Button
+    t =   115.62s Tap "local-start" Button
+    t =   115.63s     Wait for com.futebolquizbr.app to idle
+    t =   115.63s     Find the "local-start" Button
+    t =   115.65s     Check for interrupting elements affecting "local-start" Button
+    t =   115.67s     Synthesize event
+    t =   115.96s     Wait for com.futebolquizbr.app to idle
+    t =   116.35s Waiting 5.0s for "answer-0" Button to exist
+    t =   117.36s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   117.36s         Checking existence of `"answer-0" Button`
+    t =   117.44s Checking existence of `"answer-0" Button`
+    t =   117.49s Find the "answer-0" Button
+    t =   117.55s Tap "answer-0" Button
+    t =   117.55s     Wait for com.futebolquizbr.app to idle
+    t =   117.55s     Find the "answer-0" Button
+    t =   117.59s     Check for interrupting elements affecting "answer-0" Button
+    t =   117.63s     Synthesize event
+    t =   117.92s     Wait for com.futebolquizbr.app to idle
+    t =   117.93s Waiting 5.0s for "next" Button to exist
+    t =   118.93s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   118.93s         Checking existence of `"next" Button`
+    t =   119.00s Checking existence of `"next" Button`
+    t =   119.05s Find the "next" Button
+    t =   119.11s Tap "next" Button
+    t =   119.11s     Wait for com.futebolquizbr.app to idle
+    t =   119.11s     Find the "next" Button
+    t =   119.16s     Check for interrupting elements affecting "next" Button
+    t =   119.21s     Synthesize event
+    t =   119.50s     Wait for com.futebolquizbr.app to idle
+    t =   119.51s Waiting 5.0s for "answer-0" Button to exist
+    t =   120.52s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   120.52s         Checking existence of `"answer-0" Button`
+    t =   120.58s Checking existence of `"answer-0" Button`
+    t =   120.63s Find the "answer-0" Button
+    t =   120.68s Tap "answer-0" Button
+    t =   120.68s     Wait for com.futebolquizbr.app to idle
+    t =   120.68s     Find the "answer-0" Button
+    t =   120.73s     Check for interrupting elements affecting "answer-0" Button
+    t =   120.76s     Synthesize event
+    t =   121.06s     Wait for com.futebolquizbr.app to idle
+    t =   121.06s Waiting 5.0s for "next" Button to exist
+    t =   122.07s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   122.07s         Checking existence of `"next" Button`
+    t =   122.14s Checking existence of `"next" Button`
+    t =   122.19s Find the "next" Button
+    t =   122.25s Tap "next" Button
+    t =   122.25s     Wait for com.futebolquizbr.app to idle
+    t =   122.25s     Find the "next" Button
+    t =   122.30s     Check for interrupting elements affecting "next" Button
+    t =   122.34s     Synthesize event
+    t =   122.63s     Wait for com.futebolquizbr.app to idle
+    t =   122.63s Waiting 5.0s for "answer-0" Button to exist
+    t =   123.64s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   123.64s         Checking existence of `"answer-0" Button`
+    t =   123.71s Checking existence of `"answer-0" Button`
+    t =   123.75s Find the "answer-0" Button
+    t =   123.81s Tap "answer-0" Button
+    t =   123.81s     Wait for com.futebolquizbr.app to idle
+    t =   123.81s     Find the "answer-0" Button
+    t =   123.85s     Check for interrupting elements affecting "answer-0" Button
+    t =   123.89s     Synthesize event
+    t =   124.18s     Wait for com.futebolquizbr.app to idle
+    t =   124.18s Waiting 5.0s for "next" Button to exist
+    t =   125.20s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   125.20s         Checking existence of `"next" Button`
+    t =   125.26s Checking existence of `"next" Button`
+    t =   125.30s Find the "next" Button
+    t =   125.36s Tap "next" Button
+    t =   125.36s     Wait for com.futebolquizbr.app to idle
+    t =   125.36s     Find the "next" Button
+    t =   125.41s     Check for interrupting elements affecting "next" Button
+    t =   125.45s     Synthesize event
+    t =   125.74s     Wait for com.futebolquizbr.app to idle
+    t =   125.74s Waiting 5.0s for "answer-0" Button to exist
+    t =   126.76s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   126.76s         Checking existence of `"answer-0" Button`
+    t =   126.83s Checking existence of `"answer-0" Button`
+    t =   126.87s Find the "answer-0" Button
+    t =   126.92s Tap "answer-0" Button
+    t =   126.92s     Wait for com.futebolquizbr.app to idle
+    t =   126.92s     Find the "answer-0" Button
+    t =   126.97s     Check for interrupting elements affecting "answer-0" Button
+    t =   127.00s     Synthesize event
+    t =   127.29s     Wait for com.futebolquizbr.app to idle
+    t =   127.29s Waiting 5.0s for "next" Button to exist
+    t =   128.31s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   128.31s         Checking existence of `"next" Button`
+    t =   128.37s Checking existence of `"next" Button`
+    t =   128.42s Find the "next" Button
+    t =   128.49s Tap "next" Button
+    t =   128.49s     Wait for com.futebolquizbr.app to idle
+    t =   128.49s     Find the "next" Button
+    t =   128.55s     Check for interrupting elements affecting "next" Button
+    t =   128.60s     Synthesize event
+    t =   128.89s     Wait for com.futebolquizbr.app to idle
+    t =   128.98s Waiting 5.0s for "answer-0" Button to exist
+    t =   129.99s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   129.99s         Checking existence of `"answer-0" Button`
+    t =   130.04s Checking existence of `"answer-0" Button`
+    t =   130.09s Find the "answer-0" Button
+    t =   130.16s Tap "answer-0" Button
+    t =   130.16s     Wait for com.futebolquizbr.app to idle
+    t =   130.16s     Find the "answer-0" Button
+    t =   130.22s     Check for interrupting elements affecting "answer-0" Button
+    t =   130.27s     Synthesize event
+    t =   130.56s     Wait for com.futebolquizbr.app to idle
+    t =   130.57s Waiting 5.0s for "next" Button to exist
+    t =   131.57s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   131.57s         Checking existence of `"next" Button`
+    t =   131.63s Checking existence of `"next" Button`
+    t =   131.68s Find the "next" Button
+    t =   131.75s Tap "next" Button
+    t =   131.75s     Wait for com.futebolquizbr.app to idle
+    t =   131.75s     Find the "next" Button
+    t =   131.80s     Check for interrupting elements affecting "next" Button
+    t =   131.84s     Synthesize event
+    t =   132.13s     Wait for com.futebolquizbr.app to idle
+    t =   132.13s Waiting 5.0s for "answer-0" Button to exist
+    t =   133.15s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   133.15s         Checking existence of `"answer-0" Button`
+    t =   133.22s Checking existence of `"answer-0" Button`
+    t =   133.26s Find the "answer-0" Button
+    t =   133.31s Tap "answer-0" Button
+    t =   133.31s     Wait for com.futebolquizbr.app to idle
+    t =   133.31s     Find the "answer-0" Button
+    t =   133.35s     Check for interrupting elements affecting "answer-0" Button
+    t =   133.39s     Synthesize event
+    t =   133.68s     Wait for com.futebolquizbr.app to idle
+    t =   133.68s Waiting 5.0s for "next" Button to exist
+    t =   134.70s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   134.70s         Checking existence of `"next" Button`
+    t =   134.77s Checking existence of `"next" Button`
+    t =   134.82s Find the "next" Button
+    t =   134.87s Tap "next" Button
+    t =   134.87s     Wait for com.futebolquizbr.app to idle
+    t =   134.87s     Find the "next" Button
+    t =   134.92s     Check for interrupting elements affecting "next" Button
+    t =   134.96s     Synthesize event
+    t =   135.25s     Wait for com.futebolquizbr.app to idle
+    t =   135.25s Waiting 5.0s for "answer-0" Button to exist
+    t =   136.26s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   136.26s         Checking existence of `"answer-0" Button`
+    t =   136.33s Checking existence of `"answer-0" Button`
+    t =   136.37s Find the "answer-0" Button
+    t =   136.43s Tap "answer-0" Button
+    t =   136.43s     Wait for com.futebolquizbr.app to idle
+    t =   136.43s     Find the "answer-0" Button
+    t =   136.47s     Check for interrupting elements affecting "answer-0" Button
+    t =   136.51s     Synthesize event
+    t =   136.80s     Wait for com.futebolquizbr.app to idle
+    t =   136.80s Waiting 5.0s for "next" Button to exist
+    t =   137.82s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   137.82s         Checking existence of `"next" Button`
+    t =   137.88s Checking existence of `"next" Button`
+    t =   137.92s Find the "next" Button
+    t =   137.98s Tap "next" Button
+    t =   137.98s     Wait for com.futebolquizbr.app to idle
+    t =   137.98s     Find the "next" Button
+    t =   138.03s     Check for interrupting elements affecting "next" Button
+    t =   138.07s     Synthesize event
+    t =   138.36s     Wait for com.futebolquizbr.app to idle
+    t =   138.36s Waiting 5.0s for "answer-0" Button to exist
+    t =   139.38s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   139.38s         Checking existence of `"answer-0" Button`
+    t =   139.45s Checking existence of `"answer-0" Button`
+    t =   139.50s Find the "answer-0" Button
+    t =   139.55s Tap "answer-0" Button
+    t =   139.55s     Wait for com.futebolquizbr.app to idle
+    t =   139.55s     Find the "answer-0" Button
+    t =   139.60s     Check for interrupting elements affecting "answer-0" Button
+    t =   139.64s     Synthesize event
+    t =   139.93s     Wait for com.futebolquizbr.app to idle
+    t =   139.93s Waiting 5.0s for "next" Button to exist
+    t =   140.94s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   140.94s         Checking existence of `"next" Button`
+    t =   141.00s Checking existence of `"next" Button`
+    t =   141.04s Find the "next" Button
+    t =   141.10s Tap "next" Button
+    t =   141.10s     Wait for com.futebolquizbr.app to idle
+    t =   141.10s     Find the "next" Button
+    t =   141.15s     Check for interrupting elements affecting "next" Button
+    t =   141.19s     Synthesize event
+    t =   141.48s     Wait for com.futebolquizbr.app to idle
+    t =   141.48s Waiting 5.0s for "answer-0" Button to exist
+    t =   142.50s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   142.50s         Checking existence of `"answer-0" Button`
+    t =   142.57s Checking existence of `"answer-0" Button`
+    t =   142.62s Find the "answer-0" Button
+    t =   142.66s Tap "answer-0" Button
+    t =   142.66s     Wait for com.futebolquizbr.app to idle
+    t =   142.67s     Find the "answer-0" Button
+    t =   142.71s     Check for interrupting elements affecting "answer-0" Button
+    t =   142.75s     Synthesize event
+    t =   143.04s     Wait for com.futebolquizbr.app to idle
+    t =   143.04s Waiting 5.0s for "next" Button to exist
+    t =   144.06s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   144.06s         Checking existence of `"next" Button`
+    t =   144.13s Checking existence of `"next" Button`
+    t =   144.18s Find the "next" Button
+    t =   144.23s Tap "next" Button
+    t =   144.23s     Wait for com.futebolquizbr.app to idle
+    t =   144.23s     Find the "next" Button
+    t =   144.28s     Check for interrupting elements affecting "next" Button
+    t =   144.32s     Synthesize event
+    t =   144.62s     Wait for com.futebolquizbr.app to idle
+    t =   144.62s Waiting 5.0s for "answer-0" Button to exist
+    t =   145.63s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   145.63s         Checking existence of `"answer-0" Button`
+    t =   145.69s Checking existence of `"answer-0" Button`
+    t =   145.74s Find the "answer-0" Button
+    t =   145.79s Tap "answer-0" Button
+    t =   145.79s     Wait for com.futebolquizbr.app to idle
+    t =   145.79s     Find the "answer-0" Button
+    t =   145.84s     Check for interrupting elements affecting "answer-0" Button
+    t =   145.88s     Synthesize event
+    t =   146.17s     Wait for com.futebolquizbr.app to idle
+    t =   146.17s Waiting 5.0s for "next" Button to exist
+    t =   147.18s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   147.18s         Checking existence of `"next" Button`
+    t =   147.25s Checking existence of `"next" Button`
+    t =   147.30s Find the "next" Button
+    t =   147.36s Tap "next" Button
+    t =   147.36s     Wait for com.futebolquizbr.app to idle
+    t =   147.36s     Find the "next" Button
+    t =   147.40s     Check for interrupting elements affecting "next" Button
+    t =   147.44s     Synthesize event
+    t =   147.73s     Wait for com.futebolquizbr.app to idle
+    t =   147.74s Checking existence of `"handoff" Button`
+    t =   147.78s Waiting 5.0s for "handoff" Button to exist
+    t =   148.79s     Checking `Expect predicate `existsNoRetry == 1` for object "handoff" Button`
+    t =   148.79s         Checking existence of `"handoff" Button`
+    t =   148.84s Checking existence of `"handoff" Button`
+    t =   148.88s Find the "handoff" Button
+    t =   148.92s Tap "handoff" Button
+    t =   148.92s     Wait for com.futebolquizbr.app to idle
+    t =   148.92s     Find the "handoff" Button
+    t =   148.95s     Check for interrupting elements affecting "handoff" Button
+    t =   148.98s     Synthesize event
+    t =   149.28s     Wait for com.futebolquizbr.app to idle
+    t =   149.28s Waiting 5.0s for "answer-0" Button to exist
+    t =   150.29s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   150.29s         Checking existence of `"answer-0" Button`
+    t =   150.36s Checking existence of `"answer-0" Button`
+    t =   150.40s Find the "answer-0" Button
+    t =   150.45s Tap "answer-0" Button
+    t =   150.45s     Wait for com.futebolquizbr.app to idle
+    t =   150.45s     Find the "answer-0" Button
+    t =   150.49s     Check for interrupting elements affecting "answer-0" Button
+    t =   150.53s     Synthesize event
+    t =   150.82s     Wait for com.futebolquizbr.app to idle
+    t =   150.82s Waiting 5.0s for "next" Button to exist
+    t =   151.83s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   151.83s         Checking existence of `"next" Button`
+    t =   151.90s Checking existence of `"next" Button`
+    t =   151.95s Find the "next" Button
+    t =   152.02s Tap "next" Button
+    t =   152.02s     Wait for com.futebolquizbr.app to idle
+    t =   152.02s     Find the "next" Button
+    t =   152.07s     Check for interrupting elements affecting "next" Button
+    t =   152.11s     Synthesize event
+    t =   152.40s     Wait for com.futebolquizbr.app to idle
+    t =   152.41s Waiting 5.0s for "answer-0" Button to exist
+    t =   153.42s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   153.42s         Checking existence of `"answer-0" Button`
+    t =   153.49s Checking existence of `"answer-0" Button`
+    t =   153.53s Find the "answer-0" Button
+    t =   153.58s Tap "answer-0" Button
+    t =   153.58s     Wait for com.futebolquizbr.app to idle
+    t =   153.58s     Find the "answer-0" Button
+    t =   153.62s     Check for interrupting elements affecting "answer-0" Button
+    t =   153.66s     Synthesize event
+    t =   153.96s     Wait for com.futebolquizbr.app to idle
+    t =   153.96s Waiting 5.0s for "next" Button to exist
+    t =   154.96s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   154.96s         Checking existence of `"next" Button`
+    t =   155.04s Checking existence of `"next" Button`
+    t =   155.09s Find the "next" Button
+    t =   155.15s Tap "next" Button
+    t =   155.15s     Wait for com.futebolquizbr.app to idle
+    t =   155.15s     Find the "next" Button
+    t =   155.20s     Check for interrupting elements affecting "next" Button
+    t =   155.25s     Synthesize event
+    t =   155.54s     Wait for com.futebolquizbr.app to idle
+    t =   155.54s Waiting 5.0s for "answer-0" Button to exist
+    t =   156.54s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   156.54s         Checking existence of `"answer-0" Button`
+    t =   156.61s Checking existence of `"answer-0" Button`
+    t =   156.66s Find the "answer-0" Button
+    t =   156.71s Tap "answer-0" Button
+    t =   156.71s     Wait for com.futebolquizbr.app to idle
+    t =   156.71s     Find the "answer-0" Button
+    t =   156.75s     Check for interrupting elements affecting "answer-0" Button
+    t =   156.79s     Synthesize event
+    t =   157.08s     Wait for com.futebolquizbr.app to idle
+    t =   157.09s Waiting 5.0s for "next" Button to exist
+    t =   158.09s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   158.09s         Checking existence of `"next" Button`
+    t =   158.17s Checking existence of `"next" Button`
+    t =   158.21s Find the "next" Button
+    t =   158.27s Tap "next" Button
+    t =   158.27s     Wait for com.futebolquizbr.app to idle
+    t =   158.27s     Find the "next" Button
+    t =   158.31s     Check for interrupting elements affecting "next" Button
+    t =   158.35s     Synthesize event
+    t =   158.65s     Wait for com.futebolquizbr.app to idle
+    t =   158.65s Waiting 5.0s for "answer-0" Button to exist
+    t =   159.66s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   159.66s         Checking existence of `"answer-0" Button`
+    t =   159.72s Checking existence of `"answer-0" Button`
+    t =   159.77s Find the "answer-0" Button
+    t =   159.83s Tap "answer-0" Button
+    t =   159.83s     Wait for com.futebolquizbr.app to idle
+    t =   159.83s     Find the "answer-0" Button
+    t =   159.88s     Check for interrupting elements affecting "answer-0" Button
+    t =   159.92s     Synthesize event
+    t =   160.21s     Wait for com.futebolquizbr.app to idle
+    t =   160.22s Waiting 5.0s for "next" Button to exist
+    t =   161.23s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   161.23s         Checking existence of `"next" Button`
+    t =   161.28s Checking existence of `"next" Button`
+    t =   161.33s Find the "next" Button
+    t =   161.39s Tap "next" Button
+    t =   161.39s     Wait for com.futebolquizbr.app to idle
+    t =   161.39s     Find the "next" Button
+    t =   161.44s     Check for interrupting elements affecting "next" Button
+    t =   161.48s     Synthesize event
+    t =   161.78s     Wait for com.futebolquizbr.app to idle
+    t =   161.78s Waiting 5.0s for "answer-0" Button to exist
+    t =   162.79s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   162.79s         Checking existence of `"answer-0" Button`
+    t =   162.86s Checking existence of `"answer-0" Button`
+    t =   162.91s Find the "answer-0" Button
+    t =   162.97s Tap "answer-0" Button
+    t =   162.97s     Wait for com.futebolquizbr.app to idle
+    t =   162.97s     Find the "answer-0" Button
+    t =   163.01s     Check for interrupting elements affecting "answer-0" Button
+    t =   163.05s     Synthesize event
+    t =   163.35s     Wait for com.futebolquizbr.app to idle
+    t =   163.35s Waiting 5.0s for "next" Button to exist
+    t =   164.36s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   164.36s         Checking existence of `"next" Button`
+    t =   164.44s Checking existence of `"next" Button`
+    t =   164.49s Find the "next" Button
+    t =   164.55s Tap "next" Button
+    t =   164.55s     Wait for com.futebolquizbr.app to idle
+    t =   164.55s     Find the "next" Button
+    t =   164.60s     Check for interrupting elements affecting "next" Button
+    t =   164.64s     Synthesize event
+    t =   164.93s     Wait for com.futebolquizbr.app to idle
+    t =   164.93s Waiting 5.0s for "answer-0" Button to exist
+    t =   165.94s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   165.94s         Checking existence of `"answer-0" Button`
+    t =   166.00s Checking existence of `"answer-0" Button`
+    t =   166.05s Find the "answer-0" Button
+    t =   166.10s Tap "answer-0" Button
+    t =   166.10s     Wait for com.futebolquizbr.app to idle
+    t =   166.10s     Find the "answer-0" Button
+    t =   166.14s     Check for interrupting elements affecting "answer-0" Button
+    t =   166.18s     Synthesize event
+    t =   166.47s     Wait for com.futebolquizbr.app to idle
+    t =   166.47s Waiting 5.0s for "next" Button to exist
+    t =   167.49s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   167.49s         Checking existence of `"next" Button`
+    t =   167.56s Checking existence of `"next" Button`
+    t =   167.61s Find the "next" Button
+    t =   167.67s Tap "next" Button
+    t =   167.67s     Wait for com.futebolquizbr.app to idle
+    t =   167.67s     Find the "next" Button
+    t =   167.72s     Check for interrupting elements affecting "next" Button
+    t =   167.76s     Synthesize event
+    t =   168.05s     Wait for com.futebolquizbr.app to idle
+    t =   168.06s Waiting 5.0s for "answer-0" Button to exist
+    t =   169.07s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   169.07s         Checking existence of `"answer-0" Button`
+    t =   169.14s Checking existence of `"answer-0" Button`
+    t =   169.18s Find the "answer-0" Button
+    t =   169.23s Tap "answer-0" Button
+    t =   169.23s     Wait for com.futebolquizbr.app to idle
+    t =   169.23s     Find the "answer-0" Button
+    t =   169.27s     Check for interrupting elements affecting "answer-0" Button
+    t =   169.31s     Synthesize event
+    t =   169.60s     Wait for com.futebolquizbr.app to idle
+    t =   169.60s Waiting 5.0s for "next" Button to exist
+    t =   170.62s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   170.62s         Checking existence of `"next" Button`
+    t =   170.70s Checking existence of `"next" Button`
+    t =   170.75s Find the "next" Button
+    t =   170.80s Tap "next" Button
+    t =   170.80s     Wait for com.futebolquizbr.app to idle
+    t =   170.80s     Find the "next" Button
+    t =   170.85s     Check for interrupting elements affecting "next" Button
+    t =   170.90s     Synthesize event
+    t =   171.19s     Wait for com.futebolquizbr.app to idle
+    t =   171.19s Waiting 5.0s for "answer-0" Button to exist
+    t =   172.21s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   172.21s         Checking existence of `"answer-0" Button`
+    t =   172.28s Checking existence of `"answer-0" Button`
+    t =   172.33s Find the "answer-0" Button
+    t =   172.38s Tap "answer-0" Button
+    t =   172.38s     Wait for com.futebolquizbr.app to idle
+    t =   172.39s     Find the "answer-0" Button
+    t =   172.43s     Check for interrupting elements affecting "answer-0" Button
+    t =   172.47s     Synthesize event
+    t =   172.76s     Wait for com.futebolquizbr.app to idle
+    t =   172.76s Waiting 5.0s for "next" Button to exist
+    t =   173.78s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   173.78s         Checking existence of `"next" Button`
+    t =   173.86s Checking existence of `"next" Button`
+    t =   173.91s Find the "next" Button
+    t =   173.96s Tap "next" Button
+    t =   173.96s     Wait for com.futebolquizbr.app to idle
+    t =   173.96s     Find the "next" Button
+    t =   174.01s     Check for interrupting elements affecting "next" Button
+    t =   174.05s     Synthesize event
+    t =   174.34s     Wait for com.futebolquizbr.app to idle
+    t =   174.34s Waiting 5.0s for "answer-0" Button to exist
+    t =   175.36s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   175.36s         Checking existence of `"answer-0" Button`
+    t =   175.43s Checking existence of `"answer-0" Button`
+    t =   175.47s Find the "answer-0" Button
+    t =   175.52s Tap "answer-0" Button
+    t =   175.52s     Wait for com.futebolquizbr.app to idle
+    t =   175.52s     Find the "answer-0" Button
+    t =   175.57s     Check for interrupting elements affecting "answer-0" Button
+    t =   175.60s     Synthesize event
+    t =   175.89s     Wait for com.futebolquizbr.app to idle
+    t =   175.89s Waiting 5.0s for "next" Button to exist
+    t =   176.91s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   176.91s         Checking existence of `"next" Button`
+    t =   176.99s Checking existence of `"next" Button`
+    t =   177.04s Find the "next" Button
+    t =   177.10s Tap "next" Button
+    t =   177.10s     Wait for com.futebolquizbr.app to idle
+    t =   177.10s     Find the "next" Button
+    t =   177.15s     Check for interrupting elements affecting "next" Button
+    t =   177.20s     Synthesize event
+    t =   177.49s     Wait for com.futebolquizbr.app to idle
+    t =   177.49s Waiting 5.0s for "answer-0" Button to exist
+    t =   178.50s     Checking `Expect predicate `existsNoRetry == 1` for object "answer-0" Button`
+    t =   178.50s         Checking existence of `"answer-0" Button`
+    t =   178.57s Checking existence of `"answer-0" Button`
+    t =   178.62s Find the "answer-0" Button
+    t =   178.67s Tap "answer-0" Button
+    t =   178.67s     Wait for com.futebolquizbr.app to idle
+    t =   178.67s     Find the "answer-0" Button
+    t =   178.72s     Check for interrupting elements affecting "answer-0" Button
+    t =   178.76s     Synthesize event
+    t =   179.05s     Wait for com.futebolquizbr.app to idle
+    t =   179.05s Waiting 5.0s for "next" Button to exist
+    t =   180.06s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =   180.07s         Checking existence of `"next" Button`
+    t =   180.14s Checking existence of `"next" Button`
+    t =   180.19s Find the "next" Button
+    t =   180.24s Tap "next" Button
+    t =   180.24s     Wait for com.futebolquizbr.app to idle
+    t =   180.24s     Find the "next" Button
+    t =   180.29s     Check for interrupting elements affecting "next" Button
+    t =   180.33s     Synthesize event
+    t =   180.62s     Wait for com.futebolquizbr.app to idle
+    t =   180.62s Checking existence of `"handoff" Button`
+    t =   180.70s Checking existence of `"duel-outcome" StaticText`
+    t =   180.78s Find the Target Application 'com.futebolquizbr.app'
+    t =   180.90s Added attachment named '09-local-duel-result'
+    t =   180.90s Waiting 5.0s for "result-done" Button to exist
+    t =   181.92s     Checking `Expect predicate `existsNoRetry == 1` for object "result-done" Button`
+    t =   181.92s         Checking existence of `"result-done" Button`
+    t =   182.02s Checking existence of `"result-done" Button`
+    t =   182.08s Find the "result-done" Button
+    t =   182.16s Tap "result-done" Button
+    t =   182.16s     Wait for com.futebolquizbr.app to idle
+    t =   182.16s     Find the "result-done" Button
+    t =   182.23s     Check for interrupting elements affecting "result-done" Button
+    t =   182.29s     Synthesize event
+    t =   182.58s     Wait for com.futebolquizbr.app to idle
+    t =   182.91s Tap "Settings" Button
+    t =   182.91s     Wait for com.futebolquizbr.app to idle
+    t =   182.93s     Find the "Settings" Button
+    t =   182.97s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =   182.99s     Synthesize event
+    t =   183.28s     Wait for com.futebolquizbr.app to idle
+    t =   185.12s Find the Target Application 'com.futebolquizbr.app'
+    t =   185.23s Added attachment named '10-settings'
+    t =   185.23s Find the "settings-brand" StaticText
+    t =   186.27s     Find the "settings-brand" StaticText (retry 1)
+    t =   187.30s     Find the "settings-brand" StaticText (retry 2)
+    t =   187.34s Swipe up Target Application 'com.futebolquizbr.app'
+    t =   187.34s     Wait for com.futebolquizbr.app to idle
+    t =   187.34s     Find the Target Application 'com.futebolquizbr.app'
+    t =   187.37s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =   187.39s     Synthesize event
+    t =   187.81s     Wait for com.futebolquizbr.app to idle
+    t =   189.91s Find the "settings-brand" StaticText
+    t =   190.96s     Find the "settings-brand" StaticText (retry 1)
+    t =   192.00s     Find the "settings-brand" StaticText (retry 2)
+    t =   192.05s Swipe up Target Application 'com.futebolquizbr.app'
+    t =   192.05s     Wait for com.futebolquizbr.app to idle
+    t =   192.05s     Find the Target Application 'com.futebolquizbr.app'
+    t =   192.07s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =   192.10s     Synthesize event
+    t =   192.52s     Wait for com.futebolquizbr.app to idle
+    t =   193.28s Find the "settings-brand" StaticText
+    t =   193.33s Find the "settings-brand" StaticText
+    t =   193.37s Find the "settings-brand" StaticText
+    t =   193.39s Find the Target Application 'com.futebolquizbr.app'
+    t =   193.47s Added attachment named 'winquiz-name-settings'
+    t =   193.47s Find the "widget-gallery" Any
+    t =   194.59s     Find the "widget-gallery" Any (retry 1)
+    t =   195.72s     Find the "widget-gallery" Any (retry 2)
+    t =   195.85s Swipe down Target Application 'com.futebolquizbr.app'
+    t =   195.85s     Wait for com.futebolquizbr.app to idle
+    t =   195.85s     Find the Target Application 'com.futebolquizbr.app'
+    t =   195.87s     Check for interrupting elements affecting "WinQuiz 1" Application
+    t =   195.89s     Synthesize event
+    t =   196.31s     Wait for com.futebolquizbr.app to idle
+    t =   198.41s Find the "widget-gallery" Any
+    t =   198.55s Find the "widget-gallery" Button
+    t =   198.68s Find the "widget-gallery" Button
+    t =   198.80s Find the "widget-gallery" Button
+    t =   198.92s Tap "widget-gallery" Button
+    t =   198.92s     Wait for com.futebolquizbr.app to idle
+    t =   198.92s     Find the "widget-gallery" Button
+    t =   199.03s     Check for interrupting elements affecting "widget-gallery" Button
+    t =   199.08s     Synthesize event
+    t =   199.37s     Wait for com.futebolquizbr.app to idle
+    t =   199.75s Waiting 5.0s for "widget-preview" Any to exist
+    t =   200.78s     Checking `Expect predicate `existsNoRetry == 1` for object "widget-preview" Any`
+    t =   200.78s         Checking existence of `"widget-preview" Any`
+    t =   200.81s Checking existence of `"WinQuiz 1" StaticText`
+    t =   200.83s Find the Target Application 'com.futebolquizbr.app'
+    t =   200.91s Added attachment named '11-widget-small'
+    t =   200.91s Tap "M" Button
+    t =   200.91s     Wait for com.futebolquizbr.app to idle
+    t =   200.91s     Find the "M" Button
+    t =   200.93s     Check for interrupting elements affecting "M" Button
+    t =   200.95s     Synthesize event
+    t =   201.23s     Wait for com.futebolquizbr.app to idle
+    t =   202.62s Find the Target Application 'com.futebolquizbr.app'
+    t =   202.72s Added attachment named '12-widget-medium'
+    t =   202.72s Tap "L" Button
+    t =   202.72s     Wait for com.futebolquizbr.app to idle
+    t =   202.72s     Find the "L" Button
+    t =   202.74s     Check for interrupting elements affecting "L" Button
+    t =   202.76s     Synthesize event
+    t =   203.05s     Wait for com.futebolquizbr.app to idle
+    t =   204.43s Find the Target Application 'com.futebolquizbr.app'
+    t =   204.51s Added attachment named '13-widget-large'
+    t =   204.51s Tap Button (Element at index 3)
+    t =   204.51s     Wait for com.futebolquizbr.app to idle
+    t =   204.51s     Find the Button (Element at index 3)
+    t =   204.53s     Check for interrupting elements affecting "lock.fill" Button
+    t =   204.56s     Synthesize event
+    t =   204.85s     Wait for com.futebolquizbr.app to idle
+    t =   206.23s Find the Target Application 'com.futebolquizbr.app'
+    t =   206.31s Added attachment named '14-widget-lock'
+    t =   206.31s Tear Down
+Test Case '-[ProvaCampo.qVerde test02FullProductFlow]' passed (206.622 seconds).
+Test Case '-[ProvaCampo.qVerde test03HomeInAllLanguages]' started.
+    t =     0.00s Start Test at 2026-12-02 05:56:53.300
+    t =     0.02s Set Up
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+    t =     0.03s         Terminate com.futebolquizbr.app:35340
+2026-12-02 05:56:54.329 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:56:54.330 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.24s         Setting up automation session
+    t =     3.12s         Wait for com.futebolquizbr.app to idle
+    t =     4.53s Waiting 10.0s for "Know the game." StaticText to exist
+    t =     5.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =     5.56s         Checking existence of `"Know the game." StaticText`
+    t =     5.68s Find the "home-brand" StaticText
+    t =     5.72s Find the Target Application 'com.futebolquizbr.app'
+    t =     5.82s Added attachment named 'locale-en-US'
+    t =     5.82s Find the Target Application 'com.futebolquizbr.app'
+    t =     5.84s Terminate com.futebolquizbr.app:36276
+    t =     6.87s Open com.futebolquizbr.app
+    t =     6.87s     Launch com.futebolquizbr.app
+2026-12-02 05:57:00.172 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:00.173 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     7.08s         Setting up automation session
+    t =     8.56s         Wait for com.futebolquizbr.app to idle
+    t =    10.03s Waiting 10.0s for "Know the game." StaticText to exist
+    t =    11.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =    11.05s         Checking existence of `"Know the game." StaticText`
+    t =    11.17s Find the "home-brand" StaticText
+    t =    11.22s Find the Target Application 'com.futebolquizbr.app'
+    t =    11.31s Added attachment named 'locale-en-GB'
+    t =    11.31s Terminate com.futebolquizbr.app:36290
+    t =    12.34s Open com.futebolquizbr.app
+    t =    12.35s     Launch com.futebolquizbr.app
+2026-12-02 05:57:05.647 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:05.647 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    12.56s         Setting up automation session
+    t =    14.03s         Wait for com.futebolquizbr.app to idle
+    t =    15.49s Waiting 10.0s for "Know the game." StaticText to exist
+    t =    16.51s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =    16.51s         Checking existence of `"Know the game." StaticText`
+    t =    16.65s Find the "home-brand" StaticText
+    t =    16.71s Find the Target Application 'com.futebolquizbr.app'
+    t =    16.81s Added attachment named 'locale-en-CA'
+    t =    16.81s Terminate com.futebolquizbr.app:36348
+    t =    17.84s Open com.futebolquizbr.app
+    t =    17.84s     Launch com.futebolquizbr.app
+2026-12-02 05:57:11.141 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:11.141 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    18.05s         Setting up automation session
+    t =    19.57s         Wait for com.futebolquizbr.app to idle
+    t =    21.04s Waiting 10.0s for "Connaissez-vous le jeu ?" StaticText to exist
+    t =    22.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Connaissez-vous le jeu ?" StaticText`
+    t =    22.06s         Checking existence of `"Connaissez-vous le jeu ?" StaticText`
+    t =    22.20s Find the "home-brand" StaticText
+    t =    22.24s Find the Target Application 'com.futebolquizbr.app'
+    t =    22.33s Added attachment named 'locale-fr-CA'
+    t =    22.33s Terminate com.futebolquizbr.app:36359
+    t =    23.35s Open com.futebolquizbr.app
+    t =    23.35s     Launch com.futebolquizbr.app
+2026-12-02 05:57:16.652 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:16.652 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    23.56s         Setting up automation session
+    t =    25.16s         Wait for com.futebolquizbr.app to idle
+    t =    26.62s Waiting 10.0s for "Know the game." StaticText to exist
+    t =    27.66s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =    27.66s         Checking existence of `"Know the game." StaticText`
+    t =    27.80s Find the "home-brand" StaticText
+    t =    27.85s Find the Target Application 'com.futebolquizbr.app'
+    t =    27.94s Added attachment named 'locale-en-AU'
+    t =    27.94s Terminate com.futebolquizbr.app:36378
+    t =    28.97s Open com.futebolquizbr.app
+    t =    28.97s     Launch com.futebolquizbr.app
+2026-12-02 05:57:22.277 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:22.277 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    29.18s         Setting up automation session
+    t =    30.63s         Wait for com.futebolquizbr.app to idle
+    t =    32.17s Waiting 10.0s for "Kennst du das Spiel?" StaticText to exist
+    t =    33.19s     Checking `Expect predicate `existsNoRetry == 1` for object "Kennst du das Spiel?" StaticText`
+    t =    33.19s         Checking existence of `"Kennst du das Spiel?" StaticText`
+    t =    33.31s Find the "home-brand" StaticText
+    t =    33.35s Find the Target Application 'com.futebolquizbr.app'
+    t =    33.43s Added attachment named 'locale-de-DE'
+    t =    33.43s Terminate com.futebolquizbr.app:36402
+    t =    34.47s Open com.futebolquizbr.app
+    t =    34.47s     Launch com.futebolquizbr.app
+2026-12-02 05:57:27.774 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:27.774 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    34.68s         Setting up automation session
+    t =    36.11s         Wait for com.futebolquizbr.app to idle
+    t =    37.58s Waiting 10.0s for "Connaissez-vous le jeu ?" StaticText to exist
+    t =    38.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Connaissez-vous le jeu ?" StaticText`
+    t =    38.61s         Checking existence of `"Connaissez-vous le jeu ?" StaticText`
+    t =    38.71s Find the "home-brand" StaticText
+    t =    38.75s Find the Target Application 'com.futebolquizbr.app'
+    t =    38.83s Added attachment named 'locale-fr-FR'
+    t =    38.83s Terminate com.futebolquizbr.app:36418
+    t =    39.87s Open com.futebolquizbr.app
+    t =    39.87s     Launch com.futebolquizbr.app
+2026-12-02 05:57:33.176 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:33.176 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    40.08s         Setting up automation session
+    t =    41.58s         Wait for com.futebolquizbr.app to idle
+    t =    43.08s Waiting 10.0s for "Quanto conosci il gioco?" StaticText to exist
+    t =    44.12s     Checking `Expect predicate `existsNoRetry == 1` for object "Quanto conosci il gioco?" StaticText`
+    t =    44.12s         Checking existence of `"Quanto conosci il gioco?" StaticText`
+    t =    44.24s Find the "home-brand" StaticText
+    t =    44.28s Find the Target Application 'com.futebolquizbr.app'
+    t =    44.37s Added attachment named 'locale-it-IT'
+    t =    44.37s Terminate com.futebolquizbr.app:36427
+    t =    45.42s Open com.futebolquizbr.app
+    t =    45.42s     Launch com.futebolquizbr.app
+2026-12-02 05:57:38.718 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:38.718 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    45.63s         Setting up automation session
+    t =    47.07s         Wait for com.futebolquizbr.app to idle
+    t =    48.56s Waiting 10.0s for "Hoe goed ken je het spel?" StaticText to exist
+    t =    49.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Hoe goed ken je het spel?" StaticText`
+    t =    49.60s         Checking existence of `"Hoe goed ken je het spel?" StaticText`
+    t =    49.72s Find the "home-brand" StaticText
+    t =    49.76s Find the Target Application 'com.futebolquizbr.app'
+    t =    49.85s Added attachment named 'locale-nl-NL'
+    t =    49.85s Terminate com.futebolquizbr.app:36454
+    t =    50.89s Open com.futebolquizbr.app
+    t =    50.89s     Launch com.futebolquizbr.app
+2026-12-02 05:57:44.187 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:44.187 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    51.10s         Setting up automation session
+    t =    52.48s         Wait for com.futebolquizbr.app to idle
+    t =    54.21s Waiting 10.0s for "ブラジルサッカーをどれだけ知っていますか？" StaticText to exist
+    t =    55.24s     Checking `Expect predicate `existsNoRetry == 1` for object "ブラジルサッカーをどれだけ知っていますか？" StaticText`
+    t =    55.24s         Checking existence of `"ブラジルサッカーをどれだけ知っていますか？" StaticText`
+    t =    55.38s Find the "home-brand" StaticText
+    t =    55.42s Find the Target Application 'com.futebolquizbr.app'
+    t =    55.51s Added attachment named 'locale-ja-JP'
+    t =    55.51s Terminate com.futebolquizbr.app:36469
+    t =    56.55s Open com.futebolquizbr.app
+    t =    56.55s     Launch com.futebolquizbr.app
+2026-12-02 05:57:49.855 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:49.855 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    56.76s         Setting up automation session
+    t =    58.35s         Wait for com.futebolquizbr.app to idle
+    t =    60.02s Waiting 10.0s for "브라질 축구를 얼마나 아시나요?" StaticText to exist
+    t =    61.06s     Checking `Expect predicate `existsNoRetry == 1` for object "브라질 축구를 얼마나 아시나요?" StaticText`
+    t =    61.06s         Checking existence of `"브라질 축구를 얼마나 아시나요?" StaticText`
+    t =    61.16s Find the "home-brand" StaticText
+    t =    61.20s Find the Target Application 'com.futebolquizbr.app'
+    t =    61.29s Added attachment named 'locale-ko-KR'
+    t =    61.29s Terminate com.futebolquizbr.app:36481
+    t =    62.33s Open com.futebolquizbr.app
+    t =    62.33s     Launch com.futebolquizbr.app
+2026-12-02 05:57:55.635 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:57:55.636 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    62.55s         Setting up automation session
+    t =    64.03s         Wait for com.futebolquizbr.app to idle
+    t =    65.53s Waiting 10.0s for "Hur bra kan du spelet?" StaticText to exist
+    t =    66.57s     Checking `Expect predicate `existsNoRetry == 1` for object "Hur bra kan du spelet?" StaticText`
+    t =    66.57s         Checking existence of `"Hur bra kan du spelet?" StaticText`
+    t =    66.68s Find the "home-brand" StaticText
+    t =    66.72s Find the Target Application 'com.futebolquizbr.app'
+    t =    66.81s Added attachment named 'locale-sv-SE'
+    t =    66.81s Terminate com.futebolquizbr.app:36488
+    t =    67.85s Open com.futebolquizbr.app
+    t =    67.85s     Launch com.futebolquizbr.app
+2026-12-02 05:58:01.155 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:01.155 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    68.06s         Setting up automation session
+    t =    69.64s         Wait for com.futebolquizbr.app to idle
+    t =    71.13s Waiting 10.0s for "Hvor godt kender du spillet?" StaticText to exist
+    t =    72.16s     Checking `Expect predicate `existsNoRetry == 1` for object "Hvor godt kender du spillet?" StaticText`
+    t =    72.16s         Checking existence of `"Hvor godt kender du spillet?" StaticText`
+    t =    72.28s Find the "home-brand" StaticText
+    t =    72.32s Find the Target Application 'com.futebolquizbr.app'
+    t =    72.41s Added attachment named 'locale-da-DK'
+    t =    72.41s Terminate com.futebolquizbr.app:36501
+    t =    73.45s Open com.futebolquizbr.app
+    t =    73.45s     Launch com.futebolquizbr.app
+2026-12-02 05:58:06.754 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:06.754 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    73.66s         Setting up automation session
+    t =    75.27s         Wait for com.futebolquizbr.app to idle
+    t =    76.76s Waiting 10.0s for "Hvor godt kjenner du spillet?" StaticText to exist
+    t =    77.79s     Checking `Expect predicate `existsNoRetry == 1` for object "Hvor godt kjenner du spillet?" StaticText`
+    t =    77.79s         Checking existence of `"Hvor godt kjenner du spillet?" StaticText`
+    t =    77.90s Find the "home-brand" StaticText
+    t =    77.94s Find the Target Application 'com.futebolquizbr.app'
+    t =    78.03s Added attachment named 'locale-nb-NO'
+    t =    78.03s Terminate com.futebolquizbr.app:36512
+    t =    79.08s Open com.futebolquizbr.app
+    t =    79.08s     Launch com.futebolquizbr.app
+2026-12-02 05:58:12.381 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:12.381 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    79.29s         Setting up automation session
+    t =    80.79s         Wait for com.futebolquizbr.app to idle
+    t =    82.28s Waiting 10.0s for "Kuinka hyvin tunnet pelin?" StaticText to exist
+    t =    83.31s     Checking `Expect predicate `existsNoRetry == 1` for object "Kuinka hyvin tunnet pelin?" StaticText`
+    t =    83.31s         Checking existence of `"Kuinka hyvin tunnet pelin?" StaticText`
+    t =    83.44s Find the "home-brand" StaticText
+    t =    83.48s Find the Target Application 'com.futebolquizbr.app'
+    t =    83.57s Added attachment named 'locale-fi-FI'
+    t =    83.57s Terminate com.futebolquizbr.app:36525
+    t =    84.61s Open com.futebolquizbr.app
+    t =    84.61s     Launch com.futebolquizbr.app
+2026-12-02 05:58:17.914 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:17.914 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    84.82s         Setting up automation session
+    t =    86.36s         Wait for com.futebolquizbr.app to idle
+    t =    87.88s Waiting 10.0s for "اختبر معرفتك باللعبة." StaticText to exist
+    t =    88.92s     Checking `Expect predicate `existsNoRetry == 1` for object "اختبر معرفتك باللعبة." StaticText`
+    t =    88.92s         Checking existence of `"اختبر معرفتك باللعبة." StaticText`
+    t =    89.03s Find the "home-brand" StaticText
+    t =    89.07s Find the Target Application 'com.futebolquizbr.app'
+    t =    89.17s Added attachment named 'locale-ar-SA'
+    t =    89.17s Terminate com.futebolquizbr.app:36541
+    t =    90.21s Open com.futebolquizbr.app
+    t =    90.21s     Launch com.futebolquizbr.app
+2026-12-02 05:58:23.509 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:23.509 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    90.42s         Setting up automation session
+    t =    91.93s         Wait for com.futebolquizbr.app to idle
+    t =    93.72s Waiting 10.0s for "你有多懂足球？" StaticText to exist
+    t =    94.75s     Checking `Expect predicate `existsNoRetry == 1` for object "你有多懂足球？" StaticText`
+    t =    94.75s         Checking existence of `"你有多懂足球？" StaticText`
+    t =    94.88s Find the "home-brand" StaticText
+    t =    94.90s Find the Target Application 'com.futebolquizbr.app'
+    t =    94.99s Added attachment named 'locale-zh-Hant'
+    t =    94.99s Terminate com.futebolquizbr.app:36586
+    t =    96.03s Open com.futebolquizbr.app
+    t =    96.03s     Launch com.futebolquizbr.app
+2026-12-02 05:58:29.334 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:29.334 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    96.24s         Setting up automation session
+    t =    97.87s         Wait for com.futebolquizbr.app to idle
+    t =    99.35s Waiting 10.0s for "Mostre que sabe." StaticText to exist
+    t =   100.38s     Checking `Expect predicate `existsNoRetry == 1` for object "Mostre que sabe." StaticText`
+    t =   100.38s         Checking existence of `"Mostre que sabe." StaticText`
+    t =   100.51s Find the "home-brand" StaticText
+    t =   100.56s Find the Target Application 'com.futebolquizbr.app'
+    t =   100.65s Added attachment named 'locale-pt-BR'
+    t =   100.65s Terminate com.futebolquizbr.app:36613
+    t =   101.70s Open com.futebolquizbr.app
+    t =   101.70s     Launch com.futebolquizbr.app
+2026-12-02 05:58:35.000 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:35.000 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =   101.90s         Setting up automation session
+    t =   103.31s         Wait for com.futebolquizbr.app to idle
+    t =   104.80s Waiting 10.0s for "Demuestra lo que sabes." StaticText to exist
+    t =   105.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Demuestra lo que sabes." StaticText`
+    t =   105.83s         Checking existence of `"Demuestra lo que sabes." StaticText`
+    t =   105.93s Find the "home-brand" StaticText
+    t =   105.95s Find the Target Application 'com.futebolquizbr.app'
+    t =   106.03s Added attachment named 'locale-es'
+    t =   106.03s Terminate com.futebolquizbr.app:36620
+    t =   107.08s Tear Down
+Test Case '-[ProvaCampo.qVerde test03HomeInAllLanguages]' passed (107.218 seconds).
+Test Case '-[ProvaCampo.qVerde test04NotificationDenial]' started.
+    t =     0.00s Start Test at 2026-12-02 05:58:40.519
+    t =     0.01s Set Up
+    t =     0.01s Open com.futebolquizbr.app
+    t =     0.01s     Launch com.futebolquizbr.app
+2026-12-02 05:58:40.532 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:40.532 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.22s         Setting up automation session
+    t =     1.80s         Wait for com.futebolquizbr.app to idle
+    t =     3.28s Tap "Settings" Button
+    t =     3.28s     Wait for com.futebolquizbr.app to idle
+    t =     3.29s     Find the "Settings" Button
+    t =     3.39s     Check for interrupting elements affecting "Settings" Button
+    t =     3.42s     Synthesize event
+    t =     3.71s     Wait for com.futebolquizbr.app to idle
+    t =     5.48s Waiting 5.0s for "notifications" Button to exist
+    t =     6.51s     Checking `Expect predicate `existsNoRetry == 1` for object "notifications" Button`
+    t =     6.51s         Checking existence of `"notifications" Button`
+    t =     6.56s Checking existence of `"notifications" Button`
+    t =     6.58s Find the "notifications" Button
+    t =     6.61s Tap "notifications" Button
+    t =     6.61s     Wait for com.futebolquizbr.app to idle
+    t =     6.61s     Find the "notifications" Button
+    t =     6.64s     Check for interrupting elements affecting "notifications" Button
+    t =     6.66s     Synthesize event
+    t =     6.95s     Wait for com.futebolquizbr.app to idle
+    t =     7.20s Checking existence of `Alert (First Match)`
+    t =     7.26s Checking existence of `Alert (First Match)`
+    t =     7.31s Find the Alert (First Match)
+    t =     7.32s Checking existence of `"Don’t Allow" Button`
+    t =     7.34s Checking existence of `"Don't Allow" Button`
+    t =     7.36s Checking existence of `"Don’t Allow" Button`
+    t =     7.38s Tap "Don’t Allow" Button
+    t =     7.38s     Wait for com.apple.springboard to idle
+    t =     7.38s     Find the "Don’t Allow" Button
+    t =     7.39s     Check for interrupting elements affecting "Don’t Allow" Button
+    t =     7.44s     Synthesize event
+    t =     7.73s     Wait for com.apple.springboard to idle
+    t =     7.96s Waiting 10.0s for "Notifications are off in system settings. Everything else works offline." StaticText to exist
+    t =     8.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Notifications are off in system settings. Everything else works offline." StaticText`
+    t =     8.99s         Checking existence of `"Notifications are off in system settings. Everything else works offline." StaticText`
+    t =     9.02s Find the Target Application 'com.futebolquizbr.app'
+    t =     9.10s Added attachment named '14-notification-denied'
+    t =     9.10s Tear Down
+Test Case '-[ProvaCampo.qVerde test04NotificationDenial]' passed (9.311 seconds).
+Test Case '-[ProvaCampo.qVerde test05EditorialDuelStateAndProgress]' started.
+    t =     0.00s Start Test at 2026-12-02 05:58:49.831
+    t =     0.02s Set Up
+    t =     0.04s Tear Down
+Test Case '-[ProvaCampo.qVerde test05EditorialDuelStateAndProgress]' passed (0.046 seconds).
+Test Case '-[ProvaCampo.qVerde test06DuelResumesAfterRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-02 05:58:49.877
+    t =     0.01s Set Up
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+    t =     0.02s         Terminate com.futebolquizbr.app:36628
+2026-12-02 05:58:50.946 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:58:50.946 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.87s         Wait for com.futebolquizbr.app to idle
+    t =     4.34s Checking existence of `"Duels" Button`
+    t =     4.43s Tap "Duels" Button
+    t =     4.43s     Wait for com.futebolquizbr.app to idle
+    t =     4.44s     Find the "Duels" Button
+    t =     4.47s     Check for interrupting elements affecting "Duels" Button
+    t =     4.51s     Synthesize event
+    t =     4.80s     Wait for com.futebolquizbr.app to idle
+    t =     6.59s Find the Target Application 'com.futebolquizbr.app'
+    t =     6.67s Added attachment named 'radio-01-entry'
+    t =     6.67s Waiting 5.0s for "local-start" Button to exist
+    t =     7.71s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =     7.71s         Checking existence of `"local-start" Button`
+    t =     7.74s Checking existence of `"local-start" Button`
+    t =     7.77s Find the "local-start" Button
+    t =     7.80s Tap "local-start" Button
+    t =     7.80s     Wait for com.futebolquizbr.app to idle
+    t =     7.80s     Find the "local-start" Button
+    t =     7.82s     Check for interrupting elements affecting "local-start" Button
+    t =     7.84s     Synthesize event
+    t =     8.13s     Wait for com.futebolquizbr.app to idle
+    t =     8.55s Waiting 5.0s for "question-text" StaticText to exist
+    t =     9.58s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =     9.58s         Checking existence of `"question-text" StaticText`
+    t =     9.63s Checking existence of `"round-timer" Any`
+    t =     9.69s Find the "question-text" StaticText
+    t =     9.74s Find the "question-text" StaticText
+    t =     9.78s Checking existence of `Button (First Match)`
+    t =     9.82s Tap Button (First Match)
+    t =     9.82s     Wait for com.futebolquizbr.app to idle
+    t =     9.82s     Find the Button (First Match)
+    t =     9.86s     Check for interrupting elements affecting "answer-3" Button
+    t =     9.90s     Synthesize event
+    t =    10.19s     Wait for com.futebolquizbr.app to idle
+    t =    10.19s Waiting 5.0s for "next" Button to exist
+    t =    11.22s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    11.22s         Checking existence of `"next" Button`
+    t =    11.28s Checking existence of `"next" Button`
+    t =    11.32s Find the "next" Button
+    t =    11.38s Tap "next" Button
+    t =    11.38s     Wait for com.futebolquizbr.app to idle
+    t =    11.38s     Find the "next" Button
+    t =    11.43s     Check for interrupting elements affecting "next" Button
+    t =    11.47s     Synthesize event
+    t =    11.77s     Wait for com.futebolquizbr.app to idle
+    t =    11.77s Find the "question-text" StaticText
+    t =    11.82s Find the "score-player1" StaticText
+    t =    11.87s Terminate com.futebolquizbr.app:36657
+    t =    12.91s Open com.futebolquizbr.app
+    t =    12.92s     Launch com.futebolquizbr.app
+2026-12-02 05:59:02.794 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:59:02.794 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    13.12s         Setting up automation session
+    t =    14.71s         Wait for com.futebolquizbr.app to idle
+    t =    16.17s Waiting 5.0s for "resume" Button to exist
+    t =    17.21s     Checking `Expect predicate `existsNoRetry == 1` for object "resume" Button`
+    t =    17.21s         Checking existence of `"resume" Button`
+    t =    17.31s Checking existence of `"resume" Button`
+    t =    17.34s Find the "resume" Button
+    t =    17.39s Tap "resume" Button
+    t =    17.39s     Wait for com.futebolquizbr.app to idle
+    t =    17.39s     Find the "resume" Button
+    t =    17.43s     Check for interrupting elements affecting "resume" Button
+    t =    17.46s     Synthesize event
+    t =    17.75s     Wait for com.futebolquizbr.app to idle
+    t =    18.17s Find the "question-text" StaticText
+    t =    18.25s Find the "score-player1" StaticText
+    t =    18.31s Find the "question-text" StaticText
+    t =    18.37s Find the "question-text" StaticText
+    t =    18.43s Checking existence of `Button (First Match)`
+    t =    18.47s Tap Button (First Match)
+    t =    18.47s     Wait for com.futebolquizbr.app to idle
+    t =    18.47s     Find the Button (First Match)
+    t =    18.51s     Check for interrupting elements affecting "answer-1" Button
+    t =    18.56s     Synthesize event
+    t =    18.85s     Wait for com.futebolquizbr.app to idle
+    t =    18.85s Waiting 5.0s for "next" Button to exist
+    t =    19.88s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    19.88s         Checking existence of `"next" Button`
+    t =    19.95s Checking existence of `"next" Button`
+    t =    20.01s Find the "next" Button
+    t =    20.08s Tap "next" Button
+    t =    20.08s     Wait for com.futebolquizbr.app to idle
+    t =    20.08s     Find the "next" Button
+    t =    20.15s     Check for interrupting elements affecting "next" Button
+    t =    20.20s     Synthesize event
+    t =    20.49s     Wait for com.futebolquizbr.app to idle
+    t =    20.49s Find the "question-text" StaticText
+    t =    20.56s Find the "question-text" StaticText
+    t =    20.62s Checking existence of `Button (First Match)`
+    t =    20.67s Tap Button (First Match)
+    t =    20.67s     Wait for com.futebolquizbr.app to idle
+    t =    20.67s     Find the Button (First Match)
+    t =    20.71s     Check for interrupting elements affecting "answer-3" Button
+    t =    20.76s     Synthesize event
+    t =    21.05s     Wait for com.futebolquizbr.app to idle
+    t =    21.05s Waiting 5.0s for "next" Button to exist
+    t =    22.08s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    22.08s         Checking existence of `"next" Button`
+    t =    22.14s Checking existence of `"next" Button`
+    t =    22.21s Find the "next" Button
+    t =    22.28s Tap "next" Button
+    t =    22.28s     Wait for com.futebolquizbr.app to idle
+    t =    22.28s     Find the "next" Button
+    t =    22.34s     Check for interrupting elements affecting "next" Button
+    t =    22.39s     Synthesize event
+    t =    22.68s     Wait for com.futebolquizbr.app to idle
+    t =    22.69s Find the "question-text" StaticText
+    t =    22.75s Find the Target Application 'com.futebolquizbr.app'
+    t =    22.85s Added attachment named 'radio-02-question'
+    t =    22.85s Find the "question-text" StaticText
+    t =    22.91s Checking existence of `Button (First Match)`
+    t =    22.95s Tap Button (First Match)
+    t =    22.95s     Wait for com.futebolquizbr.app to idle
+    t =    22.95s     Find the Button (First Match)
+    t =    22.98s     Check for interrupting elements affecting "answer-0" Button
+    t =    23.03s     Synthesize event
+    t =    23.32s     Wait for com.futebolquizbr.app to idle
+    t =    23.32s Waiting 5.0s for "next" Button to exist
+    t =    24.35s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    24.35s         Checking existence of `"next" Button`
+    t =    24.42s Checking existence of `"next" Button`
+    t =    24.48s Find the "next" Button
+    t =    24.55s Tap "next" Button
+    t =    24.55s     Wait for com.futebolquizbr.app to idle
+    t =    24.55s     Find the "next" Button
+    t =    24.62s     Check for interrupting elements affecting "next" Button
+    t =    24.67s     Synthesize event
+    t =    24.96s     Wait for com.futebolquizbr.app to idle
+    t =    24.97s Find the "question-text" StaticText
+    t =    25.03s Find the "question-text" StaticText
+    t =    25.09s Checking existence of `Button (First Match)`
+    t =    25.12s Tap Button (First Match)
+    t =    25.12s     Wait for com.futebolquizbr.app to idle
+    t =    25.13s     Find the Button (First Match)
+    t =    25.16s     Check for interrupting elements affecting "answer-2" Button
+    t =    25.21s     Synthesize event
+    t =    25.50s     Wait for com.futebolquizbr.app to idle
+    t =    25.51s Waiting 5.0s for "next" Button to exist
+    t =    26.54s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    26.54s         Checking existence of `"next" Button`
+    t =    26.61s Checking existence of `"next" Button`
+    t =    26.67s Find the "next" Button
+    t =    26.74s Tap "next" Button
+    t =    26.74s     Wait for com.futebolquizbr.app to idle
+    t =    26.74s     Find the "next" Button
+    t =    26.81s     Check for interrupting elements affecting "next" Button
+    t =    26.86s     Synthesize event
+    t =    27.15s     Wait for com.futebolquizbr.app to idle
+    t =    27.15s Find the "question-text" StaticText
+    t =    27.22s Find the "question-text" StaticText
+    t =    27.28s Checking existence of `Button (First Match)`
+    t =    27.31s Tap Button (First Match)
+    t =    27.31s     Wait for com.futebolquizbr.app to idle
+    t =    27.31s     Find the Button (First Match)
+    t =    27.35s     Check for interrupting elements affecting "answer-0" Button
+    t =    27.40s     Synthesize event
+    t =    27.69s     Wait for com.futebolquizbr.app to idle
+    t =    27.69s Waiting 5.0s for "next" Button to exist
+    t =    28.70s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    28.70s         Checking existence of `"next" Button`
+    t =    28.77s Checking existence of `"next" Button`
+    t =    28.83s Find the "next" Button
+    t =    28.90s Tap "next" Button
+    t =    28.90s     Wait for com.futebolquizbr.app to idle
+    t =    28.90s     Find the "next" Button
+    t =    28.96s     Check for interrupting elements affecting "next" Button
+    t =    29.01s     Synthesize event
+    t =    29.30s     Wait for com.futebolquizbr.app to idle
+    t =    29.31s Find the "question-text" StaticText
+    t =    29.37s Find the "question-text" StaticText
+    t =    29.43s Checking existence of `Button (First Match)`
+    t =    29.47s Tap Button (First Match)
+    t =    29.47s     Wait for com.futebolquizbr.app to idle
+    t =    29.47s     Find the Button (First Match)
+    t =    29.50s     Check for interrupting elements affecting "answer-2" Button
+    t =    29.55s     Synthesize event
+    t =    29.84s     Wait for com.futebolquizbr.app to idle
+    t =    29.84s Waiting 5.0s for "next" Button to exist
+    t =    30.86s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    30.86s         Checking existence of `"next" Button`
+    t =    30.93s Checking existence of `"next" Button`
+    t =    31.00s Find the "next" Button
+    t =    31.07s Tap "next" Button
+    t =    31.07s     Wait for com.futebolquizbr.app to idle
+    t =    31.07s     Find the "next" Button
+    t =    31.13s     Check for interrupting elements affecting "next" Button
+    t =    31.18s     Synthesize event
+    t =    31.47s     Wait for com.futebolquizbr.app to idle
+    t =    31.48s Find the "question-text" StaticText
+    t =    31.54s Find the "question-text" StaticText
+    t =    31.60s Checking existence of `Button (First Match)`
+    t =    31.63s Tap Button (First Match)
+    t =    31.63s     Wait for com.futebolquizbr.app to idle
+    t =    31.64s     Find the Button (First Match)
+    t =    31.67s     Check for interrupting elements affecting "answer-2" Button
+    t =    31.72s     Synthesize event
+    t =    32.01s     Wait for com.futebolquizbr.app to idle
+    t =    32.01s Waiting 5.0s for "next" Button to exist
+    t =    33.05s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    33.05s         Checking existence of `"next" Button`
+    t =    33.12s Checking existence of `"next" Button`
+    t =    33.18s Find the "next" Button
+    t =    33.25s Tap "next" Button
+    t =    33.25s     Wait for com.futebolquizbr.app to idle
+    t =    33.25s     Find the "next" Button
+    t =    33.31s     Check for interrupting elements affecting "next" Button
+    t =    33.36s     Synthesize event
+    t =    33.66s     Wait for com.futebolquizbr.app to idle
+    t =    33.66s Find the "question-text" StaticText
+    t =    33.73s Find the "question-text" StaticText
+    t =    33.79s Checking existence of `Button (First Match)`
+    t =    33.82s Tap Button (First Match)
+    t =    33.82s     Wait for com.futebolquizbr.app to idle
+    t =    33.82s     Find the Button (First Match)
+    t =    33.86s     Check for interrupting elements affecting "answer-0" Button
+    t =    33.90s     Synthesize event
+    t =    34.19s     Wait for com.futebolquizbr.app to idle
+    t =    34.20s Waiting 5.0s for "next" Button to exist
+    t =    35.21s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    35.21s         Checking existence of `"next" Button`
+    t =    35.28s Checking existence of `"next" Button`
+    t =    35.35s Find the "next" Button
+    t =    35.42s Tap "next" Button
+    t =    35.42s     Wait for com.futebolquizbr.app to idle
+    t =    35.42s     Find the "next" Button
+    t =    35.49s     Check for interrupting elements affecting "next" Button
+    t =    35.54s     Synthesize event
+    t =    35.83s     Wait for com.futebolquizbr.app to idle
+    t =    35.84s Find the "question-text" StaticText
+    t =    35.90s Find the "question-text" StaticText
+    t =    35.96s Checking existence of `Button (First Match)`
+    t =    36.00s Tap Button (First Match)
+    t =    36.00s     Wait for com.futebolquizbr.app to idle
+    t =    36.00s     Find the Button (First Match)
+    t =    36.03s     Check for interrupting elements affecting "answer-2" Button
+    t =    36.08s     Synthesize event
+    t =    36.37s     Wait for com.futebolquizbr.app to idle
+    t =    36.37s Waiting 5.0s for "next" Button to exist
+    t =    37.41s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    37.41s         Checking existence of `"next" Button`
+    t =    37.48s Checking existence of `"next" Button`
+    t =    37.54s Find the "next" Button
+    t =    37.62s Tap "next" Button
+    t =    37.62s     Wait for com.futebolquizbr.app to idle
+    t =    37.62s     Find the "next" Button
+    t =    37.69s     Check for interrupting elements affecting "next" Button
+    t =    37.75s     Synthesize event
+    t =    38.04s     Wait for com.futebolquizbr.app to idle
+    t =    38.04s Find the "result-score" StaticText
+    t =    38.09s Find the Target Application 'com.futebolquizbr.app'
+    t =    38.19s Added attachment named 'radio-03-handoff'
+    t =    38.19s Terminate com.futebolquizbr.app:36668
+    t =    39.23s Open com.futebolquizbr.app
+    t =    39.24s     Launch com.futebolquizbr.app
+2026-12-02 05:59:29.112 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 05:59:29.112 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    39.44s         Setting up automation session
+    t =    41.17s         Wait for com.futebolquizbr.app to idle
+    t =    42.66s Waiting 5.0s for "resume" Button to exist
+    t =    43.69s     Checking `Expect predicate `existsNoRetry == 1` for object "resume" Button`
+    t =    43.69s         Checking existence of `"resume" Button`
+    t =    43.79s Checking existence of `"resume" Button`
+    t =    43.83s Find the "resume" Button
+    t =    43.88s Tap "resume" Button
+    t =    43.88s     Wait for com.futebolquizbr.app to idle
+    t =    43.88s     Find the "resume" Button
+    t =    43.92s     Check for interrupting elements affecting "resume" Button
+    t =    43.95s     Synthesize event
+    t =    44.24s     Wait for com.futebolquizbr.app to idle
+    t =    44.67s Waiting 5.0s for "handoff" Button to exist
+    t =    45.70s     Checking `Expect predicate `existsNoRetry == 1` for object "handoff" Button`
+    t =    45.70s         Checking existence of `"handoff" Button`
+    t =    45.76s Checking existence of `"handoff" Button`
+    t =    45.81s Find the "handoff" Button
+    t =    45.86s Tap "handoff" Button
+    t =    45.86s     Wait for com.futebolquizbr.app to idle
+    t =    45.87s     Find the "handoff" Button
+    t =    45.91s     Check for interrupting elements affecting "handoff" Button
+    t =    45.95s     Synthesize event
+    t =    46.24s     Wait for com.futebolquizbr.app to idle
+    t =    46.25s Find the "score-player1" StaticText
+    t =    47.30s     Find the "score-player1" StaticText (retry 1)
+    t =    47.37s Find the "score-player2" StaticText
+    t =    47.43s Find the "question-text" StaticText
+    t =    47.49s Find the "question-text" StaticText
+    t =    47.55s Checking existence of `Button (First Match)`
+    t =    47.58s Tap Button (First Match)
+    t =    47.58s     Wait for com.futebolquizbr.app to idle
+    t =    47.58s     Find the Button (First Match)
+    t =    47.62s     Check for interrupting elements affecting "answer-2" Button
+    t =    47.67s     Synthesize event
+    t =    47.96s     Wait for com.futebolquizbr.app to idle
+    t =    47.96s Waiting 5.0s for "next" Button to exist
+    t =    48.98s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    48.98s         Checking existence of `"next" Button`
+    t =    49.04s Checking existence of `"next" Button`
+    t =    49.11s Find the "next" Button
+    t =    49.18s Tap "next" Button
+    t =    49.18s     Wait for com.futebolquizbr.app to idle
+    t =    49.18s     Find the "next" Button
+    t =    49.24s     Check for interrupting elements affecting "next" Button
+    t =    49.29s     Synthesize event
+    t =    49.58s     Wait for com.futebolquizbr.app to idle
+    t =    49.59s Find the "question-text" StaticText
+    t =    49.65s Find the "question-text" StaticText
+    t =    49.71s Checking existence of `Button (First Match)`
+    t =    49.74s Tap Button (First Match)
+    t =    49.74s     Wait for com.futebolquizbr.app to idle
+    t =    49.74s     Find the Button (First Match)
+    t =    49.78s     Check for interrupting elements affecting "answer-0" Button
+    t =    49.83s     Synthesize event
+    t =    50.12s     Wait for com.futebolquizbr.app to idle
+    t =    50.12s Waiting 5.0s for "next" Button to exist
+    t =    51.13s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    51.13s         Checking existence of `"next" Button`
+    t =    51.20s Checking existence of `"next" Button`
+    t =    51.26s Find the "next" Button
+    t =    51.34s Tap "next" Button
+    t =    51.34s     Wait for com.futebolquizbr.app to idle
+    t =    51.34s     Find the "next" Button
+    t =    51.41s     Check for interrupting elements affecting "next" Button
+    t =    51.46s     Synthesize event
+    t =    51.75s     Wait for com.futebolquizbr.app to idle
+    t =    51.75s Find the "question-text" StaticText
+    t =    51.82s Find the Target Application 'com.futebolquizbr.app'
+    t =    51.92s Added attachment named 'radio-04-second-player'
+    t =    51.92s Find the "question-text" StaticText
+    t =    51.98s Checking existence of `Button (First Match)`
+    t =    52.02s Tap Button (First Match)
+    t =    52.02s     Wait for com.futebolquizbr.app to idle
+    t =    52.02s     Find the Button (First Match)
+    t =    52.06s     Check for interrupting elements affecting "answer-3" Button
+    t =    52.11s     Synthesize event
+    t =    52.40s     Wait for com.futebolquizbr.app to idle
+    t =    52.40s Waiting 5.0s for "next" Button to exist
+    t =    53.41s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    53.41s         Checking existence of `"next" Button`
+    t =    53.48s Checking existence of `"next" Button`
+    t =    53.54s Find the "next" Button
+    t =    53.61s Tap "next" Button
+    t =    53.61s     Wait for com.futebolquizbr.app to idle
+    t =    53.62s     Find the "next" Button
+    t =    53.68s     Check for interrupting elements affecting "next" Button
+    t =    53.73s     Synthesize event
+    t =    54.02s     Wait for com.futebolquizbr.app to idle
+    t =    54.03s Find the "question-text" StaticText
+    t =    54.09s Find the "question-text" StaticText
+    t =    54.15s Checking existence of `Button (First Match)`
+    t =    54.19s Tap Button (First Match)
+    t =    54.19s     Wait for com.futebolquizbr.app to idle
+    t =    54.19s     Find the Button (First Match)
+    t =    54.22s     Check for interrupting elements affecting "answer-1" Button
+    t =    54.27s     Synthesize event
+    t =    54.56s     Wait for com.futebolquizbr.app to idle
+    t =    54.57s Waiting 5.0s for "next" Button to exist
+    t =    55.57s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    55.57s         Checking existence of `"next" Button`
+    t =    55.64s Checking existence of `"next" Button`
+    t =    55.70s Find the "next" Button
+    t =    55.77s Tap "next" Button
+    t =    55.77s     Wait for com.futebolquizbr.app to idle
+    t =    55.77s     Find the "next" Button
+    t =    55.84s     Check for interrupting elements affecting "next" Button
+    t =    55.89s     Synthesize event
+    t =    56.18s     Wait for com.futebolquizbr.app to idle
+    t =    56.19s Find the "question-text" StaticText
+    t =    56.25s Find the "question-text" StaticText
+    t =    56.31s Checking existence of `Button (First Match)`
+    t =    56.34s Tap Button (First Match)
+    t =    56.34s     Wait for com.futebolquizbr.app to idle
+    t =    56.35s     Find the Button (First Match)
+    t =    56.38s     Check for interrupting elements affecting "answer-0" Button
+    t =    56.43s     Synthesize event
+    t =    56.72s     Wait for com.futebolquizbr.app to idle
+    t =    56.72s Waiting 5.0s for "next" Button to exist
+    t =    57.73s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    57.73s         Checking existence of `"next" Button`
+    t =    57.80s Checking existence of `"next" Button`
+    t =    57.86s Find the "next" Button
+    t =    57.93s Tap "next" Button
+    t =    57.93s     Wait for com.futebolquizbr.app to idle
+    t =    57.93s     Find the "next" Button
+    t =    57.99s     Check for interrupting elements affecting "next" Button
+    t =    58.04s     Synthesize event
+    t =    58.33s     Wait for com.futebolquizbr.app to idle
+    t =    58.34s Find the "question-text" StaticText
+    t =    58.40s Find the "question-text" StaticText
+    t =    58.46s Checking existence of `Button (First Match)`
+    t =    58.49s Tap Button (First Match)
+    t =    58.49s     Wait for com.futebolquizbr.app to idle
+    t =    58.50s     Find the Button (First Match)
+    t =    58.53s     Check for interrupting elements affecting "answer-0" Button
+    t =    58.58s     Synthesize event
+    t =    58.87s     Wait for com.futebolquizbr.app to idle
+    t =    58.87s Waiting 5.0s for "next" Button to exist
+    t =    59.88s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    59.88s         Checking existence of `"next" Button`
+    t =    59.95s Checking existence of `"next" Button`
+    t =    60.01s Find the "next" Button
+    t =    60.08s Tap "next" Button
+    t =    60.08s     Wait for com.futebolquizbr.app to idle
+    t =    60.08s     Find the "next" Button
+    t =    60.14s     Check for interrupting elements affecting "next" Button
+    t =    60.19s     Synthesize event
+    t =    60.48s     Wait for com.futebolquizbr.app to idle
+    t =    60.49s Find the "question-text" StaticText
+    t =    60.55s Find the "question-text" StaticText
+    t =    60.61s Checking existence of `Button (First Match)`
+    t =    60.65s Tap Button (First Match)
+    t =    60.65s     Wait for com.futebolquizbr.app to idle
+    t =    60.65s     Find the Button (First Match)
+    t =    60.69s     Check for interrupting elements affecting "answer-3" Button
+    t =    60.74s     Synthesize event
+    t =    61.03s     Wait for com.futebolquizbr.app to idle
+    t =    61.03s Waiting 5.0s for "next" Button to exist
+    t =    62.03s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    62.04s         Checking existence of `"next" Button`
+    t =    62.10s Checking existence of `"next" Button`
+    t =    62.17s Find the "next" Button
+    t =    62.24s Tap "next" Button
+    t =    62.24s     Wait for com.futebolquizbr.app to idle
+    t =    62.24s     Find the "next" Button
+    t =    62.31s     Check for interrupting elements affecting "next" Button
+    t =    62.36s     Synthesize event
+    t =    62.65s     Wait for com.futebolquizbr.app to idle
+    t =    62.66s Find the "question-text" StaticText
+    t =    62.72s Find the "question-text" StaticText
+    t =    62.78s Checking existence of `Button (First Match)`
+    t =    62.82s Tap Button (First Match)
+    t =    62.83s     Wait for com.futebolquizbr.app to idle
+    t =    62.83s     Find the Button (First Match)
+    t =    62.87s     Check for interrupting elements affecting "answer-3" Button
+    t =    62.92s     Synthesize event
+    t =    63.22s     Wait for com.futebolquizbr.app to idle
+    t =    63.22s Waiting 5.0s for "next" Button to exist
+    t =    64.23s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    64.23s         Checking existence of `"next" Button`
+    t =    64.30s Checking existence of `"next" Button`
+    t =    64.36s Find the "next" Button
+    t =    64.43s Tap "next" Button
+    t =    64.43s     Wait for com.futebolquizbr.app to idle
+    t =    64.43s     Find the "next" Button
+    t =    64.50s     Check for interrupting elements affecting "next" Button
+    t =    64.55s     Synthesize event
+    t =    64.84s     Wait for com.futebolquizbr.app to idle
+    t =    64.84s Find the "question-text" StaticText
+    t =    64.91s Find the "question-text" StaticText
+    t =    64.97s Checking existence of `Button (First Match)`
+    t =    65.00s Tap Button (First Match)
+    t =    65.00s     Wait for com.futebolquizbr.app to idle
+    t =    65.00s     Find the Button (First Match)
+    t =    65.04s     Check for interrupting elements affecting "answer-2" Button
+    t =    65.09s     Synthesize event
+    t =    65.38s     Wait for com.futebolquizbr.app to idle
+    t =    65.38s Waiting 5.0s for "next" Button to exist
+    t =    66.38s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    66.39s         Checking existence of `"next" Button`
+    t =    66.46s Checking existence of `"next" Button`
+    t =    66.52s Find the "next" Button
+    t =    66.59s Tap "next" Button
+    t =    66.59s     Wait for com.futebolquizbr.app to idle
+    t =    66.59s     Find the "next" Button
+    t =    66.66s     Check for interrupting elements affecting "next" Button
+    t =    66.71s     Synthesize event
+    t =    67.00s     Wait for com.futebolquizbr.app to idle
+    t =    67.01s Find the "question-text" StaticText
+    t =    67.07s Find the "question-text" StaticText
+    t =    67.13s Checking existence of `Button (First Match)`
+    t =    67.16s Tap Button (First Match)
+    t =    67.16s     Wait for com.futebolquizbr.app to idle
+    t =    67.17s     Find the Button (First Match)
+    t =    67.20s     Check for interrupting elements affecting "answer-3" Button
+    t =    67.26s     Synthesize event
+    t =    67.55s     Wait for com.futebolquizbr.app to idle
+    t =    67.56s Waiting 5.0s for "next" Button to exist
+    t =    68.56s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    68.56s         Checking existence of `"next" Button`
+    t =    68.63s Checking existence of `"next" Button`
+    t =    68.70s Find the "next" Button
+    t =    68.76s Tap "next" Button
+    t =    68.76s     Wait for com.futebolquizbr.app to idle
+    t =    68.77s     Find the "next" Button
+    t =    68.83s     Check for interrupting elements affecting "next" Button
+    t =    68.88s     Synthesize event
+    t =    69.17s     Wait for com.futebolquizbr.app to idle
+    t =    69.17s Checking existence of `"duel-outcome" StaticText`
+    t =    69.26s Find the "score-player2" StaticText
+    t =    69.35s Find the Target Application 'com.futebolquizbr.app'
+    t =    69.48s Added attachment named 'radio-05-result'
+    t =    69.48s Press ScrollView (First Match)[0.50, 0.83] for 0.1 seconds, then drag to ScrollView (First Match)[0.50, 0.32] with velocity of 250.00 pixels per second, and then hold for 0.0 seconds 
+    t =    69.48s     Wait for com.futebolquizbr.app to idle
+    t =    69.48s     Find the ScrollView (First Match)
+    t =    69.50s     Check for interrupting elements affecting ScrollView
+    t =    69.57s     Synthesize event
+    t =    69.57s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    69.59s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    69.61s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    69.63s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    69.65s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    71.75s     Wait for com.futebolquizbr.app to idle
+    t =    71.76s Waiting 5.0s for "review-player" Any to exist
+    t =    72.78s     Checking `Expect predicate `existsNoRetry == 1` for object "review-player" Any`
+    t =    72.78s         Checking existence of `"review-player" Any`
+    t =    72.85s Find the Target Application 'com.futebolquizbr.app'
+    t =    73.00s Added attachment named 'radio-06-newspaper'
+    t =    73.00s Press ScrollView at {{0.0, 0.0}, {402.0, 874.0}}[0.50, 0.32] for 0.1 seconds, then drag to ScrollView at {{0.0, 0.0}, {402.0, 874.0}}[0.50, 0.83] with velocity of 250.00 pixels per second, and then hold for 0.0 seconds 
+    t =    73.00s     Wait for com.futebolquizbr.app to idle
+    t =    73.00s     Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    73.02s     Check for interrupting elements affecting ScrollView
+    t =    73.10s     Synthesize event
+    t =    73.11s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    73.12s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    73.14s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    73.16s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    73.18s         Find the ScrollView at {{0.0, 0.0}, {402.0, 874.0}}
+    t =    75.28s     Wait for com.futebolquizbr.app to idle
+    t =    75.29s Waiting 5.0s for "round-rematch" Button to exist
+    t =    76.31s     Checking `Expect predicate `existsNoRetry == 1` for object "round-rematch" Button`
+    t =    76.31s         Checking existence of `"round-rematch" Button`
+    t =    76.41s Checking existence of `"round-rematch" Button`
+    t =    76.49s Find the "round-rematch" Button
+    t =    76.59s Tap "round-rematch" Button
+    t =    76.59s     Wait for com.futebolquizbr.app to idle
+    t =    76.59s     Find the "round-rematch" Button
+    t =    76.67s     Check for interrupting elements affecting "round-rematch" Button
+    t =    76.75s     Synthesize event
+    t =    77.04s     Wait for com.futebolquizbr.app to idle
+    t =    77.04s Checking existence of `"round-timer" Any`
+    t =    77.10s Waiting 5.0s for "round-leave" Button to exist
+    t =    78.11s     Checking `Expect predicate `existsNoRetry == 1` for object "round-leave" Button`
+    t =    78.11s         Checking existence of `"round-leave" Button`
+    t =    78.17s Checking existence of `"round-leave" Button`
+    t =    78.22s Find the "round-leave" Button
+    t =    78.28s Tap "round-leave" Button
+    t =    78.28s     Wait for com.futebolquizbr.app to idle
+    t =    78.28s     Find the "round-leave" Button
+    t =    78.33s     Check for interrupting elements affecting "round-leave" Button
+    t =    78.38s     Synthesize event
+    t =    78.67s     Wait for com.futebolquizbr.app to idle
+    t =    79.02s Tear Down
+Test Case '-[ProvaCampo.qVerde test06DuelResumesAfterRelaunch]' passed (79.294 seconds).
+Test Case '-[ProvaCampo.qVerde test07QuestionIDInFiveLocales]' started.
+    t =     0.00s Start Test at 2026-12-02 06:00:09.172
+    t =     0.02s Set Up
+    t =     0.03s Open com.futebolquizbr.app
+    t =     0.03s     Launch com.futebolquizbr.app
+    t =     0.03s         Terminate com.futebolquizbr.app:36723
+2026-12-02 06:00:10.229 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:00:10.229 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s         Setting up automation session
+    t =     2.91s         Wait for com.futebolquizbr.app to idle
+    t =     4.42s Waiting 5.0s for "notebook" Button to exist
+    t =     5.42s     Checking `Expect predicate `existsNoRetry == 1` for object "notebook" Button`
+    t =     5.43s         Checking existence of `"notebook" Button`
+    t =     5.54s Checking existence of `"notebook" Button`
+    t =     5.58s Find the "notebook" Button
+    t =     5.63s Tap "notebook" Button
+    t =     5.63s     Wait for com.futebolquizbr.app to idle
+    t =     5.63s     Find the "notebook" Button
+    t =     5.67s     Check for interrupting elements affecting "notebook" Button
+    t =     5.71s     Synthesize event
+    t =     5.99s     Wait for com.futebolquizbr.app to idle
+    t =     6.47s Waiting 5.0s for "fact-index" Button to exist
+    t =     7.48s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-index" Button`
+    t =     7.48s         Checking existence of `"fact-index" Button`
+    t =     7.54s Checking existence of `"fact-index" Button`
+    t =     7.57s Find the "fact-index" Button
+    t =     7.62s Tap "fact-index" Button
+    t =     7.62s     Wait for com.futebolquizbr.app to idle
+    t =     7.62s     Find the "fact-index" Button
+    t =     7.66s     Check for interrupting elements affecting "fact-index" Button
+    t =     7.70s     Synthesize event
+    t =     7.98s     Wait for com.futebolquizbr.app to idle
+    t =     8.41s Find the SearchField (First Match)
+    t =     8.44s Waiting 5.0s for "Find by question ID" SearchField to exist
+    t =     9.45s     Checking `Expect predicate `existsNoRetry == 1` for object "Find by question ID" SearchField`
+    t =     9.45s         Checking existence of `"Find by question ID" SearchField`
+    t =     9.48s Tap "Find by question ID" SearchField
+    t =     9.48s     Wait for com.futebolquizbr.app to idle
+    t =     9.48s     Find the "Find by question ID" SearchField
+    t =     9.51s     Check for interrupting elements affecting "Find by question ID" SearchField
+    t =     9.55s     Synthesize event
+    t =     9.84s     Wait for com.futebolquizbr.app to idle
+    t =    11.57s Type 'wq-01-01' into "Find by question ID" SearchField
+    t =    11.57s     Wait for com.futebolquizbr.app to idle
+    t =    11.58s     Find the "Find by question ID" SearchField
+    t =    11.63s     Check for interrupting elements affecting "Find by question ID" SearchField
+    t =    11.67s     Synthesize event
+    t =    12.01s     Wait for com.futebolquizbr.app to idle
+    t =    12.01s Waiting 5.0s for "fact-row-wq-01-01" Button to exist
+    t =    13.10s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-row-wq-01-01" Button`
+    t =    13.10s         Checking existence of `"fact-row-wq-01-01" Button`
+    t =    13.14s Checking existence of `"fact-row-wq-01-01" Button`
+    t =    13.16s Find the "fact-row-wq-01-01" Button
+    t =    13.20s Tap "fact-row-wq-01-01" Button
+    t =    13.20s     Wait for com.futebolquizbr.app to idle
+    t =    13.20s     Find the "fact-row-wq-01-01" Button
+    t =    13.23s     Check for interrupting elements affecting "fact-row-wq-01-01" Button
+    t =    13.25s     Synthesize event
+    t =    13.54s     Wait for com.futebolquizbr.app to idle
+    t =    13.90s Waiting 5.0s for "Who finished second to Brazil at the 1919 Copa América?" StaticText to exist
+    t =    14.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Who finished second to Brazil at the 1919 Copa América?" StaticText`
+    t =    14.92s         Checking existence of `"Who finished second to Brazil at the 1919 Copa América?" StaticText`
+    t =    14.95s Checking existence of `"wq-01-01" StaticText`
+    t =    14.97s Find the "fact-verified" StaticText
+    t =    14.99s Find the Target Application 'com.futebolquizbr.app'
+    t =    15.07s Added attachment named 'winquiz-fact-en-GB'
+    t =    15.07s Terminate com.futebolquizbr.app:36873
+    t =    16.09s Open com.futebolquizbr.app
+    t =    16.09s     Launch com.futebolquizbr.app
+2026-12-02 06:00:25.268 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:00:25.268 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    16.31s         Setting up automation session
+    t =    17.90s         Wait for com.futebolquizbr.app to idle
+    t =    19.36s Waiting 5.0s for "notebook" Button to exist
+    t =    20.37s     Checking `Expect predicate `existsNoRetry == 1` for object "notebook" Button`
+    t =    20.37s         Checking existence of `"notebook" Button`
+    t =    20.48s Checking existence of `"notebook" Button`
+    t =    20.52s Find the "notebook" Button
+    t =    20.56s Tap "notebook" Button
+    t =    20.56s     Wait for com.futebolquizbr.app to idle
+    t =    20.56s     Find the "notebook" Button
+    t =    20.60s     Check for interrupting elements affecting "notebook" Button
+    t =    20.64s     Synthesize event
+    t =    20.93s     Wait for com.futebolquizbr.app to idle
+    t =    21.39s Waiting 5.0s for "fact-index" Button to exist
+    t =    22.40s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-index" Button`
+    t =    22.40s         Checking existence of `"fact-index" Button`
+    t =    22.46s Checking existence of `"fact-index" Button`
+    t =    22.50s Find the "fact-index" Button
+    t =    22.54s Tap "fact-index" Button
+    t =    22.54s     Wait for com.futebolquizbr.app to idle
+    t =    22.54s     Find the "fact-index" Button
+    t =    22.58s     Check for interrupting elements affecting "fact-index" Button
+    t =    22.61s     Synthesize event
+    t =    22.90s     Wait for com.futebolquizbr.app to idle
+    t =    23.27s Find the SearchField (First Match)
+    t =    23.31s Waiting 5.0s for "Find by question ID" SearchField to exist
+    t =    24.31s     Checking `Expect predicate `existsNoRetry == 1` for object "Find by question ID" SearchField`
+    t =    24.31s         Checking existence of `"Find by question ID" SearchField`
+    t =    24.33s Tap "Find by question ID" SearchField
+    t =    24.33s     Wait for com.futebolquizbr.app to idle
+    t =    24.33s     Find the "Find by question ID" SearchField
+    t =    24.35s     Check for interrupting elements affecting "Find by question ID" SearchField
+    t =    24.39s     Synthesize event
+    t =    24.69s     Wait for com.futebolquizbr.app to idle
+    t =    25.54s Type 'wq-01-01' into "Find by question ID" SearchField
+    t =    25.54s     Wait for com.futebolquizbr.app to idle
+    t =    25.55s     Find the "Find by question ID" SearchField
+    t =    25.60s     Check for interrupting elements affecting "Find by question ID" SearchField
+    t =    25.63s     Synthesize event
+    t =    25.97s     Wait for com.futebolquizbr.app to idle
+    t =    25.97s Waiting 5.0s for "fact-row-wq-01-01" Button to exist
+    t =    27.06s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-row-wq-01-01" Button`
+    t =    27.06s         Checking existence of `"fact-row-wq-01-01" Button`
+    t =    27.09s Checking existence of `"fact-row-wq-01-01" Button`
+    t =    27.12s Find the "fact-row-wq-01-01" Button
+    t =    27.15s Tap "fact-row-wq-01-01" Button
+    t =    27.15s     Wait for com.futebolquizbr.app to idle
+    t =    27.15s     Find the "fact-row-wq-01-01" Button
+    t =    27.18s     Check for interrupting elements affecting "fact-row-wq-01-01" Button
+    t =    27.20s     Synthesize event
+    t =    27.49s     Wait for com.futebolquizbr.app to idle
+    t =    27.85s Waiting 5.0s for "Who finished second to Brazil at the 1919 Copa América?" StaticText to exist
+    t =    28.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Who finished second to Brazil at the 1919 Copa América?" StaticText`
+    t =    28.88s         Checking existence of `"Who finished second to Brazil at the 1919 Copa América?" StaticText`
+    t =    28.90s Checking existence of `"wq-01-01" StaticText`
+    t =    28.92s Find the "fact-verified" StaticText
+    t =    28.94s Find the Target Application 'com.futebolquizbr.app'
+    t =    29.02s Added attachment named 'winquiz-fact-en-US'
+    t =    29.02s Terminate com.futebolquizbr.app:36948
+    t =    30.04s Open com.futebolquizbr.app
+    t =    30.04s     Launch com.futebolquizbr.app
+2026-12-02 06:00:39.213 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:00:39.213 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    30.25s         Setting up automation session
+    t =    31.83s         Wait for com.futebolquizbr.app to idle
+    t =    33.35s Waiting 5.0s for "notebook" Button to exist
+    t =    34.38s     Checking `Expect predicate `existsNoRetry == 1` for object "notebook" Button`
+    t =    34.38s         Checking existence of `"notebook" Button`
+    t =    34.48s Checking existence of `"notebook" Button`
+    t =    34.52s Find the "notebook" Button
+    t =    34.57s Tap "notebook" Button
+    t =    34.57s     Wait for com.futebolquizbr.app to idle
+    t =    34.57s     Find the "notebook" Button
+    t =    34.61s     Check for interrupting elements affecting "notebook" Button
+    t =    34.64s     Synthesize event
+    t =    34.93s     Wait for com.futebolquizbr.app to idle
+    t =    35.35s Waiting 5.0s for "fact-index" Button to exist
+    t =    36.37s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-index" Button`
+    t =    36.37s         Checking existence of `"fact-index" Button`
+    t =    36.42s Checking existence of `"fact-index" Button`
+    t =    36.46s Find the "fact-index" Button
+    t =    36.50s Tap "fact-index" Button
+    t =    36.50s     Wait for com.futebolquizbr.app to idle
+    t =    36.50s     Find the "fact-index" Button
+    t =    36.54s     Check for interrupting elements affecting "fact-index" Button
+    t =    36.57s     Synthesize event
+    t =    36.86s     Wait for com.futebolquizbr.app to idle
+    t =    37.24s Find the SearchField (First Match)
+    t =    37.27s Waiting 5.0s for "ابحث بمعرّف السؤال" SearchField to exist
+    t =    38.28s     Checking `Expect predicate `existsNoRetry == 1` for object "ابحث بمعرّف السؤال" SearchField`
+    t =    38.28s         Checking existence of `"ابحث بمعرّف السؤال" SearchField`
+    t =    38.30s Tap "ابحث بمعرّف السؤال" SearchField
+    t =    38.30s     Wait for com.futebolquizbr.app to idle
+    t =    38.30s     Find the "ابحث بمعرّف السؤال" SearchField
+    t =    38.32s     Check for interrupting elements affecting "ابحث بمعرّف السؤال" SearchField
+    t =    38.36s     Synthesize event
+    t =    38.66s     Wait for com.futebolquizbr.app to idle
+    t =    39.54s Type 'wq-01-01' into "ابحث بمعرّف السؤال" SearchField
+    t =    39.54s     Wait for com.futebolquizbr.app to idle
+    t =    39.55s     Find the "ابحث بمعرّف السؤال" SearchField
+    t =    39.60s     Check for interrupting elements affecting "ابحث بمعرّف السؤال" SearchField
+    t =    39.63s     Synthesize event
+    t =    39.97s     Wait for com.futebolquizbr.app to idle
+    t =    39.97s Waiting 5.0s for "fact-row-wq-01-01" Button to exist
+    t =    41.07s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-row-wq-01-01" Button`
+    t =    41.07s         Checking existence of `"fact-row-wq-01-01" Button`
+    t =    41.11s Checking existence of `"fact-row-wq-01-01" Button`
+    t =    41.13s Find the "fact-row-wq-01-01" Button
+    t =    41.17s Tap "fact-row-wq-01-01" Button
+    t =    41.17s     Wait for com.futebolquizbr.app to idle
+    t =    41.17s     Find the "fact-row-wq-01-01" Button
+    t =    41.20s     Check for interrupting elements affecting "fact-row-wq-01-01" Button
+    t =    41.22s     Synthesize event
+    t =    41.51s     Wait for com.futebolquizbr.app to idle
+    t =    41.94s Waiting 5.0s for "من حل وصيفًا للبرازيل في كوبا أمريكا عام 1919؟" StaticText to exist
+    t =    42.96s     Checking `Expect predicate `existsNoRetry == 1` for object "من حل وصيفًا للبرازيل في كوبا أمريكا عام 1919؟" StaticText`
+    t =    42.96s         Checking existence of `"من حل وصيفًا للبرازيل في كوبا أمريكا عام 1919؟" StaticText`
+    t =    42.99s Checking existence of `"wq-01-01" StaticText`
+    t =    43.01s Find the "fact-verified" StaticText
+    t =    43.03s Find the Target Application 'com.futebolquizbr.app'
+    t =    43.11s Added attachment named 'winquiz-fact-ar-SA'
+    t =    43.11s Terminate com.futebolquizbr.app:36976
+    t =    44.13s Open com.futebolquizbr.app
+    t =    44.13s     Launch com.futebolquizbr.app
+2026-12-02 06:00:53.303 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:00:53.303 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    44.34s         Setting up automation session
+    t =    45.89s         Wait for com.futebolquizbr.app to idle
+    t =    47.62s Waiting 5.0s for "notebook" Button to exist
+    t =    48.64s     Checking `Expect predicate `existsNoRetry == 1` for object "notebook" Button`
+    t =    48.64s         Checking existence of `"notebook" Button`
+    t =    48.74s Checking existence of `"notebook" Button`
+    t =    48.76s Find the "notebook" Button
+    t =    48.79s Tap "notebook" Button
+    t =    48.79s     Wait for com.futebolquizbr.app to idle
+    t =    48.80s     Find the "notebook" Button
+    t =    48.82s     Check for interrupting elements affecting "notebook" Button
+    t =    48.84s     Synthesize event
+    t =    49.13s     Wait for com.futebolquizbr.app to idle
+    t =    49.62s Waiting 5.0s for "fact-index" Button to exist
+    t =    50.64s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-index" Button`
+    t =    50.64s         Checking existence of `"fact-index" Button`
+    t =    50.69s Checking existence of `"fact-index" Button`
+    t =    50.72s Find the "fact-index" Button
+    t =    50.75s Tap "fact-index" Button
+    t =    50.75s     Wait for com.futebolquizbr.app to idle
+    t =    50.75s     Find the "fact-index" Button
+    t =    50.78s     Check for interrupting elements affecting "fact-index" Button
+    t =    50.81s     Synthesize event
+    t =    51.10s     Wait for com.futebolquizbr.app to idle
+    t =    51.52s Find the SearchField (First Match)
+    t =    51.56s Waiting 5.0s for "依題目編號搜尋" SearchField to exist
+    t =    52.59s     Checking `Expect predicate `existsNoRetry == 1` for object "依題目編號搜尋" SearchField`
+    t =    52.60s         Checking existence of `"依題目編號搜尋" SearchField`
+    t =    52.62s Tap "依題目編號搜尋" SearchField
+    t =    52.62s     Wait for com.futebolquizbr.app to idle
+    t =    52.62s     Find the "依題目編號搜尋" SearchField
+    t =    52.64s     Check for interrupting elements affecting "依題目編號搜尋" SearchField
+    t =    52.68s     Synthesize event
+    t =    52.97s     Wait for com.futebolquizbr.app to idle
+    t =    54.18s Type 'wq-01-01' into "依題目編號搜尋" SearchField
+    t =    54.18s     Wait for com.futebolquizbr.app to idle
+    t =    54.18s     Find the "依題目編號搜尋" SearchField
+    t =    54.24s     Check for interrupting elements affecting "依題目編號搜尋" SearchField
+    t =    54.27s     Synthesize event
+    t =    54.61s     Wait for com.futebolquizbr.app to idle
+    t =    54.61s Waiting 5.0s for "fact-row-wq-01-01" Button to exist
+    t =    55.71s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-row-wq-01-01" Button`
+    t =    55.71s         Checking existence of `"fact-row-wq-01-01" Button`
+    t =    55.75s Checking existence of `"fact-row-wq-01-01" Button`
+    t =    55.79s Find the "fact-row-wq-01-01" Button
+    t =    55.83s Tap "fact-row-wq-01-01" Button
+    t =    55.83s     Wait for com.futebolquizbr.app to idle
+    t =    55.83s     Find the "fact-row-wq-01-01" Button
+    t =    55.86s     Check for interrupting elements affecting "fact-row-wq-01-01" Button
+    t =    55.89s     Synthesize event
+    t =    56.18s     Wait for com.futebolquizbr.app to idle
+    t =    56.59s Waiting 5.0s for "巴西贏得 1919 年美洲盃，誰是亞軍？" StaticText to exist
+    t =    57.61s     Checking `Expect predicate `existsNoRetry == 1` for object "巴西贏得 1919 年美洲盃，誰是亞軍？" StaticText`
+    t =    57.61s         Checking existence of `"巴西贏得 1919 年美洲盃，誰是亞軍？" StaticText`
+    t =    57.63s Checking existence of `"wq-01-01" StaticText`
+    t =    57.65s Find the "fact-verified" StaticText
+    t =    57.66s Find the Target Application 'com.futebolquizbr.app'
+    t =    57.73s Added attachment named 'winquiz-fact-zh-Hant'
+    t =    57.73s Terminate com.futebolquizbr.app:36997
+    t =    58.78s Open com.futebolquizbr.app
+    t =    58.78s     Launch com.futebolquizbr.app
+2026-12-02 06:01:07.955 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:01:07.955 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    58.99s         Setting up automation session
+    t =    60.63s         Wait for com.futebolquizbr.app to idle
+    t =    62.17s Waiting 5.0s for "notebook" Button to exist
+    t =    63.19s     Checking `Expect predicate `existsNoRetry == 1` for object "notebook" Button`
+    t =    63.20s         Checking existence of `"notebook" Button`
+    t =    63.31s Checking existence of `"notebook" Button`
+    t =    63.35s Find the "notebook" Button
+    t =    63.40s Tap "notebook" Button
+    t =    63.40s     Wait for com.futebolquizbr.app to idle
+    t =    63.40s     Find the "notebook" Button
+    t =    63.45s     Check for interrupting elements affecting "notebook" Button
+    t =    63.48s     Synthesize event
+    t =    63.77s     Wait for com.futebolquizbr.app to idle
+    t =    64.22s Waiting 5.0s for "fact-index" Button to exist
+    t =    65.24s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-index" Button`
+    t =    65.24s         Checking existence of `"fact-index" Button`
+    t =    65.29s Checking existence of `"fact-index" Button`
+    t =    65.33s Find the "fact-index" Button
+    t =    65.37s Tap "fact-index" Button
+    t =    65.37s     Wait for com.futebolquizbr.app to idle
+    t =    65.37s     Find the "fact-index" Button
+    t =    65.41s     Check for interrupting elements affecting "fact-index" Button
+    t =    65.44s     Synthesize event
+    t =    65.73s     Wait for com.futebolquizbr.app to idle
+    t =    66.11s Find the SearchField (First Match)
+    t =    66.14s Waiting 5.0s for "Buscar pelo código da pergunta" SearchField to exist
+    t =    67.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Buscar pelo código da pergunta" SearchField`
+    t =    67.15s         Checking existence of `"Buscar pelo código da pergunta" SearchField`
+    t =    67.18s Tap "Buscar pelo código da pergunta" SearchField
+    t =    67.18s     Wait for com.futebolquizbr.app to idle
+    t =    67.18s     Find the "Buscar pelo código da pergunta" SearchField
+    t =    67.20s     Check for interrupting elements affecting "Buscar pelo código da pergunta" SearchField
+    t =    67.24s     Synthesize event
+    t =    67.53s     Wait for com.futebolquizbr.app to idle
+    t =    68.41s Type 'wq-01-01' into "Buscar pelo código da pergunta" SearchField
+    t =    68.41s     Wait for com.futebolquizbr.app to idle
+    t =    68.41s     Find the "Buscar pelo código da pergunta" SearchField
+    t =    68.46s     Check for interrupting elements affecting "Buscar pelo código da pergunta" SearchField
+    t =    68.50s     Synthesize event
+    t =    68.84s     Wait for com.futebolquizbr.app to idle
+    t =    68.84s Waiting 5.0s for "fact-row-wq-01-01" Button to exist
+    t =    69.94s     Checking `Expect predicate `existsNoRetry == 1` for object "fact-row-wq-01-01" Button`
+    t =    69.94s         Checking existence of `"fact-row-wq-01-01" Button`
+    t =    69.97s Checking existence of `"fact-row-wq-01-01" Button`
+    t =    70.00s Find the "fact-row-wq-01-01" Button
+    t =    70.03s Tap "fact-row-wq-01-01" Button
+    t =    70.03s     Wait for com.futebolquizbr.app to idle
+    t =    70.03s     Find the "fact-row-wq-01-01" Button
+    t =    70.06s     Check for interrupting elements affecting "fact-row-wq-01-01" Button
+    t =    70.08s     Synthesize event
+    t =    70.37s     Wait for com.futebolquizbr.app to idle
+    t =    70.74s Waiting 5.0s for "Quem ficou atrás do Brasil como vice na Copa América de 1919?" StaticText to exist
+    t =    71.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Quem ficou atrás do Brasil como vice na Copa América de 1919?" StaticText`
+    t =    71.75s         Checking existence of `"Quem ficou atrás do Brasil como vice na Copa América de 1919?" StaticText`
+    t =    71.78s Checking existence of `"wq-01-01" StaticText`
+    t =    71.80s Find the "fact-verified" StaticText
+    t =    71.82s Find the Target Application 'com.futebolquizbr.app'
+    t =    71.90s Added attachment named 'winquiz-fact-pt-BR'
+    t =    71.90s Terminate com.futebolquizbr.app:37083
+    t =    72.95s Tear Down
+Test Case '-[ProvaCampo.qVerde test07QuestionIDInFiveLocales]' passed (73.073 seconds).
+Test Case '-[ProvaCampo.qVerde test08TimedRadioDial]' started.
+    t =     0.00s Start Test at 2026-12-02 06:01:22.246
+    t =     0.01s Set Up
+    t =     0.01s Open com.futebolquizbr.app
+    t =     0.01s     Launch com.futebolquizbr.app
+2026-12-02 06:01:22.259 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:01:22.259 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.22s         Setting up automation session
+    t =     1.74s         Wait for com.futebolquizbr.app to idle
+    t =     3.21s Checking existence of `"Duels" Button`
+    t =     3.32s Tap "Duels" Button
+    t =     3.32s     Wait for com.futebolquizbr.app to idle
+    t =     3.33s     Find the "Duels" Button
+    t =     3.36s     Check for interrupting elements affecting "Duels" Button
+    t =     3.39s     Synthesize event
+    t =     3.68s     Wait for com.futebolquizbr.app to idle
+    t =     5.45s Waiting 5.0s for "duel-timed" Switch to exist
+    t =     6.47s     Checking `Expect predicate `existsNoRetry == 1` for object "duel-timed" Switch`
+    t =     6.47s         Checking existence of `"duel-timed" Switch`
+    t =     6.51s Tap "duel-timed" Switch
+    t =     6.51s     Wait for com.futebolquizbr.app to idle
+    t =     6.51s     Find the "duel-timed" Switch
+    t =     6.53s     Check for interrupting elements affecting "duel-timed" Switch
+    t =     6.56s     Synthesize event
+    t =     6.85s     Wait for com.futebolquizbr.app to idle
+    t =     8.15s Find the "duel-timed" Switch
+    t =     8.18s Find the "duel-timed" Switch
+    t =     8.21s Waiting 5.0s for "local-start" Button to exist
+    t =     9.23s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =     9.23s         Checking existence of `"local-start" Button`
+    t =     9.26s Checking existence of `"local-start" Button`
+    t =     9.29s Find the "local-start" Button
+    t =     9.32s Tap "local-start" Button
+    t =     9.32s     Wait for com.futebolquizbr.app to idle
+    t =     9.32s     Find the "local-start" Button
+    t =     9.35s     Check for interrupting elements affecting "local-start" Button
+    t =     9.37s     Synthesize event
+    t =     9.66s     Wait for com.futebolquizbr.app to idle
+    t =    10.08s Waiting 6.0s for "round-timer" Any to exist
+    t =    11.10s     Checking `Expect predicate `existsNoRetry == 1` for object "round-timer" Any`
+    t =    11.10s         Checking existence of `"round-timer" Any`
+    t =    11.18s Find the "round-timer" Any
+    t =    11.23s Find the Target Application 'com.futebolquizbr.app'
+    t =    11.32s Added attachment named 'radio-07-timed-dial'
+    t =    12.35s Checking `Expect predicate `label != "19 seconds"` for object "round-timer" Other`
+    t =    12.35s     Find the "round-timer" Other
+    t =    12.42s Waiting 5.0s for "round-leave" Button to exist
+    t =    13.43s     Checking `Expect predicate `existsNoRetry == 1` for object "round-leave" Button`
+    t =    13.43s         Checking existence of `"round-leave" Button`
+    t =    13.50s Checking existence of `"round-leave" Button`
+    t =    13.54s Find the "round-leave" Button
+    t =    13.60s Tap "round-leave" Button
+    t =    13.60s     Wait for com.futebolquizbr.app to idle
+    t =    13.60s     Find the "round-leave" Button
+    t =    13.65s     Check for interrupting elements affecting "round-leave" Button
+    t =    13.69s     Synthesize event
+    t =    13.98s     Wait for com.futebolquizbr.app to idle
+    t =    14.35s Tear Down
+Test Case '-[ProvaCampo.qVerde test08TimedRadioDial]' passed (14.579 seconds).
+Test Case '-[ProvaCampo.qVerde test09SystemLocalesAndScreens]' started.
+    t =     0.00s Start Test at 2026-12-02 06:01:36.825
+    t =     0.02s Set Up
+    t =     0.04s Open com.futebolquizbr.app
+    t =     0.04s     Launch com.futebolquizbr.app
+    t =     0.04s         Terminate com.futebolquizbr.app:37106
+2026-12-02 06:01:37.898 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:01:37.899 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.82s         Wait for com.futebolquizbr.app to idle
+    t =     4.29s Find the "home-brand" StaticText
+    t =     4.41s Checking existence of `"Duelle" Button`
+    t =     4.44s Tap "Duelle" Button
+    t =     4.44s     Wait for com.futebolquizbr.app to idle
+    t =     4.44s     Find the "Duelle" Button
+    t =     4.48s     Check for interrupting elements affecting "Duelle" Button
+    t =     4.51s     Synthesize event
+    t =     4.80s     Wait for com.futebolquizbr.app to idle
+    t =     6.59s Find the Target Application 'com.futebolquizbr.app'
+    t =     6.70s Added attachment named 'tier-entry-de-DE'
+    t =     6.70s Waiting 5.0s for "local-start" Button to exist
+    t =     7.73s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =     7.73s         Checking existence of `"local-start" Button`
+    t =     7.77s Checking existence of `"local-start" Button`
+    t =     7.80s Find the "local-start" Button
+    t =     7.84s Tap "local-start" Button
+    t =     7.84s     Wait for com.futebolquizbr.app to idle
+    t =     7.84s     Find the "local-start" Button
+    t =     7.86s     Check for interrupting elements affecting "local-start" Button
+    t =     7.88s     Synthesize event
+    t =     8.17s     Wait for com.futebolquizbr.app to idle
+    t =     8.60s Waiting 5.0s for "question-text" StaticText to exist
+    t =     9.62s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =     9.62s         Checking existence of `"question-text" StaticText`
+    t =     9.71s Find the "question-text" StaticText
+    t =     9.76s Find the Target Application 'com.futebolquizbr.app'
+    t =     9.85s Added attachment named 'tier-question-de-DE'
+    t =     9.85s Terminate com.futebolquizbr.app:37143
+    t =    10.90s Open com.futebolquizbr.app
+    t =    10.90s     Launch com.futebolquizbr.app
+2026-12-02 06:01:47.723 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:01:47.723 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    11.10s         Setting up automation session
+    t =    12.68s         Wait for com.futebolquizbr.app to idle
+    t =    14.30s Find the "home-brand" StaticText
+    t =    14.42s Checking existence of `"対戦" Button`
+    t =    14.45s Tap "対戦" Button
+    t =    14.45s     Wait for com.futebolquizbr.app to idle
+    t =    14.46s     Find the "対戦" Button
+    t =    14.49s     Check for interrupting elements affecting "対戦" Button
+    t =    14.53s     Synthesize event
+    t =    14.82s     Wait for com.futebolquizbr.app to idle
+    t =    16.69s Find the Target Application 'com.futebolquizbr.app'
+    t =    16.80s Added attachment named 'tier-entry-ja-JP'
+    t =    16.80s Waiting 5.0s for "local-start" Button to exist
+    t =    17.82s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =    17.82s         Checking existence of `"local-start" Button`
+    t =    17.86s Checking existence of `"local-start" Button`
+    t =    17.89s Find the "local-start" Button
+    t =    17.92s Tap "local-start" Button
+    t =    17.92s     Wait for com.futebolquizbr.app to idle
+    t =    17.93s     Find the "local-start" Button
+    t =    17.95s     Check for interrupting elements affecting "local-start" Button
+    t =    17.97s     Synthesize event
+    t =    18.27s     Wait for com.futebolquizbr.app to idle
+    t =    18.75s Waiting 5.0s for "question-text" StaticText to exist
+    t =    19.77s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =    19.77s         Checking existence of `"question-text" StaticText`
+    t =    19.85s Find the "question-text" StaticText
+    t =    19.91s Find the Target Application 'com.futebolquizbr.app'
+    t =    20.01s Added attachment named 'tier-question-ja-JP'
+    t =    20.01s Terminate com.futebolquizbr.app:37161
+    t =    21.06s Open com.futebolquizbr.app
+    t =    21.06s     Launch com.futebolquizbr.app
+2026-12-02 06:01:57.888 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:01:57.888 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    21.27s         Setting up automation session
+    t =    22.79s         Wait for com.futebolquizbr.app to idle
+    t =    24.26s Waiting 5.0s for "Know the game." StaticText to exist
+    t =    25.29s     Checking `Expect predicate `existsNoRetry == 1` for object "Know the game." StaticText`
+    t =    25.29s         Checking existence of `"Know the game." StaticText`
+    t =    25.41s Find the "home-brand" StaticText
+    t =    25.45s Tear Down
+Test Case '-[ProvaCampo.qVerde test09SystemLocalesAndScreens]' passed (25.694 seconds).
+Test Case '-[ProvaCampo.qVerde testHomeNavigationAndSoundSetting]' started.
+    t =     0.00s Start Test at 2026-12-02 06:02:02.520
+    t =     0.02s Set Up
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+    t =     0.02s         Terminate com.futebolquizbr.app:37200
+2026-12-02 06:02:03.595 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:02:03.595 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.73s         Wait for com.futebolquizbr.app to idle
+    t =     4.18s Waiting 5.0s for "home-duel" Button to exist
+    t =     5.20s     Checking `Expect predicate `existsNoRetry == 1` for object "home-duel" Button`
+    t =     5.20s         Checking existence of `"home-duel" Button`
+    t =     5.30s Checking existence of `"home-duel" Button`
+    t =     5.33s Find the "home-duel" Button
+    t =     5.38s Tap "home-duel" Button
+    t =     5.38s     Wait for com.futebolquizbr.app to idle
+    t =     5.38s     Find the "home-duel" Button
+    t =     5.42s     Check for interrupting elements affecting "home-duel" Button
+    t =     5.45s     Synthesize event
+    t =     5.74s     Wait for com.futebolquizbr.app to idle
+    t =     6.64s Waiting 5.0s for "local-start" Button to exist
+    t =     7.67s     Checking `Expect predicate `existsNoRetry == 1` for object "local-start" Button`
+    t =     7.67s         Checking existence of `"local-start" Button`
+    t =     7.72s Tap "Play" Button
+    t =     7.72s     Wait for com.futebolquizbr.app to idle
+    t =     7.73s     Find the "Play" Button
+    t =     7.74s     Check for interrupting elements affecting "Play" Button
+    t =     7.76s     Synthesize event
+    t =     8.05s     Wait for com.futebolquizbr.app to idle
+    t =     9.73s Waiting 5.0s for "home-brand" StaticText to exist
+    t =    10.76s     Checking `Expect predicate `existsNoRetry == 1` for object "home-brand" StaticText`
+    t =    10.76s         Checking existence of `"home-brand" StaticText`
+    t =    10.81s Checking existence of `"tours" Button`
+    t =    10.84s Checking existence of `"notebook" Button`
+    t =    10.88s Tap "Settings" Button
+    t =    10.88s     Wait for com.futebolquizbr.app to idle
+    t =    10.88s     Find the "Settings" Button
+    t =    10.90s     Check for interrupting elements affecting "Settings" Button
+    t =    10.93s     Synthesize event
+    t =    11.22s     Wait for com.futebolquizbr.app to idle
+    t =    12.95s Waiting 5.0s for "radio-sound" Switch to exist
+    t =    13.98s     Checking `Expect predicate `existsNoRetry == 1` for object "radio-sound" Switch`
+    t =    13.99s         Checking existence of `"radio-sound" Switch`
+    t =    14.04s Tap "radio-sound" Switch
+    t =    14.04s     Wait for com.futebolquizbr.app to idle
+    t =    14.05s     Find the "radio-sound" Switch
+    t =    14.07s     Check for interrupting elements affecting "radio-sound" Switch
+    t =    14.10s     Synthesize event
+    t =    14.39s     Wait for com.futebolquizbr.app to idle
+    t =    14.39s Find the "radio-sound" Switch
+    t =    14.42s Tap "radio-sound" Switch[0.94, 0.50]
+    t =    14.42s     Wait for com.futebolquizbr.app to idle
+    t =    14.42s     Find the "radio-sound" Switch
+    t =    14.44s     Check for interrupting elements affecting "radio-sound" Switch
+    t =    14.47s     Synthesize event
+    t =    14.47s         Find the "radio-sound" Switch
+    t =    14.49s         Find the "radio-sound" Switch
+    t =    14.52s         Find the "radio-sound" Switch
+    t =    14.83s     Wait for com.futebolquizbr.app to idle
+    t =    16.13s Find the "radio-sound" Switch
+    t =    16.17s Terminate com.futebolquizbr.app:37207
+    t =    17.22s Open com.futebolquizbr.app
+    t =    17.22s     Launch com.futebolquizbr.app
+2026-12-02 06:02:19.738 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:02:19.738 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    17.43s         Setting up automation session
+    t =    18.88s         Wait for com.futebolquizbr.app to idle
+    t =    20.29s Tap "Settings" Button
+    t =    20.29s     Wait for com.futebolquizbr.app to idle
+    t =    20.30s     Find the "Settings" Button
+    t =    20.34s     Check for interrupting elements affecting "Settings" Button
+    t =    20.38s     Synthesize event
+    t =    20.69s     Wait for com.futebolquizbr.app to idle
+    t =    22.46s Waiting 5.0s for "radio-sound" Switch to exist
+    t =    23.48s     Checking `Expect predicate `existsNoRetry == 1` for object "radio-sound" Switch`
+    t =    23.49s         Checking existence of `"radio-sound" Switch`
+    t =    23.57s Find the "radio-sound" Switch
+    t =    23.59s Tap "radio-sound" Switch
+    t =    23.59s     Wait for com.futebolquizbr.app to idle
+    t =    23.59s     Find the "radio-sound" Switch
+    t =    23.61s     Check for interrupting elements affecting "radio-sound" Switch
+    t =    23.63s     Synthesize event
+    t =    23.93s     Wait for com.futebolquizbr.app to idle
+    t =    23.93s Tear Down
+Test Case '-[ProvaCampo.qVerde testHomeNavigationAndSoundSetting]' passed (24.171 seconds).
+Test Case '-[ProvaCampo.qVerde testHomeUSWithDailyResult]' started.
+    t =     0.00s Start Test at 2026-12-02 06:02:26.692
+    t =     0.02s Set Up
+    t =     0.02s Open com.futebolquizbr.app
+    t =     0.02s     Launch com.futebolquizbr.app
+    t =     0.02s         Terminate com.futebolquizbr.app:37250
+2026-12-02 06:02:27.756 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 06:02:27.756 xcodebuild[34979:50237909] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.76s         Wait for com.futebolquizbr.app to idle
+    t =     4.24s Waiting 5.0s for "intro-skip" Button to exist
+    t =     5.27s     Checking `Expect predicate `existsNoRetry == 1` for object "intro-skip" Button`
+    t =     5.27s         Checking existence of `"intro-skip" Button`
+    t =     5.39s Checking existence of `"intro-skip" Button`
+    t =     5.43s Find the "intro-skip" Button
+    t =     5.48s Tap "intro-skip" Button
+    t =     5.48s     Wait for com.futebolquizbr.app to idle
+    t =     5.48s     Find the "intro-skip" Button
+    t =     5.52s     Check for interrupting elements affecting "intro-skip" Button
+    t =     5.55s     Synthesize event
+    t =     5.84s     Wait for com.futebolquizbr.app to idle
+    t =     5.84s Waiting 5.0s for "daily-start" Button to exist
+    t =     6.88s     Checking `Expect predicate `existsNoRetry == 1` for object "daily-start" Button`
+    t =     6.88s         Checking existence of `"daily-start" Button`
+    t =     6.94s Checking existence of `"daily-start" Button`
+    t =     6.97s Find the "daily-start" Button
+    t =     7.02s Tap "daily-start" Button
+    t =     7.02s     Wait for com.futebolquizbr.app to idle
+    t =     7.02s     Find the "daily-start" Button
+    t =     7.05s     Check for interrupting elements affecting "daily-start" Button
+    t =     7.09s     Synthesize event
+    t =     7.37s     Wait for com.futebolquizbr.app to idle
+    t =     7.80s Waiting 5.0s for "question-text" StaticText to exist
+    t =     8.84s     Checking `Expect predicate `existsNoRetry == 1` for object "question-text" StaticText`
+    t =     8.84s         Checking existence of `"question-text" StaticText`
+    t =     8.94s Find the "question-text" StaticText
+    t =     8.99s Checking existence of `Button (First Match)`
+    t =     9.02s Tap Button (First Match)
+    t =     9.02s     Wait for com.futebolquizbr.app to idle
+    t =     9.02s     Find the Button (First Match)
+    t =     9.05s     Check for interrupting elements affecting "answer-2" Button
+    t =     9.10s     Synthesize event
+    t =     9.39s     Wait for com.futebolquizbr.app to idle
+    t =     9.39s Waiting 5.0s for "next" Button to exist
+    t =    10.41s     Checking `Expect predicate `existsNoRetry == 1` for object "next" Button`
+    t =    10.41s         Checking existence of `"next" Button`
+    t =    10.48s Checking existence of `"next" Button`
+    t =    10.53s Find the "next" Button
+    t =    10.59s Tap "next" Button
+    t =    10.59s     Wait for com.futebolquizbr.app to idle
+    t =    10.60s     Find the "next" Button
+    t =    10.65s     Check for interrupting elements affecting "next" Button
+    t =    10.69s     Synthesize event
+    t =    10.98s     Wait for com.futebolquizbr.app to idle
+    t =    10.98s Waiting 5.0s for "Round complete" StaticText to exist
+    t =    11.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Round complete" StaticText`
+    t =    11.99s         Checking existence of `"Round complete" StaticText`
+    t =    12.06s Find the "result-score" StaticText
+    t =    12.11s Waiting 5.0s for "result-done" Button to exist
+    t =    13.15s     Checking `Expect predicate `existsNoRetry == 1` for object "result-done" Button`
+    t =    13.15s         Checking existence of `"result-done" Button`
+    t =    13.22s Checking existence of `"result-done" Button`
+    t =    13.28s Find the "result-done" Button
+    t =    13.34s Tap "result-done" Button
+    t =    13.34s     Wait for com.futebolquizbr.app to idle
+    t =    13.34s     Find the "result-done" Button
+    t =    13.40s     Check for interrupting elements affecting "result-done" Button
+    t =    13.45s     Synthesize event
+    t =    13.74s     Wait for com.futebolquizbr.app to idle
+    t =    14.07s Find the "home-brand" StaticText
+    t =    14.13s Checking existence of `"Know the game." StaticText`
+    t =    14.18s Checking existence of `"Completed today" StaticText`
+    t =    14.22s Find the Target Application 'com.futebolquizbr.app'
+    t =    14.30s Added attachment named 'home-en-US-live'
+    t =    14.30s Tear Down
+Test Case '-[ProvaCampo.qVerde testHomeUSWithDailyResult]' passed (14.533 seconds).
+Test Suite 'qVerde' passed at 2026-12-02 06:02:41.224.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 597.795 (597.810) seconds
+Test Suite 'ProvaCampo.xctest' passed at 2026-12-02 06:02:41.225.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 597.795 (597.811) seconds
+Test Suite 'All tests' passed at 2026-12-02 06:02:41.225.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 597.795 (597.811) seconds
+2026-12-02 06:02:41.532 xcodebuild[34979:50237909] [MT] IDETestOperationsObserverDebug: 603.855 elapsed -- Testing started completed.
+2026-12-02 06:02:41.532 xcodebuild[34979:50237909] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 06:02:41.532 xcodebuild[34979:50237909] [MT] IDETestOperationsObserverDebug: 603.855 sec, +603.855 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/04_futebol_quiz_br/Evidence/Quality-iPhone/Tests.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

@@ -1,0 +1,29 @@
+{
+  "cues" : [
+    {
+      "cue" : "opening",
+      "peak16bit" : 14588,
+      "sampleRateHz" : 22050,
+      "samples" : 12569
+    },
+    {
+      "cue" : "correct",
+      "peak16bit" : 12964,
+      "sampleRateHz" : 22050,
+      "samples" : 6175
+    },
+    {
+      "cue" : "incorrect",
+      "peak16bit" : 9302,
+      "sampleRateHz" : 22050,
+      "samples" : 4631
+    },
+    {
+      "cue" : "handoff",
+      "peak16bit" : 8628,
+      "sampleRateHz" : 22050,
+      "samples" : 6615
+    }
+  ],
+  "offlineAudioSessionOpened" : false
+}

@@ -1,0 +1,42 @@
+Failed to get matching snapshot: No matches found for Elements matching predicate '"result-score" IN identifiers' from input {(
+    StaticText, label: 'The early years',
+    StaticText, identifier: 'result', label: 'Round complete',
+    StaticText, identifier: 'result', label: '400',
+    StaticText, identifier: 'result', label: '4 / 10 · Correct',
+    StaticText, label: 'Hand the device to Player 2.',
+    StaticText, label: 'WINQUIZ 1',
+    StaticText, label: 'Know the game.',
+    StaticText, label: 'Brazilian football. A world of stories.',
+    StaticText, label: '0',
+    StaticText, label: '400',
+    StaticText, label: 'Day streak',
+    StaticText, label: 'Best round',
+    StaticText, label: 'Question of the day',
+    StaticText, label: 'Which club is closely linked to Zico?',
+    StaticText, label: 'Choose your field',
+    StaticText, label: '10 questions · 20 seconds each',
+    StaticText, label: 'Four-week knowledge cup',
+    StaticText, label: '0',
+    StaticText, label: '/ 5 600 points',
+    StaticText, label: 'Your best score in each category counts for this 28-day season (UTC).',
+    StaticText, label: 'Derby big quiz',
+    StaticText, label: 'Rio & Brazil classics',
+    StaticText, label: 'Every first Saturday · available offline anytime',
+    StaticText, label: 'Editorial quiz calendar. Not a match schedule.',
+    StaticText, label: 'Resume saved round',
+    StaticText, label: 'Tours',
+    StaticText, label: '12 tours · 240 questions',
+    StaticText, label: 'Quiz notebook',
+    StaticText, label: 'Accuracy, badges and sources',
+    StaticText, label: 'Answer today’s question',
+    StaticText, label: 'Clubs',
+    StaticText, label: 'National team'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Other from legacy attributes vs StaticText from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 48;
+    "XC_kAXXCAttributeElementBaseType" = UILabel;
+    "XC_kAXXCAttributeElementType" = UILabel;
+    "XC_kAXXCAttributeTraits" = 8590000128;
+}
+See test report attachments for more detail.

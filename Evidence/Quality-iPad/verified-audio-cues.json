@@ -1,0 +1,9 @@
+{
+  "capturedCueCounts": {
+    "opening": 5,
+    "correct": 14,
+    "incorrect": 6,
+    "handoff": 1
+  },
+  "silentQA": true
+}

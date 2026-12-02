@@ -1,0 +1,12 @@
+{
+  "nativeUIExecuted": false,
+  "iPhone": "not_started",
+  "iPad": "not_started",
+  "screenshotsCaptured": false,
+  "reason": "Factory simulator queue did not allocate a device before the wait was interrupted. No own simulator_pool processes remain.",
+  "simulatorTestBundleCompiled": true,
+  "deviceArchiveBuilt": true,
+  "hostLogicProbe": "passed",
+  "gameCenterEndToEnd": "not_verified_requires_configured_signed_app_and_two_accounts",
+  "resumeScript": "QA/qa.sh"
+}

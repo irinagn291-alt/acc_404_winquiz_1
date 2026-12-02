@@ -1,0 +1,68 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "25297E7B-196D-48CB-972F-59C39DCE7C10.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-duel-result_0_54839355-D822-49EB-8E88-265DD9991B1A.png",
+        "timestamp" : 1796163927.471
+      }
+    ],
+    "testIdentifier" : "qVerde/test06DuelResumesAfterRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/test06DuelResumesAfterRelaunch"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "5977F9F0-A64C-45C0-A630-7A745FFBADDC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-pt-BR_0_4DE34466-9DDA-44AC-B217-C34501B0CA5B.png",
+        "timestamp" : 1796164001.707
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "EA9DE67D-5DE6-4FC2-9524-EA2C55808902.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-zh-Hant_0_9B37ED93-3D09-4041-88C3-1497F910F318.png",
+        "timestamp" : 1796163987.718
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "0D602D63-F20C-42B7-97D8-B537B15FBA9B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-ar-SA_0_859797A0-86C7-419A-AC94-4BF3491114F9.png",
+        "timestamp" : 1796163973.178
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "8430C384-3504-432D-9E23-5D6ABD74837C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-en-US_0_088469E9-FCE0-4FA1-9BE5-8D2DEB7F0259.png",
+        "timestamp" : 1796163959.301
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9502DD03-CBC7-4FB7-9043-F2604366C939",
+        "deviceName" : "GF isolated manual-qa 07e5a38b07ef4c1c997a256d6bfad9bd iPhone 18 Pro",
+        "exportedFileName" : "815FB2CB-106E-41C5-8264-8771B55B8DF3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "winquiz-fact-en-GB_0_CABDCCD8-E28E-49C8-B935-CF60C4C3EEB8.png",
+        "timestamp" : 1796163945.535
+      }
+    ],
+    "testIdentifier" : "qVerde/test07QuestionIDInFiveLocales()",
+    "testIdentifierURL" : "test://com.apple.xcode/FutebolQuizBR/ProvaCampo/qVerde/test07QuestionIDInFiveLocales"
+  }
+]

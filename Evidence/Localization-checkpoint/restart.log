@@ -1,0 +1,41 @@
+[2026-12-02 03:31:45.964] [ctranslate2] [thread 49645585] [warning] The Apple Metal (MPS) backend is experimental.
+[2026-12-02 03:31:45.964] [ctranslate2] [thread 49645585] [warning] Requested int8 on MPS resolves to float16 because native INT8 is slower and can produce different decoding decisions on current Apple GPUs.
+ja-JP translating 275
+ja-JP 48 / 275
+ja-JP 96 / 275
+ja-JP 144 / 275
+ja-JP 192 / 275
+ja-JP 240 / 275
+ja-JP 275 / 275
+ja-JP saved 479
+de-DE translating 257
+de-DE 48 / 257
+de-DE 96 / 257
+de-DE 144 / 257
+de-DE 192 / 257
+de-DE 240 / 257
+de-DE 257 / 257
+de-DE saved 433
+fr-FR translating 285
+fr-FR 48 / 285
+fr-FR 96 / 285
+fr-FR 144 / 285
+fr-FR 192 / 285
+fr-FR 240 / 285
+fr-FR 285 / 285
+fr-FR saved 458
+fi-FI translating 304
+fi-FI 48 / 304
+fi-FI 96 / 304
+fi-FI 144 / 304
+fi-FI 192 / 304
+fi-FI 240 / 304
+fi-FI 288 / 304
+fi-FI 304 / 304
+fi-FI saved 508
+da-DK translating 304
+da-DK 48 / 304
+da-DK 96 / 304
+da-DK 144 / 304
+da-DK 192 / 304
+da-DK 240 / 304

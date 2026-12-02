@@ -1,0 +1,17 @@
+{
+  "productionSwiftFiles": 5,
+  "qaSwiftFiles": 1,
+  "projectObjectIds": 76,
+  "otherProjectsChecked": 67,
+  "collisions": [],
+  "machineTraces": [],
+  "appBundleId": "org.ludoverde.futebolmente.q731",
+  "locales": [
+    "en",
+    "pt-BR",
+    "es",
+    "de",
+    "fr",
+    "it"
+  ]
+}

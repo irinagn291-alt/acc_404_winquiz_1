@@ -1,0 +1,65 @@
+{
+  "fallback": "en-US",
+  "bundles": {
+    "VerdeMente.app": {
+      "localizations": [
+        "ar-SA",
+        "da-DK",
+        "de-DE",
+        "en-AU",
+        "en-CA",
+        "en-GB",
+        "en-US",
+        "es",
+        "fi-FI",
+        "fr-CA",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "ko-KR",
+        "nb-NO",
+        "nl-NL",
+        "pt-BR",
+        "sv-SE",
+        "zh-Hant"
+      ],
+      "catalogKeys": 174,
+      "questionsPerLocale": 240,
+      "eventPacksPerLocale": 2,
+      "stableIDAndAnswerHash": "95fa48f56df66be54bdb080aa871a64ac29c2ed7853012afa61259bd13c1fc71",
+      "stableSourceAndDateHash": "a43d5aa7981ccdda5ddd285f41b084677a69ad2455bc64e904812dab27617925",
+      "englishFallbackFields": 0,
+      "displayName": "WinQuiz 1"
+    },
+    "DiaVerde.appex": {
+      "localizations": [
+        "ar-SA",
+        "da-DK",
+        "de-DE",
+        "en-AU",
+        "en-CA",
+        "en-GB",
+        "en-US",
+        "es",
+        "fi-FI",
+        "fr-CA",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "ko-KR",
+        "nb-NO",
+        "nl-NL",
+        "pt-BR",
+        "sv-SE",
+        "zh-Hant"
+      ],
+      "catalogKeys": 174,
+      "questionsPerLocale": 240,
+      "eventPacksPerLocale": 2,
+      "stableIDAndAnswerHash": "95fa48f56df66be54bdb080aa871a64ac29c2ed7853012afa61259bd13c1fc71",
+      "stableSourceAndDateHash": "a43d5aa7981ccdda5ddd285f41b084677a69ad2455bc64e904812dab27617925",
+      "englishFallbackFields": 0,
+      "displayName": "WinQuiz 1"
+    }
+  }
+}

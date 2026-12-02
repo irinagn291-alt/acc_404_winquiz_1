@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    "expired deadline",
+    "round serialization",
+    "season best retention",
+    "duplicate protection",
+    "translated choices",
+    "UTC season boundaries",
+    "widget stale cache reset",
+    "event pack references",
+    "event score separation"
+  ],
+  "eventPacks" : 2,
+  "locales" : 6,
+  "perfectScore" : 1400,
+  "questions" : 48,
+  "status" : "passed"
+}
