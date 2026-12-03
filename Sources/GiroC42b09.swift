@@ -39,7 +39,11 @@ final class gDel:NSObject,UIApplicationDelegate,UNUserNotificationCenterDelegate
  @UIApplicationDelegateAdaptor(gDel.self) var a
  @StateObject private var z=tZ.shared
  @Environment(\.scenePhase) private var phase
- var body:some Scene {WindowGroup {gRoot(z:z).tint(gGreen).environment(\.locale,Locale(identifier:z.language)).environment(\.layoutDirection,z.language == "ar-SA" ? .rightToLeft : .leftToRight).onOpenURL{z.route($0)}.onChange(of:phase){_,p in if p == .background {gDel.plan()};if p == .active {z.refreshLanguage();z.tick()}}}}
+ var body:some Scene {WindowGroup {
+     WebLaunchView { link in
+         gRoot(z:z).tint(gGreen).environment(\.locale,Locale(identifier:z.language)).environment(\.layoutDirection,z.language == "ar-SA" ? .rightToLeft : .leftToRight).onChange(of: link, initial: true) { _, event in if let event { z.route(event.url) } }.onChange(of:phase){_,p in if p == .background {gDel.plan()};if p == .active {z.refreshLanguage();z.tick()}}
+     }
+ }}
 }
 #if DEBUG && targetEnvironment(simulator)
 private enum ScreenshotPlayDestination: Hashable {

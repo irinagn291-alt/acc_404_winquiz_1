@@ -87,5 +87,11 @@
 	</array>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Use the camera to take a photo or video to attach to a form.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Use the microphone to record sound in a video you attach to a form.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose photos or videos from your library to attach to a form.</string>
 </dict>
 </plist>
